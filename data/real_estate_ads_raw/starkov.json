@@ -29,14 +29,13 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 0,
-    "candidates_gathered": 16,
-    "rows_retained": 0,
+    "workers_with_results": 1,
+    "candidates_gathered": 17,
+    "rows_retained": 2,
     "zero_result_portals": [
       "reality.idnes.cz",
       "realitymix.cz",
-      "reality.aktualne.cz",
-      "sreality.cz"
+      "reality.aktualne.cz"
     ],
     "blocked_portals": []
   },
@@ -54,8 +53,8 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "no_results",
-      "message": "No retained in-scope Sreality rows."
+      "status": "ok",
+      "message": "Retained at least one detail-verified Sreality row."
     }
   },
   "fetch_attempts": [
@@ -126,6 +125,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/starkov/6b0b2577942a23fc5407a358/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -341,6 +348,7 @@
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
+    "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/starkov/6b0b2577942a23fc5407a358/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/starkov/6b080345604350ae7402155a/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/starkov/6b083885a50d6d57770413bf/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/starkov/699248ed1208f2ec350befa7/",
@@ -354,11 +362,48 @@
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=St%C3%A1rkov&form%5Bcena_mena%5D=1",
     "stale-detail-fetch:1472733260:Failed to fetch https://www.sreality.cz/api/v1/estates/1472733260: HTTP 404",
-    "missing-price:https://www.sreality.cz/api/v1/estates/1497887564",
-    "missing-price:https://www.sreality.cz/api/v1/estates/307753804",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3099639884",
     "stale-detail-fetch:3228356684:Failed to fetch https://www.sreality.cz/api/v1/estates/3228356684: HTTP 404",
     "stale-detail-fetch:3759984716:Failed to fetch https://www.sreality.cz/api/v1/estates/3759984716: HTTP 404"
   ],
-  "listings": []
+  "listings": [
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej stavebního pozemku 1665 m²",
+      "location": "Stárkov, Náchod",
+      "property_type": "land",
+      "price": "832 500 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "1665",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/pozemek/bydleni/starkov-horni-drevic/307753804"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/307753804",
+        "buildable-land"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej stavebního pozemku 1568 m²",
+      "location": "Stárkov, Náchod",
+      "property_type": "land",
+      "price": "784 000 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "1568",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/pozemek/bydleni/starkov-horni-drevic/1497887564"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/1497887564",
+        "buildable-land"
+      ]
+    }
+  ]
 }
