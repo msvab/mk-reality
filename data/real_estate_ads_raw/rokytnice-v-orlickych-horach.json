@@ -30,7 +30,7 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 36,
+    "candidates_gathered": 37,
     "rows_retained": 13,
     "zero_result_portals": [
       "realitymix.cz",
@@ -64,6 +64,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b0852ff936674e566009d38/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -221,6 +229,14 @@
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-101770",
       "stage": "search_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b0d38e4dad403912805eb1c/",
+      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -572,6 +588,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b0852ff936674e566009d38/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach-5-kvetna/69dde076a0c8615d4501fb08/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/rokytnice-v-orlickych-horach/686ea7ab6f31736481066153/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/69eb516660d4ff9b2602fecf/",
@@ -611,7 +628,7 @@
       "house_area_m2": "324",
       "land_area_m2": "8738",
       "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b0852ff936674e566009d38/"
+        "https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b0d38e4dad403912805eb1c/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
