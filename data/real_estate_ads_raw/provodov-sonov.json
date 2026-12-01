@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 13,
-    "rows_retained": 5,
+    "rows_retained": 4,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -163,6 +163,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/provodov-sonov/6af1a4939456c5c28e02f717/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/provodov-sonov/6accca32880852bdbb036e4e/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -172,14 +180,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/provodov-sonov/6accc726d0fc8c70670d8005/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/provodov-sonov/6af1a4939456c5c28e02f717/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -294,8 +294,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/3861057612",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/3861057612",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -318,9 +328,9 @@
     "idnes-discovery-used-locality-id-cache",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/dum/provodov-sonov/6acce436c677d41423004b5a/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/provodov-sonov/6af1a4939456c5c28e02f717/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/provodov-sonov/6accca32880852bdbb036e4e/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/provodov-sonov/6accc726d0fc8c70670d8005/",
-    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/provodov-sonov/6af1a4939456c5c28e02f717/",
     "missing-page-url:house",
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/prodej-domy_vily.html",
@@ -328,6 +338,7 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Provodov-%C5%A0onov&form%5Bcena_mena%5D=1",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1515393100",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3559067724",
+    "stale-detail-fetch:3861057612:Failed to fetch https://www.sreality.cz/api/v1/estates/3861057612: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/797601868"
   ],
   "listings": [
@@ -382,24 +393,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/2473791564"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej zemědělské usedlosti 400 m², pozemek 8317 m²",
-      "location": "Provodov-Šonov, Náchod",
-      "property_type": "house",
-      "price": "5 490 000 Kč",
-      "house_area_m2": "400",
-      "land_area_m2": "8317",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/zemedelska-usedlost/provodov-sonov-kleny/3861057612"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/3861057612"
       ]
     },
     {

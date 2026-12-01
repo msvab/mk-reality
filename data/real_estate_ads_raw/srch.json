@@ -29,19 +29,21 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 2,
-    "candidates_gathered": 14,
-    "rows_retained": 3,
+    "workers_with_results": 0,
+    "candidates_gathered": 12,
+    "rows_retained": 0,
     "zero_result_portals": [
+      "reality.idnes.cz",
       "realitymix.cz",
-      "reality.aktualne.cz"
+      "reality.aktualne.cz",
+      "sreality.cz"
     ],
     "blocked_portals": []
   },
   "portal_status": {
     "reality.idnes.cz": {
-      "status": "ok",
-      "message": "Retained at least one detail-verified iDNES row."
+      "status": "no_results",
+      "message": "No retained in-scope iDNES rows."
     },
     "realitymix.cz": {
       "status": "no_results",
@@ -52,8 +54,8 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "ok",
-      "message": "Retained at least one detail-verified Sreality row."
+      "status": "no_results",
+      "message": "No retained in-scope Sreality rows."
     }
   },
   "fetch_attempts": [
@@ -67,11 +69,27 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/srch-pardubicka/69f902ace78c6f552400e805/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/srch-pardubicka/6a59f9caeee4c076f70879f7/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/srch-pardubicka/6a59f9caeee4c076f70879f7/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -149,14 +167,6 @@
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-47333",
       "stage": "search_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice-kratka/6a4e81f68dd5010fff0194f7/",
-      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -270,20 +280,22 @@
       "url": "https://www.sreality.cz/api/v1/estates/1400348748",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1400348748",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/2481045580",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/4265074764",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -310,8 +322,9 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/srch-pardubicka/69f902ace78c6f552400e805/",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/srch-pardubicka/6a59f9caeee4c076f70879f7/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/srch-na-vysluni/6a4566162ca2e8195408fe89/",
-    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/pardubice-kratka/6a4e81f68dd5010fff0194f7/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/srch/6a7da1632cafaef3ff06cc00/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/srch-na-vyhlidce/6a50c63cecac7cf91d04d9df/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/srch/6afe0c419c431ae7e2054045/",
@@ -321,63 +334,9 @@
     "missing-page-url:house",
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Srch&form%5Bcena_mena%5D=1",
+    "stale-detail-fetch:1400348748:Failed to fetch https://www.sreality.cz/api/v1/estates/1400348748: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2481045580",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/4265074764",
     "stale-detail-fetch:892067916:Failed to fetch https://www.sreality.cz/api/v1/estates/892067916: HTTP 404"
   ],
-  "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Dům s velkou zahradou",
-      "location": "Srch, okres Pardubice",
-      "property_type": "house",
-      "price": "5 900 000 Kč",
-      "house_area_m2": "95",
-      "land_area_m2": "1633",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/srch-pardubicka/69f902ace78c6f552400e805/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Pozemek mezi Pardubicemi a Hradcem Králové",
-      "location": "Srch, okres Pardubice",
-      "property_type": "land",
-      "price": "5 900 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1538",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/srch-pardubicka/6a59f9caeee4c076f70879f7/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 95 m², pozemek 1633 m²",
-      "location": "Srch, Pardubická, Pardubice",
-      "property_type": "house",
-      "price": "5 900 000 Kč",
-      "house_area_m2": "95",
-      "land_area_m2": "1633",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/srch-pardubicka/1400348748"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1400348748"
-      ]
-    }
-  ]
+  "listings": []
 }
