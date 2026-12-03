@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 66,
-    "rows_retained": 13,
+    "candidates_gathered": 67,
+    "rows_retained": 12,
     "zero_result_portals": [
       "reality.aktualne.cz"
     ],
@@ -234,6 +234,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici-zizkov/6b10055154db7697a60ab53b/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6afec3d8f676082892084b65/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -315,6 +323,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6891d3d204e66c16e50bbd34/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec20dab213453400e6764/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -443,14 +459,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec21b098311e71c068ff8/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec20dab213453400e6764/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -759,8 +767,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/2450247756",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2450247756",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -784,6 +802,7 @@
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6a300757a93ad0e36e0f815e/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici-zizkov/6b10055154db7697a60ab53b/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6afec3d8f676082892084b65/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici-pod-lesem/6a914266cbe66a3fb00510fc/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6ac3548b50c438a1150c7e64/",
@@ -794,6 +813,7 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici-17-listopadu/6a045df8e2f3f7b2830083be/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/69f218cc0cbd7609f20ec3ca/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6891d3d204e66c16e50bbd34/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec20dab213453400e6764/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec470f1f63ac7580e30af/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec4610a50b9efd1062a04/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec3ad2bd754195c054bf5/",
@@ -810,7 +830,6 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6b084bade2b6b3953304e47b/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec24d8f659bd5ef03d5be/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec21b098311e71c068ff8/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec20dab213453400e6764/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6a7dc23c0dcf22519007ed4b/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/689d95209052e542ce03c254/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6ac350a13599b0a018069b35/",
@@ -836,6 +855,7 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1393238092",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2206842956",
     "stale-detail-fetch:2346127436:Failed to fetch https://www.sreality.cz/api/v1/estates/2346127436: HTTP 404",
+    "stale-detail-fetch:2450247756:Failed to fetch https://www.sreality.cz/api/v1/estates/2450247756: HTTP 404",
     "stale-detail-fetch:3890868300:Failed to fetch https://www.sreality.cz/api/v1/estates/3890868300: HTTP 404"
   ],
   "listings": [
@@ -1049,25 +1069,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/1196700492"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej stavebního pozemku 1315 m²",
-      "location": "Ústí nad Orlicí, Ústí nad Orlicí",
-      "property_type": "land",
-      "price": "4 390 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1315",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/pozemek/bydleni/usti-nad-orlici/2450247756"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/2450247756",
-        "buildable-land"
       ]
     }
   ]

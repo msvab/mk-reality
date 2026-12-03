@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 16,
-    "rows_retained": 9,
+    "rows_retained": 7,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -72,6 +72,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/vsestary/6a87552e798447ef920e075b/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -330,8 +338,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/3515662412",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/3515662412",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -362,6 +380,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/vsestary/6a87552e798447ef920e075b/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/vsestary/6a303ea0413a915f1c06fbd8/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/vsestary/69e5dea1e963da39a5013ff6/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/vsestary/671209d5378560a8df08a3f5/",
@@ -372,6 +391,7 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=V%C5%A1estary&form%5Bcena_mena%5D=1",
     "detail-fallback-page:https://reality.aktualne.cz/detail/vsestary/prodej-pozemku-vsestary-1-073m2-8433537.html",
     "detail-fallback-page:https://reality.aktualne.cz/detail/vsestary/prodej-souboru-dvou-rodinnych-domku-s-velkorysou-zahradou-a-truhlarskou-dilnou-v-malebne-lokalite-vs-8524209.html",
+    "stale-detail-fetch:3515662412:Failed to fetch https://www.sreality.cz/api/v1/estates/3515662412: HTTP 404",
     "stale-detail-fetch:3657146444:Failed to fetch https://www.sreality.cz/api/v1/estates/3657146444: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/664396364"
   ],
@@ -388,23 +408,6 @@
       "land_area_m2": "1500",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/dum/vsestary/6af4496c81379b88310c9876/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej rodinného domu 155 m2, Všestary - Rozběřice",
-      "location": "Všestary, okres Hradec Králové",
-      "property_type": "house",
-      "price": "13 900 000 Kč",
-      "house_area_m2": "155",
-      "land_area_m2": "1232",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/vsestary/6a87552e798447ef920e075b/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
@@ -480,24 +483,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/3318743116"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 155 m², pozemek 1232 m²",
-      "location": "Všestary, Hradec Králové",
-      "property_type": "house",
-      "price": "13 900 000 Kč",
-      "house_area_m2": "155",
-      "land_area_m2": "1232",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/vsestary-rozberice/3515662412"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/3515662412"
       ]
     },
     {
