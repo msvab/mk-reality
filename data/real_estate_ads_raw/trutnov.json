@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 216,
-    "rows_retained": 81,
+    "candidates_gathered": 209,
+    "rows_retained": 75,
     "zero_result_portals": [
       "reality.aktualne.cz"
     ],
@@ -59,6 +59,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6888840c5e5930b124004d1c/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/trutnov-k-remizku/6b0fec52184091930d0fa0ab/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -263,6 +271,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6ac74909b02265cef60af681/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -898,14 +914,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/trutnov-k-remizku/6b0fec52184091930d0fa0ab/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/trutnov/6afd98f6a7c846d24108eb36/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -1042,6 +1050,22 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/67226e5f79a1c5217f0d3189/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6aec8475ee17aaa4b403e480/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/625b4a7a8fea6373c54f9094/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -1114,30 +1138,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b082bd4972571bcbc04d956/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b08296f0e005cb8460faea9/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b08251d8f8b7a3879072703/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/68f618afb4f75529b60a99dc/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -1147,14 +1147,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/68f890de06cba9ad610349cd/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6aec8475ee17aaa4b403e480/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -1211,6 +1203,14 @@
     {
       "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/trutnov/stavebni-pozemek-20139m-libec-trutnov-8349179.html",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "realitymix.cz",
+      "url": "https://realitymix.cz/detail/trutnov/prodej-rodinneho-domu-103-m-trutnov-ul-k-remizku-8776291.html",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -1290,11 +1290,27 @@
     },
     {
       "portal": "realitymix.cz",
+      "url": "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2383-m-trutnov-trutnov-porici-8748791.html",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Požadovaný inzerát již není v naší databázi"
+    },
+    {
+      "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-1948-m-trutnov-ul-bohuslavice-8748763.html",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "realitymix.cz",
+      "url": "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-1948-m-trutnov-ul-bohuslavice-8748763.html",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Požadovaný inzerát již není v naší databázi"
     },
     {
       "portal": "realitymix.cz",
@@ -1314,6 +1330,14 @@
     },
     {
       "portal": "realitymix.cz",
+      "url": "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-1793-m-trutnov-bohuslavice-8748755.html",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Požadovaný inzerát již není v naší databázi"
+    },
+    {
+      "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2394-m-trutnov-8716711.html",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -1322,11 +1346,27 @@
     },
     {
       "portal": "realitymix.cz",
+      "url": "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2394-m-trutnov-8716711.html",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Požadovaný inzerát již není v naší databázi"
+    },
+    {
+      "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2372-m-trutnov-8748757.html",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "realitymix.cz",
+      "url": "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2372-m-trutnov-8748757.html",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Požadovaný inzerát již není v naší databázi"
     },
     {
       "portal": "realitymix.cz",
@@ -1514,14 +1554,6 @@
     },
     {
       "portal": "realitymix.cz",
-      "url": "https://realitymix.cz/detail/trutnov/prodej-rodinneho-domu-103-m-trutnov-ul-k-remizku-8776291.html",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/trutnov/prodej-rodinneho-domu-327-m-trutnov-babi-8771195.html",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -1579,14 +1611,6 @@
     {
       "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/search?category_type_cb=1&category_main_cb=3&locality_country_id=112&locality_entity_id=2877&locality_entity_type=municipality&estate_area_from=1000&limit=60&page=1",
-      "stage": "land_search_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/search?category_type_cb=1&category_main_cb=3&locality_country_id=112&locality_entity_id=2877&locality_entity_type=municipality&estate_area_from=1000&limit=60&page=2",
       "stage": "land_search_fetch",
       "attempt": 1,
       "status": "ok",
@@ -1768,23 +1792,7 @@
     },
     {
       "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/1741623372",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/174186572",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/1745358924",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -1863,14 +1871,6 @@
     {
       "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/1896026188",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/1950425164",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -2013,14 +2013,6 @@
     {
       "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/2635534412",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/2708545612",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -2256,14 +2248,6 @@
     },
     {
       "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/3610972236",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/3648578636",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -2491,18 +2475,16 @@
       "url": "https://www.sreality.cz/api/v1/estates/837849164",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
+      "status": "ok",
+      "http_status": 200
     },
     {
       "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/837849164",
+      "url": "https://www.sreality.cz/api/v1/estates/849886044",
       "stage": "detail_fetch",
-      "attempt": 2,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
     },
     {
       "portal": "sreality.cz",
@@ -2511,10 +2493,19 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/951597916",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
     }
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6ac74909b02265cef60af681/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/trutnov-u-druzstva/6ae1abb36d77afe19d08db8d/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/trutnov-k-vebrovce/69f48d1f05a439461b01b445/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/trutnov-serikova/69de81bc4cc3b8e7570b5104/",
@@ -2548,6 +2539,8 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/trutnov-zahradni-mesto/6ae9cdb5aab5d20e890a941e/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/trutnov/69d89bbe595a5f96d70a75b4/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/trutnov/69c6517a815842fae10895c4/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/67226e5f79a1c5217f0d3189/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6aec8475ee17aaa4b403e480/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/625b4a7a8fea6373c54f9094/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b0927bba7e47c1de40da0d6/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b083bd4cca1affaaf01c7b2/",
@@ -2557,18 +2550,19 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b0838273e35e2567000ba9e/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b0834dd8388fbdadd05e6a5/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b082bf5266461b2c60c060a/",
-    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b082bd4972571bcbc04d956/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b08296f0e005cb8460faea9/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b08251d8f8b7a3879072703/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/68f618afb4f75529b60a99dc/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/68f890de06cba9ad610349cd/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6aec8475ee17aaa4b403e480/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6a181e650c3bdd7dfa091c6f/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6ac618126ae90e65e50928d6/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6ac4fd0b4810930eb005fb54/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/695a5313aa8f3fd49b01369e/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6b0812960820efb3fc01eea7/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trutnov-horska/6a0314e9155d7307df060169/",
+    "removed-fallback-page:https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2383-m-trutnov-trutnov-porici-8748791.html",
+    "removed-fallback-page:https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-1948-m-trutnov-ul-bohuslavice-8748763.html",
+    "removed-fallback-page:https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-1793-m-trutnov-bohuslavice-8748755.html",
+    "removed-fallback-page:https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2394-m-trutnov-8716711.html",
+    "removed-fallback-page:https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2372-m-trutnov-8748757.html",
     "removed-fallback-page:https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2437-m-trutnov-8309109.html",
     "removed-fallback-page:https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-1831-m-trutnov-8359609.html",
     "removed-fallback-page:https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-1793-m-bohuslavice-nad-upou-8336755.html",
@@ -2594,15 +2588,12 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1637490764",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1669967948",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1720299596",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/1741623372",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/174186572",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/1745358924",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/181351500",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1820962892",
     "stale-detail-fetch:1825042508:Failed to fetch https://www.sreality.cz/api/v1/estates/1825042508: HTTP 404",
     "stale-detail-fetch:1853153356:Failed to fetch https://www.sreality.cz/api/v1/estates/1853153356: HTTP 404",
     "stale-detail-fetch:18641740:Failed to fetch https://www.sreality.cz/api/v1/estates/18641740: HTTP 404",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/1950425164",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1971862364",
     "stale-detail-fetch:2063257676:Failed to fetch https://www.sreality.cz/api/v1/estates/2063257676: HTTP 404",
     "stale-detail-fetch:2086862924:Failed to fetch https://www.sreality.cz/api/v1/estates/2086862924: HTTP 404",
@@ -2611,7 +2602,6 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2319556684",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2424942668",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2609492044",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/2708545612",
     "stale-detail-fetch:2710757452:Failed to fetch https://www.sreality.cz/api/v1/estates/2710757452: HTTP 404",
     "stale-detail-fetch:2791034956:Failed to fetch https://www.sreality.cz/api/v1/estates/2791034956: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2907243084",
@@ -2622,12 +2612,12 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3150918732",
     "stale-detail-fetch:3153928268:Failed to fetch https://www.sreality.cz/api/v1/estates/3153928268: HTTP 404",
     "stale-detail-fetch:3181527884:Failed to fetch https://www.sreality.cz/api/v1/estates/3181527884: HTTP 404",
+    "missing-price:https://www.sreality.cz/api/v1/estates/3227783244",
     "stale-detail-fetch:3230548812:Failed to fetch https://www.sreality.cz/api/v1/estates/3230548812: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3354645580",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3402576972",
     "stale-detail-fetch:3491291212:Failed to fetch https://www.sreality.cz/api/v1/estates/3491291212: HTTP 404",
     "missing-price:https://www.sreality.cz/api/v1/estates/3593236556",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/3610972236",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3648578636",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3696948044",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3742863436",
@@ -2647,7 +2637,8 @@
     "stale-detail-fetch:740552780:Failed to fetch https://www.sreality.cz/api/v1/estates/740552780: HTTP 404",
     "stale-detail-fetch:803532876:Failed to fetch https://www.sreality.cz/api/v1/estates/803532876: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/831107148",
-    "stale-detail-fetch:837849164:Failed to fetch https://www.sreality.cz/api/v1/estates/837849164: HTTP 404"
+    "non-buildable-land:https://www.sreality.cz/api/v1/estates/849886044",
+    "non-buildable-land:https://www.sreality.cz/api/v1/estates/951597916"
   ],
   "listings": [
     {
@@ -2680,23 +2671,6 @@
       "land_area_m2": "1039",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/dum/trutnov-k-remizku/6b0fec52184091930d0fa0ab/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej rodinného domu 196 m2 Náchodská, Trutnov",
-      "location": "Trutnov, okres Trutnov",
-      "property_type": "house",
-      "price": "9 990 000 Kč",
-      "house_area_m2": "196",
-      "land_area_m2": "1869",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/trutnov-nachodska/6ad5fa1ec834d9f09f09acbd/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
@@ -3116,24 +3090,6 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Prodej pozemku k bydlení, 2383 m2, Trutnov, Trutnov Poříčí",
-      "location": "Trutnov, okres Trutnov",
-      "property_type": "land",
-      "price": "3 574 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "2383",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/trutnov/6ac74909b02265cef60af681/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
       "title": "Prodej stavebního pozemku 1469 m2 Nad Poříčskou, Trutnov",
       "location": "Trutnov, okres Trutnov",
       "property_type": "land",
@@ -3295,6 +3251,23 @@
       "portal": [
         "reality.idnes.cz"
       ],
+      "title": "Prodej rodinného domu 196 m2 Náchodská, Trutnov",
+      "location": "Trutnov, okres Trutnov",
+      "property_type": "house",
+      "price": "Cena na vyžádání",
+      "house_area_m2": "196",
+      "land_area_m2": "1869",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/dum/trutnov-nachodska/6ad5fa1ec834d9f09f09acbd/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz"
+      ]
+    },
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
       "title": "Prodej rodinného domu s rozsáhlým pozemkem, Bohuslavice nad Úpou",
       "location": "Trutnov, okres Trutnov",
       "property_type": "house",
@@ -3306,23 +3279,6 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "realitymix.cz"
-      ],
-      "title": "Prodej rodinného domu 196 m2 Náchodská, Trutnov",
-      "location": "Náchodská, Poříčí, Trutnov",
-      "property_type": "house",
-      "price": "9 990 000 Kč",
-      "house_area_m2": "196",
-      "land_area_m2": "1869",
-      "urls": [
-        "https://realitymix.cz/detail/trutnov/prodej-rodinneho-domu-196-m2-nachodska-trutnov-8727517.html"
-      ],
-      "notes": [
-        "detail-url-verified:realitymix.cz"
       ]
     },
     {
@@ -3487,40 +3443,6 @@
       "portal": [
         "realitymix.cz"
       ],
-      "title": "Prodej pozemku k bydlení, 2383 m², Trutnov, Trutnov Poříčí",
-      "location": "Trutnov",
-      "property_type": "land",
-      "price": "3 574 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "2383",
-      "urls": [
-        "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2383-m-trutnov-trutnov-porici-8748791.html"
-      ],
-      "notes": [
-        "detail-url-verified:realitymix.cz"
-      ]
-    },
-    {
-      "portal": [
-        "realitymix.cz"
-      ],
-      "title": "Prodej pozemku k bydlení, 1948 m², Trutnov, ul. Bohuslavice",
-      "location": "Trutnov",
-      "property_type": "land",
-      "price": "3 506 500 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1948",
-      "urls": [
-        "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-1948-m-trutnov-ul-bohuslavice-8748763.html"
-      ],
-      "notes": [
-        "detail-url-verified:realitymix.cz"
-      ]
-    },
-    {
-      "portal": [
-        "realitymix.cz"
-      ],
       "title": "Prodej stavebního pozemku 1469 m2 Nad Poříčskou, Trutnov",
       "location": "Nad Poříčskou, Dolní Předměstí, Trutnov",
       "property_type": "land",
@@ -3539,23 +3461,6 @@
       "portal": [
         "realitymix.cz"
       ],
-      "title": "Prodej pozemku k bydlení, 1793 m², Trutnov - Bohuslavice",
-      "location": "Trutnov",
-      "property_type": "land",
-      "price": "3 227 400 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1793",
-      "urls": [
-        "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-1793-m-trutnov-bohuslavice-8748755.html"
-      ],
-      "notes": [
-        "detail-url-verified:realitymix.cz"
-      ]
-    },
-    {
-      "portal": [
-        "realitymix.cz"
-      ],
       "title": "Stavební pozemek 20139m², Libeč - Trutnov",
       "location": "Trutnov",
       "property_type": "land",
@@ -3568,40 +3473,6 @@
       "notes": [
         "detail-url-verified:realitymix.cz",
         "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "realitymix.cz"
-      ],
-      "title": "Prodej pozemku k bydlení, 2394 m², Trutnov",
-      "location": "Trutnov",
-      "property_type": "land",
-      "price": "2 992 500 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "2394",
-      "urls": [
-        "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2394-m-trutnov-8716711.html"
-      ],
-      "notes": [
-        "detail-url-verified:realitymix.cz"
-      ]
-    },
-    {
-      "portal": [
-        "realitymix.cz"
-      ],
-      "title": "Prodej pozemku k bydlení, 2372 m², Trutnov",
-      "location": "Trutnov",
-      "property_type": "land",
-      "price": "1 999 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "2372",
-      "urls": [
-        "https://realitymix.cz/detail/trutnov/prodej-pozemku-k-bydleni-2372-m-trutnov-8748757.html"
-      ],
-      "notes": [
-        "detail-url-verified:realitymix.cz"
       ]
     },
     {
@@ -3659,6 +3530,23 @@
     },
     {
       "portal": [
+        "realitymix.cz"
+      ],
+      "title": "Prodej rodinného domu 196 m2 Náchodská, Trutnov",
+      "location": "Náchodská, Poříčí, Trutnov",
+      "property_type": "house",
+      "price": "Cena na vyžádání",
+      "house_area_m2": "196",
+      "land_area_m2": "1869",
+      "urls": [
+        "https://realitymix.cz/detail/trutnov/prodej-rodinneho-domu-196-m2-nachodska-trutnov-8727517.html"
+      ],
+      "notes": [
+        "detail-url-verified:realitymix.cz"
+      ]
+    },
+    {
+      "portal": [
         "sreality.cz"
       ],
       "title": "Prodej rodinného domu 715 m², pozemek 1494 m²",
@@ -3691,24 +3579,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/2052939852"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 196 m², pozemek 1869 m²",
-      "location": "Trutnov, Náchodská, Trutnov",
-      "property_type": "house",
-      "price": "9 990 000 Kč",
-      "house_area_m2": "196",
-      "land_area_m2": "1869",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/trutnov-porici-nachodska/3227783244"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/3227783244"
       ]
     },
     {
@@ -3901,24 +3771,6 @@
       "portal": [
         "sreality.cz"
       ],
-      "title": "Prodej rodinného domu 109 m², pozemek 1997 m²",
-      "location": "Trutnov, Trutnov",
-      "property_type": "house",
-      "price": "3 790 000 Kč",
-      "house_area_m2": "109",
-      "land_area_m2": "1997",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/trutnov-stary-rokytnik/1703714892"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1703714892"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
       "title": "Prodej stavebního pozemku 1018 m²",
       "location": "Trutnov, Na Terase, Trutnov",
       "property_type": "land",
@@ -3957,6 +3809,24 @@
       "portal": [
         "sreality.cz"
       ],
+      "title": "Prodej rodinného domu 76 m², pozemek 1997 m²",
+      "location": "Trutnov, Trutnov",
+      "property_type": "house",
+      "price": "3 590 000 Kč",
+      "house_area_m2": "76",
+      "land_area_m2": "1997",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/trutnov-stary-rokytnik/1703714892"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/1703714892"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
       "title": "Prodej stavebního pozemku 1011 m²",
       "location": "Trutnov, Na Terase, Trutnov",
       "property_type": "land",
@@ -3988,6 +3858,25 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/103903820",
+        "buildable-land"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej stavebního pozemku 3084 m²",
+      "location": "Trutnov, Sedloňovská, Trutnov",
+      "property_type": "land",
+      "price": "3 300 000 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "3084",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/pozemek/bydleni/trutnov-lhota-sedlonovska/837849164"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/837849164",
         "buildable-land"
       ]
     },

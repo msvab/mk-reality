@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 21,
-    "rows_retained": 5,
+    "candidates_gathered": 23,
+    "rows_retained": 6,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -100,6 +100,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/horice-vsehrdova/6a4ff9c70791a9f81f0b991f/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/horice-svestkova/6b12801dda764fe94309b528/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -253,6 +261,14 @@
     },
     {
       "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2064503628",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/2330570828",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -376,6 +392,7 @@
     "idnes-discovery-used-locality-id-cache",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/horice-janakova/67c6bc802058ea1bd10ad777/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/horice-vsehrdova/6a4ff9c70791a9f81f0b991f/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/horice-svestkova/6b12801dda764fe94309b528/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/horice-tylova/6b0fdcf29b776183420c1cc5/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/horice-k-obelisku/6af5c1cbc8212ad6b60424c6/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/horice-karlova/6a2a707ae4ca22d3a50a70e9/",
@@ -435,11 +452,29 @@
       "portal": [
         "sreality.cz"
       ],
-      "title": "Prodej rodinného domu 427 m², pozemek 1520 m²",
+      "title": "Prodej rodinného domu 520 m², pozemek 1389 m²",
+      "location": "Hořice, Maixnerova, Jičín",
+      "property_type": "house",
+      "price": "10 900 000 Kč",
+      "house_area_m2": "520",
+      "land_area_m2": "1389",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/horice-maixnerova/2064503628"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/2064503628"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej rodinného domu 172 m², pozemek 1520 m²",
       "location": "Hořice, Jičín",
       "property_type": "house",
       "price": "7 490 000 Kč",
-      "house_area_m2": "427",
+      "house_area_m2": "172",
       "land_area_m2": "1520",
       "urls": [
         "https://www.sreality.cz/detail/prodej/dum/rodinny/horice-chlum/2330570828"
@@ -474,7 +509,7 @@
       "title": "Prodej stavebního pozemku 3538 m²",
       "location": "Hořice, Jičín",
       "property_type": "land",
-      "price": "4 068 700 Kč",
+      "price": "3 990 864 Kč",
       "house_area_m2": "unknown",
       "land_area_m2": "3538",
       "urls": [

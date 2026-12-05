@@ -29,11 +29,10 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 1,
-    "candidates_gathered": 17,
-    "rows_retained": 2,
+    "workers_with_results": 2,
+    "candidates_gathered": 19,
+    "rows_retained": 3,
     "zero_result_portals": [
-      "reality.idnes.cz",
       "realitymix.cz",
       "reality.aktualne.cz"
     ],
@@ -41,8 +40,8 @@
   },
   "portal_status": {
     "reality.idnes.cz": {
-      "status": "no_results",
-      "message": "No retained in-scope iDNES rows."
+      "status": "ok",
+      "message": "Retained at least one detail-verified iDNES row."
     },
     "realitymix.cz": {
       "status": "no_results",
@@ -141,6 +140,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/starkov/6b080345604350ae7402155a/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/starkov/6b11274e781124736b0816c9/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -328,6 +335,14 @@
     },
     {
       "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/3343671372",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/3759984716",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -364,9 +379,28 @@
     "stale-detail-fetch:1472733260:Failed to fetch https://www.sreality.cz/api/v1/estates/1472733260: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3099639884",
     "stale-detail-fetch:3228356684:Failed to fetch https://www.sreality.cz/api/v1/estates/3228356684: HTTP 404",
+    "non-buildable-land:https://www.sreality.cz/api/v1/estates/3343671372",
     "stale-detail-fetch:3759984716:Failed to fetch https://www.sreality.cz/api/v1/estates/3759984716: HTTP 404"
   ],
   "listings": [
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Prodej pozemku k bydlení, 1506 m2, Stárkov",
+      "location": "Stárkov, okres Náchod",
+      "property_type": "land",
+      "price": "1 500 000 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "1506",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/pozemek/starkov/6b11274e781124736b0816c9/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz",
+        "buildable-land"
+      ]
+    },
     {
       "portal": [
         "sreality.cz"

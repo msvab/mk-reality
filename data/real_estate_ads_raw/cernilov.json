@@ -29,14 +29,13 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 0,
+    "workers_with_results": 1,
     "candidates_gathered": 7,
-    "rows_retained": 0,
+    "rows_retained": 1,
     "zero_result_portals": [
       "reality.idnes.cz",
       "realitymix.cz",
-      "reality.aktualne.cz",
-      "sreality.cz"
+      "reality.aktualne.cz"
     ],
     "blocked_portals": []
   },
@@ -54,8 +53,8 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "no_results",
-      "message": "No retained in-scope Sreality rows."
+      "status": "ok",
+      "message": "Retained at least one detail-verified Sreality row."
     }
   },
   "fetch_attempts": [
@@ -109,23 +108,15 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/cernilov/6a8300b6bcfa8e581b001bc4/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/cernilov/6a2d185bfbc4cb0e2d0f1f96/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/cernilov/6a951f7856a89d1ab5056f3c/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/cernilov/6a8300b6bcfa8e581b001bc4/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -228,13 +219,20 @@
       "status": "not_found",
       "http_status": 404,
       "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/3494731852",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
     }
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/cernilov/6a8300b6bcfa8e581b001bc4/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/cernilov/6a2d185bfbc4cb0e2d0f1f96/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/cernilov/6a951f7856a89d1ab5056f3c/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/cernilov/6a8300b6bcfa8e581b001bc4/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/cernilov/6a63696a138c631a2a09d397/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/cernilov/67ff3ce331c357df4b01e429/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/cernilov/67ff3e0ded410655c60dea76/",
@@ -243,5 +241,24 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=%C4%8Cernilov&form%5Bcena_mena%5D=1",
     "stale-detail-fetch:2571886668:Failed to fetch https://www.sreality.cz/api/v1/estates/2571886668: HTTP 404"
   ],
-  "listings": []
+  "listings": [
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej rodinného domu 300 m², pozemek 1525 m²",
+      "location": "Černilov, Hradec Králové",
+      "property_type": "house",
+      "price": "7 900 000 Kč",
+      "house_area_m2": "300",
+      "land_area_m2": "1525",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/cernilov/3494731852"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/3494731852"
+      ]
+    }
+  ]
 }

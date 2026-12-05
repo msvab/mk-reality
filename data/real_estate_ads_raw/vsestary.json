@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 16,
-    "rows_retained": 7,
+    "candidates_gathered": 18,
+    "rows_retained": 9,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -67,22 +67,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/vsestary/6a87552e798447ef920e075b/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/vsestary/6a87552e798447ef920e075b/",
-      "stage": "detail_parse",
-      "attempt": 1,
-      "status": "fallback_page",
-      "message": "Detail URL returned fallback or non-detail content."
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/vsestary/6a68672335d99022db0d36cf/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -104,6 +88,22 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/vsestary/6a87552e798447ef920e075b/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/vsestary/6a87552e798447ef920e075b/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -165,6 +165,14 @@
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-142221",
       "stage": "search_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/vsestary/6b114572c5e95e00d70a0fd4/",
+      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -319,6 +327,14 @@
     },
     {
       "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/305946700",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/3267314508",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -417,6 +433,23 @@
       "portal": [
         "reality.idnes.cz"
       ],
+      "title": "Prodej rodinného domu 155 m2, Všestary - Rozběřice",
+      "location": "Všestary, okres Hradec Králové",
+      "property_type": "house",
+      "price": "13 900 000 Kč",
+      "house_area_m2": "155",
+      "land_area_m2": "1232",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/dum/vsestary/6b114572c5e95e00d70a0fd4/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz"
+      ]
+    },
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
       "title": "Prodej stavebního pozemku 1671 m2",
       "location": "Všestary, okres Hradec Králové",
       "property_type": "land",
@@ -456,7 +489,7 @@
       "title": "Prodej stavebního pozemku 1432 m2, Všestary - Rosnice",
       "location": "Všestary, okres Hradec Králové",
       "property_type": "land",
-      "price": "4 654 000 Kč",
+      "price": "4 550 000 Kč",
       "house_area_m2": "unknown",
       "land_area_m2": "1432",
       "urls": [
@@ -489,6 +522,24 @@
       "portal": [
         "sreality.cz"
       ],
+      "title": "Prodej rodinného domu 155 m², pozemek 1232 m²",
+      "location": "Všestary, Hradec Králové",
+      "property_type": "house",
+      "price": "13 900 000 Kč",
+      "house_area_m2": "155",
+      "land_area_m2": "1232",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/vsestary-rozberice/305946700"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/305946700"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
       "title": "Prodej stavebního pozemku 1671 m²",
       "location": "Všestary, Hradec Králové",
       "property_type": "land",
@@ -511,7 +562,7 @@
       "title": "Prodej stavebního pozemku 1432 m²",
       "location": "Všestary, Hradec Králové",
       "property_type": "land",
-      "price": "4 654 000 Kč",
+      "price": "4 550 000 Kč",
       "house_area_m2": "unknown",
       "land_area_m2": "1432",
       "urls": [

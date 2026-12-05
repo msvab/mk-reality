@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 35,
-    "rows_retained": 5,
+    "candidates_gathered": 40,
+    "rows_retained": 4,
     "zero_result_portals": [
       "reality.aktualne.cz"
     ],
@@ -79,6 +79,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/69aedd09645e9176190b54b8/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -242,6 +250,22 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/685909470e0bcd7d240cecc2/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6aedba59638e06d5300c3a52/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6a848540d642c94986094d2f/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -250,7 +274,7 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/68b0081193cfb13bc60d5e6e/",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6b082d9617ce1c90a10ca199/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -258,7 +282,31 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/685909470e0bcd7d240cecc2/",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6b08345773392a16d403f39e/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6b093565b25e822c2505dc14/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/690cb396f504571756097dd9/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/68b0081193cfb13bc60d5e6e/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -519,6 +567,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/69aedd09645e9176190b54b8/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nove-mesto-nad-metuji-lesni/6a9ec829e90ca050a30451c1/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nove-mesto-nad-metuji-rezek/69991032788d156d9209e3bf/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/68eb7613f4e8379a6207acaa/",
@@ -528,9 +577,14 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji-v-aleji/6ad8bc7652df671f340f98da/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/nove-mesto-nad-metuji/6afec37169bc3441bc02c941/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nove-mesto-nad-metuji-vrchovinska/6b043844dea1b3a4c60b7208/",
-    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6a848540d642c94986094d2f/",
-    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/68b0081193cfb13bc60d5e6e/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/685909470e0bcd7d240cecc2/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6aedba59638e06d5300c3a52/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6a848540d642c94986094d2f/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6b082d9617ce1c90a10ca199/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6b08345773392a16d403f39e/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6b093565b25e822c2505dc14/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/690cb396f504571756097dd9/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/68b0081193cfb13bc60d5e6e/",
     "removed-fallback-page:https://realitymix.cz/detail/nove-mesto-nad-metuji/prodej-domy-rodinny-281-m2-lesni-1148-54901-nove-mesto-nad-metuji-nachod-id-88581-8690733.html",
     "removed-fallback-page:https://realitymix.cz/detail/nove-mesto-nad-metuji/prodej-pozemku-k-bydleni-v-novem-meste-nad-metuji-8578121.html",
     "removed-fallback-page:https://realitymix.cz/detail/nove-mesto-nad-metuji/prodej-stavebniho-pozemku-3-112-m2-8430099.html",
@@ -582,24 +636,6 @@
       "land_area_m2": "4081",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/6a87ce3aa7dd64b8c6006d6d/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Pozemek u Nového Města nad Metují s panoramatickým výhledem",
-      "location": "Nové Město nad Metují, okres Náchod",
-      "property_type": "land",
-      "price": "3 250 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "3276",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/nove-mesto-nad-metuji/69aedd09645e9176190b54b8/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz",

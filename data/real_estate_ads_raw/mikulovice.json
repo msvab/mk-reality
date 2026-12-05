@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 21,
-    "rows_retained": 6,
+    "candidates_gathered": 23,
+    "rows_retained": 7,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -148,6 +148,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/mikulovice-dlouha/6ac52d59f9e2117cf507c0e6/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/mikulovice-u-frycaku/6b12d40f0bf28a86090bf87a/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -389,6 +397,14 @@
     },
     {
       "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/4190330956",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/45944908",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -436,6 +452,7 @@
     "detail-fallback-page:https://reality.aktualne.cz/detail/mikulovice/rodinny-dum-v-mikulovicich-klidne-bydleni-se-zahradou-a-velkym-potencialem-8604629.html",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3768787020",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/411730508",
+    "non-buildable-land:https://www.sreality.cz/api/v1/estates/4190330956",
     "stale-detail-fetch:45944908:Failed to fetch https://www.sreality.cz/api/v1/estates/45944908: HTTP 404"
   ],
   "listings": [
@@ -485,6 +502,24 @@
       "land_area_m2": "1297",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/pozemek/mikulovice/6ad7b5d32314a46dc20a4096/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz",
+        "buildable-land"
+      ]
+    },
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Prodej stavebního pozemku 1 253 m2 - klidná lokalita, kompletní sítě",
+      "location": "Mikulovice, okres Pardubice",
+      "property_type": "land",
+      "price": "10 512 670 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "1253",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/pozemek/mikulovice-u-frycaku/6b12d40f0bf28a86090bf87a/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz",
