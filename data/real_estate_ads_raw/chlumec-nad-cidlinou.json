@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 52,
-    "rows_retained": 13,
+    "rows_retained": 12,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -267,6 +267,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou/6b148cc748ea8155380776c9/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-klicperovo-namesti/6abb81288f8ad9ce04005394/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -340,14 +348,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-palackeho/6a24578c7d28a4240f0ffae7/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou/6a0ddef22e3ef7b4cc0d7fd7/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -618,8 +618,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/215781452",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/215781452",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -741,6 +751,7 @@
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-machova/6ac4ac413b47f78fe109d2ea/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-spravedlnost/698ae1aa66b6c591f20ee5a5/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chlumec-nad-cidlinou/6aacebb3d66202a1af0b37c7/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou/6b148cc748ea8155380776c9/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-kozelkova/6ad912d46f3fe2a4120147c3/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-na-lukach/6ae776c2e83c88d8810b8c51/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-palackeho/6ae450faa84b25df25052d51/",
@@ -750,7 +761,6 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-gollova/6a3e0a83a401e0070d0e6ed4/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-na-vinici/6a679f08d7f2a4dc36094a44/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-palackeho/6a24578c7d28a4240f0ffae7/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou/6a0ddef22e3ef7b4cc0d7fd7/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-spravedlnost/69abca9262bef6590c000496/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/chlumec-nad-cidlinou/5f03a26737ba4d4cdb674ea3/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/chlumec-nad-cidlinou/6b03f827f351b7d62f023375/",
@@ -772,6 +782,7 @@
     "stale-detail-fetch:1513689164:Failed to fetch https://www.sreality.cz/api/v1/estates/1513689164: HTTP 404",
     "missing-price:https://www.sreality.cz/api/v1/estates/173376076",
     "missing-price:https://www.sreality.cz/api/v1/estates/2017005644",
+    "stale-detail-fetch:215781452:Failed to fetch https://www.sreality.cz/api/v1/estates/215781452: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2285556812",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2300588876",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2709918284",
@@ -978,25 +989,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/3347832908",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej stavebního pozemku 1021 m²",
-      "location": "Chlumec nad Cidlinou, Hradec Králové",
-      "property_type": "land",
-      "price": "3 471 400 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1021",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/pozemek/bydleni/chlumec-nad-cidlinou/215781452"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/215781452",
         "buildable-land"
       ]
     },

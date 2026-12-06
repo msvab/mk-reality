@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 34,
-    "rows_retained": 8,
+    "rows_retained": 7,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -516,8 +516,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/2996932684",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2996932684",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -626,6 +636,7 @@
     "stale-detail-fetch:2576588876:Failed to fetch https://www.sreality.cz/api/v1/estates/2576588876: HTTP 404",
     "missing-price:https://www.sreality.cz/api/v1/estates/292479052",
     "missing-price:https://www.sreality.cz/api/v1/estates/2927874124",
+    "stale-detail-fetch:2996932684:Failed to fetch https://www.sreality.cz/api/v1/estates/2996932684: HTTP 404",
     "stale-detail-fetch:303645260:Failed to fetch https://www.sreality.cz/api/v1/estates/303645260: HTTP 404",
     "stale-detail-fetch:4034629708:Failed to fetch https://www.sreality.cz/api/v1/estates/4034629708: HTTP 404",
     "stale-detail-fetch:4146311244:Failed to fetch https://www.sreality.cz/api/v1/estates/4146311244: HTTP 404",
@@ -754,25 +765,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/216694860",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej pozemku 1499 m²",
-      "location": "Rokytnice v Orlických horách, Rychnov nad Kněžnou",
-      "property_type": "land",
-      "price": "1 499 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1499",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/pozemek/ostatni/rokytnice-v-orlickych-horach/2996932684"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/2996932684",
         "buildable-land"
       ]
     }

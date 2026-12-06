@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 13,
-    "rows_retained": 2,
+    "candidates_gathered": 15,
+    "rows_retained": 3,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -93,6 +93,14 @@
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-140449",
       "stage": "search_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/rohovladova-bela/6b140c1e0fcb04288c0cf1e4/",
+      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -248,6 +256,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/4151468108",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
     }
   ],
   "gaps": [
@@ -266,7 +282,8 @@
     "outside-municipality:https://reality.idnes.cz/detail/prodej/pozemek/kricen/689cccc5c4d60699820e7eb4/",
     "missing-page-url:house",
     "missing-page-url:land",
-    "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Rohovl%C3%A1dova+B%C4%9Bl%C3%A1&form%5Bcena_mena%5D=1"
+    "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Rohovl%C3%A1dova+B%C4%9Bl%C3%A1&form%5Bcena_mena%5D=1",
+    "missing-price:https://www.sreality.cz/api/v1/estates/4151468108"
   ],
   "listings": [
     {
@@ -281,6 +298,23 @@
       "land_area_m2": "1396",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/dum/rohovladova-bela/6ac5ee3d8ad1736bd1051a33/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz"
+      ]
+    },
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Prodej pozemku 2835m2 se zemědělskou usedlostí 348 m2, Rohovládova Bělá",
+      "location": "Rohovládova Bělá, okres Pardubice",
+      "property_type": "house",
+      "price": "Cena na vyžádání",
+      "house_area_m2": "348",
+      "land_area_m2": "2835",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/dum/rohovladova-bela/6b140c1e0fcb04288c0cf1e4/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"

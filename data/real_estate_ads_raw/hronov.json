@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 36,
-    "rows_retained": 9,
+    "candidates_gathered": 35,
+    "rows_retained": 8,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -67,27 +67,19 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/hronov/6b112fc950859e2504073f47/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/hronov/6a8d524372ee98c9b70120fa/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/hronov/6ab659f50acc96e4550b288b/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/hronov/6ab659f50acc96e4550b288b/",
-      "stage": "detail_parse",
-      "attempt": 1,
-      "status": "fallback_page",
-      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -112,6 +104,30 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/hronov/6af1a142ec0c1463380f83fe/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/hronov/6ab659f50acc96e4550b288b/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/hronov/6ab659f50acc96e4550b288b/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -331,14 +347,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/hronov/6b112fc950859e2504073f47/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/hronov-karoliny-svetle/6a684a6d4fb8e6fe3305fa61/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -356,6 +364,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/hronov/69f8679c44dc3df0bf068978/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/hronov/6a93557bf0a4909a6c06db0c/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -388,14 +404,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/hronov/6a1b48cd46a0e773b90214e4/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/hronov/6a93557bf0a4909a6c06db0c/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -553,14 +561,6 @@
     },
     {
       "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/1837789260",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/1943216204",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -666,6 +666,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6af1a142ec0c1463380f83fe/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/hronov/6ab659f50acc96e4550b288b/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6ab657bb1bddd1f7bf072072/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6ab657bcafee50ca7f07ce75/",
@@ -677,11 +678,11 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/hronov-karoliny-svetle/6a684a6d4fb8e6fe3305fa61/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/hronov/6b0004d354160bf6dc0aeca0/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/hronov/69f8679c44dc3df0bf068978/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6a93557bf0a4909a6c06db0c/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6a0c26a6f8c724bd1a089509/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/hronov/69fb1bb05cb5fb527d0980d3/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/hronov/680a2e852a8609e19d0c1977/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6a1b48cd46a0e773b90214e4/",
-    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6a93557bf0a4909a6c06db0c/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6afc346f29a5f09b52072a17/",
     "missing-page-url:house",
     "missing-page-url:land",
@@ -691,7 +692,6 @@
     "detail-fallback-page:https://reality.aktualne.cz/detail/hronov/prodej-pozemku-k-bydleni-1090-m-hronov-cast-rokytnik-8586891.html",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1541038156",
     "stale-detail-fetch:1687035980:Failed to fetch https://www.sreality.cz/api/v1/estates/1687035980: HTTP 404",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/1837789260",
     "stale-detail-fetch:1943216204:Failed to fetch https://www.sreality.cz/api/v1/estates/1943216204: HTTP 404",
     "stale-detail-fetch:1996415052:Failed to fetch https://www.sreality.cz/api/v1/estates/1996415052: HTTP 404",
     "stale-detail-fetch:352247884:Failed to fetch https://www.sreality.cz/api/v1/estates/352247884: HTTP 404",
@@ -784,24 +784,6 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej pozemku k bydlení, 1025 m2, Hronov",
-      "location": "Hronov, okres Náchod",
-      "property_type": "land",
-      "price": "2 275 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1025",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/hronov/6af1a142ec0c1463380f83fe/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
       ]
     },
     {

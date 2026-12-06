@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 32,
-    "rows_retained": 5,
+    "rows_retained": 3,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -80,6 +80,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/zamberk-brorsenova/6aff8ddce05d2838060826b7/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -508,12 +516,23 @@
       "url": "https://www.sreality.cz/api/v1/estates/868249676",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/868249676",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     }
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/zamberk-brorsenova/6aff8ddce05d2838060826b7/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/zamberk-cs-armady/6aa597f0667f27a2eb0cff77/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/zamberk-28-rijna/69820f0eb21c6c48050ad1a5/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/zamberk/69b3d754c3ff5eb6b6051828/",
@@ -545,7 +564,8 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1298927692",
     "stale-detail-fetch:3249558348:Failed to fetch https://www.sreality.cz/api/v1/estates/3249558348: HTTP 404",
     "stale-detail-fetch:409748300:Failed to fetch https://www.sreality.cz/api/v1/estates/409748300: HTTP 404",
-    "stale-detail-fetch:4244238412:Failed to fetch https://www.sreality.cz/api/v1/estates/4244238412: HTTP 404"
+    "stale-detail-fetch:4244238412:Failed to fetch https://www.sreality.cz/api/v1/estates/4244238412: HTTP 404",
+    "stale-detail-fetch:868249676:Failed to fetch https://www.sreality.cz/api/v1/estates/868249676: HTTP 404"
   ],
   "listings": [
     {
@@ -585,23 +605,6 @@
     },
     {
       "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej domy, 280 m2, ŽamberkBrorsenova",
-      "location": "Žamberk, okres Ústí nad Orlicí",
-      "property_type": "house",
-      "price": "2 898 000 Kč",
-      "house_area_m2": "280",
-      "land_area_m2": "1094",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/zamberk-brorsenova/6aff8ddce05d2838060826b7/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
         "sreality.cz"
       ],
       "title": "Prodej rodinného domu 460 m², pozemek 3238 m²",
@@ -616,24 +619,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/2798166092"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 280 m², pozemek 1094 m²",
-      "location": "Žamberk, Brorsenova, Ústí nad Orlicí",
-      "property_type": "house",
-      "price": "2 898 000 Kč",
-      "house_area_m2": "280",
-      "land_area_m2": "1094",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/zamberk-brorsenova/868249676"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/868249676"
       ]
     }
   ]

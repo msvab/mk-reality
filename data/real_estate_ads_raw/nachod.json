@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 65,
-    "rows_retained": 7,
+    "candidates_gathered": 64,
+    "rows_retained": 8,
     "zero_result_portals": [
       "reality.aktualne.cz"
     ],
@@ -58,22 +58,6 @@
   "fetch_attempts": [
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nachod-rajmonova/69d4d481ca746a98be000d1d/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nachod-rajmonova/69d4d481ca746a98be000d1d/",
-      "stage": "detail_parse",
-      "attempt": 1,
-      "status": "fallback_page",
-      "message": "Detail URL returned fallback or non-detail content."
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/nachod-svobody/6a2333edaa5983a468014a97/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -83,6 +67,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/nachod-v-kalhotach/6a510cccce7bf7778a0c6a34/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nachod-rajmonova/69d4d481ca746a98be000d1d/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -387,14 +379,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/nachod-pod-homolkou/6ae45da8682b3482930c607f/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/nachod/6b102dcac0cb12170c01e40a/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -995,7 +979,6 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
-    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nachod-rajmonova/69d4d481ca746a98be000d1d/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nachod/6a33da0e94c0c4782b00078e/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nachod-v-namerkach/69eb61d2da14ea8e7e059037/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nachod/6ac7532b69957d687908199f/",
@@ -1005,7 +988,6 @@
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/nachod/6a329cc3c407b994cc086e4d/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-pod-homolkou/6ae45da8682b3482930c607f/",
-    "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/nachod/6b102dcac0cb12170c01e40a/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod/6adb0c96145580589004416f/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-lipova/6af2b5847c95d132a5053f8d/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-koterova/6afb35b846d48d3048050c2f/",
@@ -1057,6 +1039,24 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/4077498444"
   ],
   "listings": [
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Prodej výjimečného pozemku u lesa s panoramatickým výhledem – Branka, ul. Rajmonova",
+      "location": "Náchod, okres Náchod",
+      "property_type": "land",
+      "price": "8 485 000 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "2782",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/pozemek/nachod-rajmonova/69d4d481ca746a98be000d1d/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz",
+        "buildable-land"
+      ]
+    },
     {
       "portal": [
         "reality.idnes.cz"
