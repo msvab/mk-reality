@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 81,
-    "rows_retained": 17,
+    "candidates_gathered": 80,
+    "rows_retained": 14,
     "zero_result_portals": [
       "reality.aktualne.cz"
     ],
@@ -95,6 +95,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6b05ac2073467a935e0c5534/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -690,6 +698,14 @@
     },
     {
       "portal": "realitymix.cz",
+      "url": "https://realitymix.cz/detail/chrudim/prodej-pozemku-k-bydleni-1307-m-chrudim-ul-na-vetrniku-8745335.html",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Požadovaný inzerát již není v naší databázi"
+    },
+    {
+      "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/chrudim/prodej-stavebniho-pozemku-1-345-m-chrudim-8377027.html",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -901,8 +917,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/2686767180",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2686767180",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -1061,6 +1087,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6b05ac2073467a935e0c5534/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chrudim-pod-kopcem/6a44e8f3f5370ee2670bf3b4/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chrudim-skroupova/6a70515c464101ef7100363c/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chrudim/69df412ec3e25425e5051535/",
@@ -1104,6 +1131,7 @@
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/chrudim/690b474bfa0a40cf340dc494/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/chrudim-obce-lezaku/68382ae6c96ced460f03ac44/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6952297570bea67ff301dc2a/",
+    "removed-fallback-page:https://realitymix.cz/detail/chrudim/prodej-pozemku-k-bydleni-1307-m-chrudim-ul-na-vetrniku-8745335.html",
     "removed-fallback-page:https://realitymix.cz/detail/chrudim/prodej-pozemku-k-bydleni-v-chrudimi-8444709.html",
     "land-below-threshold:https://realitymix.cz/detail/chrudim/novostavba-rd-4-kk-91-m2-pozemek-158-m2-chrudim-medlesice-8773283.html",
     "land-below-threshold:https://realitymix.cz/detail/chrudim/novostavba-rd-4-kk-91-m2-pozemek-261-m2-chrudim-medlesice-8773277.html",
@@ -1117,6 +1145,7 @@
     "stale-detail-fetch:2233331788:Failed to fetch https://www.sreality.cz/api/v1/estates/2233331788: HTTP 404",
     "stale-detail-fetch:2248360780:Failed to fetch https://www.sreality.cz/api/v1/estates/2248360780: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2534285388",
+    "stale-detail-fetch:2686767180:Failed to fetch https://www.sreality.cz/api/v1/estates/2686767180: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2718630732",
     "stale-detail-fetch:2739265612:Failed to fetch https://www.sreality.cz/api/v1/estates/2739265612: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2844164172",
@@ -1202,24 +1231,6 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Prodej pozemku k bydlení, 1307 m2, Chrudim, ul. Na Větrníku",
-      "location": "Chrudim, okres Chrudim",
-      "property_type": "land",
-      "price": "3 450 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1307",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6b05ac2073467a935e0c5534/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
       "title": "Prodej stavebního pozemku 1.345 m2, Chrudim",
       "location": "Chrudim, okres Chrudim",
       "property_type": "land",
@@ -1267,24 +1278,6 @@
       ],
       "notes": [
         "detail-url-verified:realitymix.cz"
-      ]
-    },
-    {
-      "portal": [
-        "realitymix.cz"
-      ],
-      "title": "Prodej pozemku k bydlení, 1307 m², Chrudim, ul. Na Větrníku",
-      "location": "Chrudim I, Chrudim",
-      "property_type": "land",
-      "price": "3 450 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1307",
-      "urls": [
-        "https://realitymix.cz/detail/chrudim/prodej-pozemku-k-bydleni-1307-m-chrudim-ul-na-vetrniku-8745335.html"
-      ],
-      "notes": [
-        "detail-url-verified:realitymix.cz",
-        "municipal-part:Chrudim I"
       ]
     },
     {
@@ -1374,25 +1367,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/372408396",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej stavebního pozemku 1307 m²",
-      "location": "Chrudim, Chrudim",
-      "property_type": "land",
-      "price": "3 450 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1307",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/pozemek/bydleni/chrudim-chrudim-i/2686767180"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/2686767180",
         "buildable-land"
       ]
     },
