@@ -40,8 +40,13 @@
   },
   "portal_status": {
     "reality.idnes.cz": {
-      "status": "ok",
-      "message": "Retained at least one detail-verified iDNES row."
+      "status": "fetch_error",
+      "http_status": 0,
+      "stage": "detail_fetch",
+      "message": "curl exited with 56",
+      "evidence": [
+        "detail_fetch:fetch_error:https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/67bc3de5f574f739a2094145/"
+      ]
     },
     "realitymix.cz": {
       "status": "no_results",
@@ -126,6 +131,15 @@
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/67bc3de5f574f739a2094145/",
       "stage": "detail_fetch",
       "attempt": 1,
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/67bc3de5f574f739a2094145/",
+      "stage": "detail_fetch",
+      "attempt": 2,
       "status": "ok",
       "http_status": 200
     },
@@ -307,6 +321,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6a3a815b929e57bec90361e9/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6afd8f9072c14e0809073c74/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -350,6 +372,24 @@
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6b082bd209bba0100c0f23cf/",
       "stage": "detail_fetch",
       "attempt": 1,
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6b082bd209bba0100c0f23cf/",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6b082bd209bba0100c0f23cf/",
+      "stage": "detail_fetch",
+      "attempt": 3,
       "status": "ok",
       "http_status": 200
     },
@@ -364,14 +404,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6a2bde4272ddc0744e01f20b/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6a3a815b929e57bec90361e9/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -689,14 +721,14 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Prodej komerčního pozemku 12 076 m2 se stavebním povolením pro výrobní / skladovou halu",
+      "title": "Prodej komerčního pozemku 4 000 m2 se stavebním povolením pro výrobní / skladovou halu",
       "location": "Týniště nad Orlicí, okres Rychnov nad Kněžnou",
       "property_type": "land",
       "price": "Cena na vyžádání",
       "house_area_m2": "unknown",
-      "land_area_m2": "12076",
+      "land_area_m2": "4000",
       "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6a2bde4272ddc0744e01f20b/"
+        "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6a3a815b929e57bec90361e9/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz",
@@ -707,14 +739,14 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Prodej komerčního pozemku 4 000 m2 se stavebním povolením pro výrobní / skladovou halu",
+      "title": "Prodej komerčního pozemku 12 076 m2 se stavebním povolením pro výrobní / skladovou halu",
       "location": "Týniště nad Orlicí, okres Rychnov nad Kněžnou",
       "property_type": "land",
       "price": "Cena na vyžádání",
       "house_area_m2": "unknown",
-      "land_area_m2": "4000",
+      "land_area_m2": "12076",
       "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6a3a815b929e57bec90361e9/"
+        "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6a2bde4272ddc0744e01f20b/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz",

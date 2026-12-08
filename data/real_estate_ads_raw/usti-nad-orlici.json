@@ -30,7 +30,7 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 66,
+    "candidates_gathered": 65,
     "rows_retained": 12,
     "zero_result_portals": [
       "reality.aktualne.cz"
@@ -39,8 +39,13 @@
   },
   "portal_status": {
     "reality.idnes.cz": {
-      "status": "ok",
-      "message": "Retained at least one detail-verified iDNES row."
+      "status": "fetch_error",
+      "http_status": 0,
+      "stage": "search_fetch",
+      "message": "curl exited with 56",
+      "evidence": [
+        "search_fetch:fetch_error:https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-175358"
+      ]
     },
     "realitymix.cz": {
       "status": "ok",
@@ -229,6 +234,15 @@
       "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-175358",
       "stage": "search_fetch",
       "attempt": 1,
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-175358",
+      "stage": "search_fetch",
+      "attempt": 2,
       "status": "ok",
       "http_status": 200
     },
@@ -261,6 +275,15 @@
       "url": "https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/69f35dc6cd3cc923530665c9/",
       "stage": "detail_fetch",
       "attempt": 1,
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/69f35dc6cd3cc923530665c9/",
+      "stage": "detail_fetch",
+      "attempt": 2,
       "status": "ok",
       "http_status": 200
     },
@@ -323,6 +346,22 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6891d3d204e66c16e50bbd34/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec470f1f63ac7580e30af/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec4610a50b9efd1062a04/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -411,22 +450,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec20dab213453400e6764/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec470f1f63ac7580e30af/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec4610a50b9efd1062a04/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -603,14 +626,6 @@
     {
       "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-822-m-8762983.html",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "realitymix.cz",
-      "url": "https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-831-m-8762859.html",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -795,6 +810,8 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici-17-listopadu/6a045df8e2f3f7b2830083be/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/69f218cc0cbd7609f20ec3ca/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6891d3d204e66c16e50bbd34/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec470f1f63ac7580e30af/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec4610a50b9efd1062a04/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec3ad2bd754195c054bf5/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec35e1735f84e13058abf/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec317ff18cb11f804b254/",
@@ -806,8 +823,6 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec24d8f659bd5ef03d5be/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec21b098311e71c068ff8/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec20dab213453400e6764/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec470f1f63ac7580e30af/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6afec4610a50b9efd1062a04/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6b093d26539266982f0101d4/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6b093a592707de222c08a7c7/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6b0938e0f9e184d86a0ad74b/",
@@ -824,7 +839,6 @@
     "land-below-threshold:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-807-m-8762981.html",
     "land-below-threshold:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-816-m-8762865.html",
     "land-below-threshold:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-822-m-8762983.html",
-    "land-below-threshold:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-831-m-8762859.html",
     "land-below-threshold:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-833-m-8762967.html",
     "land-below-threshold:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-842-m-8762919.html",
     "land-below-threshold:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-847-m-8762959.html",

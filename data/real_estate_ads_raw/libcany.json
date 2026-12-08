@@ -29,12 +29,13 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 2,
+    "workers_with_results": 1,
     "candidates_gathered": 15,
-    "rows_retained": 3,
+    "rows_retained": 1,
     "zero_result_portals": [
       "realitymix.cz",
-      "reality.aktualne.cz"
+      "reality.aktualne.cz",
+      "sreality.cz"
     ],
     "blocked_portals": []
   },
@@ -52,8 +53,8 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "ok",
-      "message": "Retained at least one detail-verified Sreality row."
+      "status": "no_results",
+      "message": "No retained in-scope Sreality rows."
     }
   },
   "fetch_attempts": [
@@ -64,6 +65,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/libcany/69edba534e912e6af8067c8c/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -254,8 +263,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/1763787596",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1763787596",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -268,6 +287,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/libcany/69edba534e912e6af8067c8c/",
     "result-no-detail-links:https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-81728",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/libcany/6a99328d508a5c62010a88f0/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/pozemek/hradec-kralove/6480884826558b7fa60b9b51/",
@@ -283,26 +303,10 @@
     "missing-page-url:house",
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Lib%C4%8Dany&form%5Bcena_mena%5D=1",
+    "stale-detail-fetch:1763787596:Failed to fetch https://www.sreality.cz/api/v1/estates/1763787596: HTTP 404",
     "missing-price:https://www.sreality.cz/api/v1/estates/705232972"
   ],
   "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej dům Rodinný, 115m2, Libčany",
-      "location": "Libčany, okres Hradec Králové",
-      "property_type": "house",
-      "price": "6 980 000 Kč",
-      "house_area_m2": "115",
-      "land_area_m2": "1005",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/libcany/69edba534e912e6af8067c8c/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
     {
       "portal": [
         "reality.idnes.cz"
@@ -318,24 +322,6 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 115 m², pozemek 1005 m²",
-      "location": "Libčany, Hradec Králové",
-      "property_type": "house",
-      "price": "6 980 000 Kč",
-      "house_area_m2": "115",
-      "land_area_m2": "1005",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/libcany/1763787596"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1763787596"
       ]
     }
   ]

@@ -40,8 +40,13 @@
   },
   "portal_status": {
     "reality.idnes.cz": {
-      "status": "ok",
-      "message": "Retained at least one detail-verified iDNES row."
+      "status": "fetch_error",
+      "http_status": 0,
+      "stage": "detail_fetch",
+      "message": "curl exited with 56",
+      "evidence": [
+        "detail_fetch:fetch_error:https://reality.idnes.cz/detail/prodej/dum/doudleby-nad-orlici/6aca45988181ebf6480f7c87/"
+      ]
     },
     "realitymix.cz": {
       "status": "no_results",
@@ -198,14 +203,42 @@
       "url": "https://reality.idnes.cz/detail/prodej/dum/doudleby-nad-orlici/6aca45988181ebf6480f7c87/",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/doudleby-nad-orlici/6aca45988181ebf6480f7c87/",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/doudleby-nad-orlici/6aca45988181ebf6480f7c87/",
+      "stage": "detail_fetch",
+      "attempt": 3,
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
     },
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/doudleby-nad-orlici-liskova/6aabd24deaf775384f0568d6/",
       "stage": "detail_fetch",
       "attempt": 1,
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/doudleby-nad-orlici-liskova/6aabd24deaf775384f0568d6/",
+      "stage": "detail_fetch",
+      "attempt": 2,
       "status": "ok",
       "http_status": 200
     },
@@ -291,7 +324,7 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/cermna-nad-orlici/68e782fbd811fdb3010ac2a5/",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/liberk/69203081e13e8ff4e10c1671/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -482,7 +515,7 @@
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/doudleby-nad-orlici-fugnerova/6a87e1e80fa9456310058f9f/",
     "result-no-detail-links:https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-31429",
     "result-no-detail-links:https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-31445",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/doudleby-nad-orlici/6aca45988181ebf6480f7c87/",
+    "failed-detail-fetch:https://reality.idnes.cz/detail/prodej/dum/doudleby-nad-orlici/6aca45988181ebf6480f7c87/:curl exited with 56",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/doudleby-nad-orlici-liskova/6aabd24deaf775384f0568d6/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/doudleby-nad-orlici-rude-armady/6a2ab16e4e98436054014a53/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/pozemek/destne-v-orlickych-horach/6454d7abb316060b840bc899/",
@@ -494,7 +527,7 @@
     "outside-municipality:https://reality.idnes.cz/detail/prodej/pozemek/olesnice-v-orlickych-horach/6847f81b03af8c3d3203eb4a/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/pozemek/rychnov-nad-kneznou-mestska-habrova/687cc698121dd624c00001b6/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/pozemek/prepychy/68da4465862fe54d910f5345/",
-    "outside-municipality:https://reality.idnes.cz/detail/prodej/pozemek/cermna-nad-orlici/68e782fbd811fdb3010ac2a5/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/pozemek/liberk/69203081e13e8ff4e10c1671/",
     "removed-fallback-page:https://realitymix.cz/detail/doudleby-nad-orlici/prodej-pozemku-k-bydleni-1901-m-doudleby-nad-orlici-8353441.html",
     "missing-page-url:house",
     "missing-page-url:land",

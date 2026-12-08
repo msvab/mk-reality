@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 48,
-    "rows_retained": 9,
+    "rows_retained": 10,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -632,18 +632,8 @@
       "url": "https://www.sreality.cz/api/v1/estates/1300140876",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/1300140876",
-      "stage": "detail_fetch",
-      "attempt": 2,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
+      "status": "ok",
+      "http_status": 200
     },
     {
       "portal": "sreality.cz",
@@ -835,7 +825,6 @@
     "detail-fallback-page:https://reality.aktualne.cz/detail/broumov/prodej-chalupy-260-m-broumov-ul-kladska-8366647.html",
     "detail-fallback-page:https://reality.aktualne.cz/detail/broumov/prodej-domu-128-m-s-pozemkem-1-552-m-v-broumove-8263337.html",
     "detail-fallback-page:https://reality.aktualne.cz/detail/broumov/prodej-pozemek-bydleni-1915-8608861.html",
-    "stale-detail-fetch:1300140876:Failed to fetch https://www.sreality.cz/api/v1/estates/1300140876: HTTP 404",
     "stale-detail-fetch:1957032780:Failed to fetch https://www.sreality.cz/api/v1/estates/1957032780: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3365487436",
     "stale-detail-fetch:3455648588:Failed to fetch https://www.sreality.cz/api/v1/estates/3455648588: HTTP 404",
@@ -933,6 +922,24 @@
       "notes": [
         "detail-url-verified:reality.idnes.cz",
         "buildable-land"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej vily 360 m², pozemek 1307 m²",
+      "location": "Broumov, třída Masarykova, Náchod",
+      "property_type": "house",
+      "price": "9 990 000 Kč",
+      "house_area_m2": "360",
+      "land_area_m2": "1307",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/vila/broumov-trida-masarykova/1300140876"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/1300140876"
       ]
     },
     {
