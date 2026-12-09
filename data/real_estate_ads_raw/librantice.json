@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 16,
-    "rows_retained": 7,
+    "rows_retained": 9,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -138,6 +138,14 @@
       "http_status": 200
     },
     {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/librantice/6b19379770aa9abdad0c144f/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
       "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/librantice/statek-s-velkym-pozemkem-cca-2182-m2-librantice-8565045.html",
       "stage": "detail_fetch",
@@ -232,18 +240,8 @@
       "url": "https://www.sreality.cz/api/v1/estates/25366604",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/25366604",
-      "stage": "detail_fetch",
-      "attempt": 2,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
+      "status": "ok",
+      "http_status": 200
     },
     {
       "portal": "sreality.cz",
@@ -289,14 +287,6 @@
     },
     {
       "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/392654924",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/684388428",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -331,10 +321,8 @@
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Librantice&form%5Bcena_mena%5D=1",
     "stale-detail-fetch:1913742156:Failed to fetch https://www.sreality.cz/api/v1/estates/1913742156: HTTP 404",
-    "stale-detail-fetch:25366604:Failed to fetch https://www.sreality.cz/api/v1/estates/25366604: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3299500108",
     "stale-detail-fetch:3740078156:Failed to fetch https://www.sreality.cz/api/v1/estates/3740078156: HTTP 404",
-    "missing-price:https://www.sreality.cz/api/v1/estates/392654924",
     "stale-detail-fetch:720753484:Failed to fetch https://www.sreality.cz/api/v1/estates/720753484: HTTP 404"
   ],
   "listings": [
@@ -409,6 +397,23 @@
     },
     {
       "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Prodej rodinného domu, 123 m2, Librantice",
+      "location": "Librantice, okres Hradec Králové",
+      "property_type": "house",
+      "price": "4 400 000 Kč",
+      "house_area_m2": "123",
+      "land_area_m2": "1299",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/dum/librantice/6b19379770aa9abdad0c144f/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz"
+      ]
+    },
+    {
+      "portal": [
         "sreality.cz"
       ],
       "title": "Prodej rodinného domu 785 m², pozemek 2182 m²",
@@ -459,6 +464,24 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/3081917260"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej rodinného domu 123 m², pozemek 1299 m²",
+      "location": "Librantice, Hradec Králové",
+      "property_type": "house",
+      "price": "4 400 000 Kč",
+      "house_area_m2": "123",
+      "land_area_m2": "1299",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/librantice/25366604"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/25366604"
       ]
     }
   ]

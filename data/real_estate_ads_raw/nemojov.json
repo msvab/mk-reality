@@ -29,12 +29,13 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 2,
-    "candidates_gathered": 20,
-    "rows_retained": 6,
+    "workers_with_results": 1,
+    "candidates_gathered": 30,
+    "rows_retained": 2,
     "zero_result_portals": [
       "realitymix.cz",
-      "reality.aktualne.cz"
+      "reality.aktualne.cz",
+      "sreality.cz"
     ],
     "blocked_portals": []
   },
@@ -52,8 +53,8 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "ok",
-      "message": "Retained at least one detail-verified Sreality row."
+      "status": "no_results",
+      "message": "No retained in-scope Sreality rows."
     }
   },
   "fetch_attempts": [
@@ -67,11 +68,27 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/nemojov/6a7b484c63a0efdce5095a7e/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/nemojov/6ac9021c4490a3a39406bbe7/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/nemojov/6ac9021c4490a3a39406bbe7/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -219,6 +236,86 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/spindleruv-mlyn/641983c9d290e44490001a05/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/cerny-dul/66befba931e41a8c1e0ef842/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/pec-pod-snezkou/6772c1d0fd31c84724030c16/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/strazne/680f3c5bfbcc6cad6f06d798/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/svoboda-nad-upou-5-kvetna/68776b1d25d1551f99070e7e/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/zacler/6944081204c354967b0da268/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/svoboda-nad-upou-spojovaci/6967936d9757df26e90dcc72/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/mala-upa/69a7fdaa16af811234004468/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/lanov/69c3a2d880a3c8359e048df9/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/trutnov/69c6517a815842fae10895c4/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/nemojov/67feed2f8ba352a30b0bf494/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -360,16 +457,36 @@
       "url": "https://www.sreality.cz/api/v1/estates/1094434892",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1094434892",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/1141051468",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1141051468",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -470,9 +587,25 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nemojov/6a7b484c63a0efdce5095a7e/",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nemojov/6ac9021c4490a3a39406bbe7/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nemojov/6a59e0cfbad295b57300e329/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nemojov/68d4f4e432414779420fc007/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nemojov/6a671041ef1c95bc6109b534/",
+    "result-no-detail-links:https://reality.idnes.cz/s/prodej/domy/?s-l=CAST_OBCE-103209",
+    "result-no-detail-links:https://reality.idnes.cz/s/prodej/domy/?s-l=CAST_OBCE-103217",
+    "result-no-detail-links:https://reality.idnes.cz/s/prodej/domy/?s-l=CAST_OBCE-103233",
+    "result-no-detail-links:https://reality.idnes.cz/s/prodej/domy/?s-l=CAST_OBCE-103225",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/spindleruv-mlyn/641983c9d290e44490001a05/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/cerny-dul/66befba931e41a8c1e0ef842/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/pec-pod-snezkou/6772c1d0fd31c84724030c16/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/strazne/680f3c5bfbcc6cad6f06d798/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/svoboda-nad-upou-5-kvetna/68776b1d25d1551f99070e7e/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/zacler/6944081204c354967b0da268/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/svoboda-nad-upou-spojovaci/6967936d9757df26e90dcc72/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/mala-upa/69a7fdaa16af811234004468/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/lanov/69c3a2d880a3c8359e048df9/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/trutnov/69c6517a815842fae10895c4/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nemojov/67feed2f8ba352a30b0bf494/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nemojov/6b054f3b8629f63dd900853b/",
     "missing-page-url:house",
@@ -482,6 +615,8 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Nemojov&form%5Bcena_mena%5D=1",
     "detail-fallback-page:https://reality.aktualne.cz/detail/nemojov/nemojov-pekny-stavebni-pozemek-8241167.html",
     "detail-fallback-page:https://reality.aktualne.cz/detail/nemojov/roubenka-dolni-nemojov-chalupa-s-kouzlem-i-vynosem-8468943.html",
+    "stale-detail-fetch:1094434892:Failed to fetch https://www.sreality.cz/api/v1/estates/1094434892: HTTP 404",
+    "stale-detail-fetch:1141051468:Failed to fetch https://www.sreality.cz/api/v1/estates/1141051468: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1474834508",
     "stale-detail-fetch:1917813580:Failed to fetch https://www.sreality.cz/api/v1/estates/1917813580: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2487644748",
@@ -491,40 +626,6 @@
     "stale-detail-fetch:81231948:Failed to fetch https://www.sreality.cz/api/v1/estates/81231948: HTTP 404"
   ],
   "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej rodinného domu - Starobucké Debrné",
-      "location": "Nemojov, okres Trutnov",
-      "property_type": "house",
-      "price": "6 990 000 Kč",
-      "house_area_m2": "177",
-      "land_area_m2": "2724",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/nemojov/6a7b484c63a0efdce5095a7e/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Rodinný dům Nemojov , Starobucké Debrné",
-      "location": "Nemojov, okres Trutnov",
-      "property_type": "house",
-      "price": "6 590 000 Kč",
-      "house_area_m2": "147",
-      "land_area_m2": "1332",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/nemojov/6ac9021c4490a3a39406bbe7/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
     {
       "portal": [
         "reality.idnes.cz"
@@ -559,42 +660,6 @@
       "notes": [
         "detail-url-verified:reality.idnes.cz",
         "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 177 m², pozemek 2724 m²",
-      "location": "Nemojov, Trutnov",
-      "property_type": "house",
-      "price": "6 990 000 Kč",
-      "house_area_m2": "177",
-      "land_area_m2": "2724",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/nemojov-starobucke-debrne/1094434892"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1094434892"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 147 m², pozemek 1332 m²",
-      "location": "Nemojov, Trutnov",
-      "property_type": "house",
-      "price": "6 590 000 Kč",
-      "house_area_m2": "147",
-      "land_area_m2": "1332",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/nemojov-starobucke-debrne/1141051468"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1141051468"
       ]
     }
   ]
