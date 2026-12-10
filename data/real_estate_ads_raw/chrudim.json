@@ -30,7 +30,7 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 79,
+    "candidates_gathered": 81,
     "rows_retained": 17,
     "zero_result_portals": [
       "reality.aktualne.cz"
@@ -63,6 +63,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/chrudim-pod-strani/6a426046431cc9dd2e021d68/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -412,6 +420,22 @@
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-67644",
       "stage": "search_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/chrudim-pod-strani/6b1a9dce3f6245a8480c5a4d/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/chrudim-kozeluzska/6b19db2797b0532d040ae9c5/",
+      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -1045,6 +1069,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chrudim-pod-strani/6a426046431cc9dd2e021d68/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chrudim-pod-kopcem/6a44e8f3f5370ee2670bf3b4/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chrudim-skroupova/6a70515c464101ef7100363c/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chrudim/69df412ec3e25425e5051535/",
@@ -1057,6 +1082,7 @@
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chrudim-caslavska/6a5e0cb92a214657e10862fe/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chrudim-caslavska/6a5e16218669824bb2073e88/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chrudim-na-kopci/673471a52d12f622840e8e9f/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chrudim-kozeluzska/6b19db2797b0532d040ae9c5/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chrudim/6b0c7b6baaba667fb60b7dfd/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chrudim-malecka/687504d9eff91a176c0b1266/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chrudim-s-k-neumanna/6a7df2ef951da4977c048856/",
@@ -1114,14 +1140,14 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Prodej zemědělské usedlosti v Chrudimi, ul. Pod Strání",
+      "title": "Prodej rodinného domu 3+1 a restaurace, ulice Na Výsluní, Chrudim",
       "location": "Chrudim, okres Chrudim",
       "property_type": "house",
-      "price": "25 000 000 Kč",
-      "house_area_m2": "253",
-      "land_area_m2": "9482",
+      "price": "19 995 000 Kč",
+      "house_area_m2": "140",
+      "land_area_m2": "2514",
       "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/chrudim-pod-strani/6a426046431cc9dd2e021d68/"
+        "https://reality.idnes.cz/detail/prodej/dum/chrudim-na-vysluni/63496a10c8f409663c429fbd/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
@@ -1131,14 +1157,14 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Prodej rodinného domu 3+1 a restaurace, ulice Na Výsluní, Chrudim",
+      "title": "Prodej zemědělské usedlosti v Chrudimi, ul. Pod Strání",
       "location": "Chrudim, okres Chrudim",
       "property_type": "house",
-      "price": "19 995 000 Kč",
-      "house_area_m2": "140",
-      "land_area_m2": "2514",
+      "price": "15 249 000 Kč",
+      "house_area_m2": "253",
+      "land_area_m2": "9482",
       "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/chrudim-na-vysluni/63496a10c8f409663c429fbd/"
+        "https://reality.idnes.cz/detail/prodej/dum/chrudim-pod-strani/6b1a9dce3f6245a8480c5a4d/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
@@ -1308,24 +1334,6 @@
       "portal": [
         "sreality.cz"
       ],
-      "title": "Prodej zemědělské usedlosti 253 m², pozemek 9482 m²",
-      "location": "Chrudim, Pod Strání, Chrudim",
-      "property_type": "house",
-      "price": "25 000 000 Kč",
-      "house_area_m2": "253",
-      "land_area_m2": "9482",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/zemedelska-usedlost/chrudim-chrudim-iv-pod-strani/583708748"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/583708748"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
       "title": "Prodej rodinného domu 140 m², pozemek 2514 m²",
       "location": "Chrudim, Na Výsluní, Chrudim",
       "property_type": "house",
@@ -1338,6 +1346,24 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/2868062028"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej zemědělské usedlosti 253 m², pozemek 9482 m²",
+      "location": "Chrudim, Pod Strání, Chrudim",
+      "property_type": "house",
+      "price": "15 249 000 Kč",
+      "house_area_m2": "253",
+      "land_area_m2": "9482",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/zemedelska-usedlost/chrudim-chrudim-iv-pod-strani/583708748"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/583708748"
       ]
     },
     {

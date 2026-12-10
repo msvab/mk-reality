@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 40,
-    "rows_retained": 6,
+    "candidates_gathered": 43,
+    "rows_retained": 8,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -251,6 +251,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/tyniste-nad-orlici/6b19c0085536249a980c5144/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/tyniste-nad-orlici/6b084e45c6418cb78d092c26/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -307,7 +315,7 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6a3a815b929e57bec90361e9/",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6afd8f9072c14e0809073c74/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -315,7 +323,15 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6afd8f9072c14e0809073c74/",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6b19b01afe6b80f506046d8d/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6a3a815b929e57bec90361e9/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -543,6 +559,14 @@
     },
     {
       "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/4138164300",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/4195057740",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -615,6 +639,7 @@
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/tyniste-nad-orlici/6a8156828085b8634105ff9b/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/67bc3de5f574f739a2094145/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/tyniste-nad-orlici/6a889d2ee8236680f502240d/",
+    "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/tyniste-nad-orlici/6b19c0085536249a980c5144/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/tyniste-nad-orlici/6b084e45c6418cb78d092c26/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/tyniste-nad-orlici/6b05677f8a8721079c06a7b4/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/tyniste-nad-orlici/6afd826de73937392a0a9a8a/",
@@ -665,6 +690,24 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
+      ]
+    },
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Velký pozemek pro stavbu rodinného dom v Týništi nad Orlicí.",
+      "location": "Týniště nad Orlicí, okres Rychnov nad Kněžnou",
+      "property_type": "land",
+      "price": "4 500 000 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "2576",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/pozemek/tyniste-nad-orlici/6b19b01afe6b80f506046d8d/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz",
+        "buildable-land"
       ]
     },
     {
@@ -755,6 +798,25 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/554807372"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej stavebního pozemku 2576 m²",
+      "location": "Týniště nad Orlicí, Podboří, Rychnov nad Kněžnou",
+      "property_type": "land",
+      "price": "4 500 000 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "2576",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/pozemek/bydleni/tyniste-nad-orlici-podbori/4138164300"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/4138164300",
+        "buildable-land"
       ]
     }
   ]
