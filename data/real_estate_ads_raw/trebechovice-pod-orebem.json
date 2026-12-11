@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 42,
-    "rows_retained": 3,
+    "rows_retained": 2,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -308,6 +308,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-masarykovo-namesti/6b0956c81ffbe1f94a0301fd/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-moravska/6b1966cfdac244a13c0819a9/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -317,14 +325,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-plk-zavorala/6b17f91d3a200781b7056620/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-masarykovo-namesti/6b0956c81ffbe1f94a0301fd/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -569,8 +569,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/1979908172",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1979908172",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -666,9 +676,9 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem/6abc15ca3f9ecc536f072b32/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-orlicka/6abcf61f93179476a003a490/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/trebechovice-pod-orebem/6ad20f8500a7bd74970ea0be/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-masarykovo-namesti/6b0956c81ffbe1f94a0301fd/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-moravska/6b1966cfdac244a13c0819a9/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-plk-zavorala/6b17f91d3a200781b7056620/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-masarykovo-namesti/6b0956c81ffbe1f94a0301fd/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-druzstevni-prace/6afe11e1bb4f2631620c8e08/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-kratka/6adf2d9e91cdb7fc0a0609eb/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-za-trati/6ad7814754ad55cc46045d06/",
@@ -690,6 +700,7 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=T%C5%99ebechovice+pod+Orebem&form%5Bcena_mena%5D=1",
     "stale-detail-fetch:1259122764:Failed to fetch https://www.sreality.cz/api/v1/estates/1259122764: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1317061452",
+    "stale-detail-fetch:1979908172:Failed to fetch https://www.sreality.cz/api/v1/estates/1979908172: HTTP 404",
     "missing-price:https://www.sreality.cz/api/v1/estates/3822678092",
     "stale-detail-fetch:3865477196:Failed to fetch https://www.sreality.cz/api/v1/estates/3865477196: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/4289540172",
@@ -713,24 +724,6 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 436 m², pozemek 2452 m²",
-      "location": "Třebechovice pod Orebem, Havlíčkova, Hradec Králové",
-      "property_type": "house",
-      "price": "12 490 000 Kč",
-      "house_area_m2": "436",
-      "land_area_m2": "2452",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/trebechovice-pod-orebem-havlickova/1979908172"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1979908172"
       ]
     },
     {

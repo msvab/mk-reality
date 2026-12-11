@@ -29,13 +29,12 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 1,
-    "candidates_gathered": 8,
-    "rows_retained": 1,
+    "workers_with_results": 2,
+    "candidates_gathered": 10,
+    "rows_retained": 3,
     "zero_result_portals": [
       "realitymix.cz",
-      "reality.aktualne.cz",
-      "sreality.cz"
+      "reality.aktualne.cz"
     ],
     "blocked_portals": []
   },
@@ -53,8 +52,8 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "no_results",
-      "message": "No retained in-scope Sreality rows."
+      "status": "ok",
+      "message": "Retained at least one detail-verified Sreality row."
     }
   },
   "fetch_attempts": [
@@ -126,6 +125,14 @@
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-143146",
       "stage": "search_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/rtyne-v-podkrkonosi-ke-skalce/6b1be2fe76f04a19780e5f44/",
+      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -266,6 +273,14 @@
     },
     {
       "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2757058636",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/538849356",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -302,6 +317,23 @@
       "portal": [
         "reality.idnes.cz"
       ],
+      "title": "Prodej Rodinný dům, 122m2, Rtyně v Podkrkonoší",
+      "location": "Rtyně v Podkrkonoší, okres Trutnov",
+      "property_type": "house",
+      "price": "10 500 000 Kč",
+      "house_area_m2": "122",
+      "land_area_m2": "1180",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/dum/rtyne-v-podkrkonosi-ke-skalce/6b1be2fe76f04a19780e5f44/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz"
+      ]
+    },
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
       "title": "Prodej pozemku k bydlení, 3195 m2, Rtyně v Podkrkonoší",
       "location": "Rtyně v Podkrkonoší, okres Trutnov",
       "property_type": "land",
@@ -314,6 +346,24 @@
       "notes": [
         "detail-url-verified:reality.idnes.cz",
         "buildable-land"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej rodinného domu 122 m², pozemek 1180 m²",
+      "location": "Rtyně v Podkrkonoší, Ke Skalce, Trutnov",
+      "property_type": "house",
+      "price": "10 500 000 Kč",
+      "house_area_m2": "122",
+      "land_area_m2": "1180",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/rtyne-v-podkrkonosi-ke-skalce/2757058636"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/2757058636"
       ]
     }
   ]

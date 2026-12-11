@@ -42,8 +42,13 @@
   },
   "portal_status": {
     "reality.idnes.cz": {
-      "status": "no_results",
-      "message": "No retained in-scope iDNES rows."
+      "status": "fetch_error",
+      "http_status": 0,
+      "stage": "detail_fetch",
+      "message": "curl exited with 56",
+      "evidence": [
+        "detail_fetch:fetch_error:https://reality.idnes.cz/detail/prodej/dum/broumov-kladska/6a4e2af97d7b5e23f308bd9d/"
+      ]
     },
     "realitymix.cz": {
       "status": "no_results",
@@ -118,31 +123,7 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/hronov/69f8679c44dc3df0bf068978/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/nachod/6a329cc3c407b994cc086e4d/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/slatina-nad-upou/6a3907e7266e6e8988002b14/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/slatina-nad-upou/6a4610a2ec5da289a302906d/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -161,12 +142,54 @@
       "url": "https://reality.idnes.cz/detail/prodej/dum/broumov-kladska/6a4e2af97d7b5e23f308bd9d/",
       "stage": "detail_fetch",
       "attempt": 1,
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/broumov-kladska/6a4e2af97d7b5e23f308bd9d/",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "fetch_error",
+      "http_status": 0,
+      "error": "curl exited with 56"
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/broumov-kladska/6a4e2af97d7b5e23f308bd9d/",
+      "stage": "detail_fetch",
+      "attempt": 3,
       "status": "ok",
       "http_status": 200
     },
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/novy-hradek/6a70cefe759b456cf70199d6/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/hermankovice/6a7993cecefa4de4c70d9617/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/teplice-nad-metuji/6a8306e88e835f61340b4b01/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/velke-petrovice/6a848497210d7f2df90d71f3/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -242,13 +265,13 @@
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/mezimesti/68c4828d344d6b3fe303b18b/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/slavonov/69dce50a7d98c71af908fea1/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/mezimesti-tovarni/69dce69dfb7664ab6501700f/",
-    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/hronov/69f8679c44dc3df0bf068978/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/nachod/6a329cc3c407b994cc086e4d/",
-    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/slatina-nad-upou/6a3907e7266e6e8988002b14/",
-    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/slatina-nad-upou/6a4610a2ec5da289a302906d/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/ceska-metuje/6a465dc94e244253e0065152/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/broumov-kladska/6a4e2af97d7b5e23f308bd9d/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/novy-hradek/6a70cefe759b456cf70199d6/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/hermankovice/6a7993cecefa4de4c70d9617/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/teplice-nad-metuji/6a8306e88e835f61340b4b01/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/velke-petrovice/6a848497210d7f2df90d71f3/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/dolni-radechova/6b093ca26b3b567360011b26/",
     "missing-page-url:house",
     "missing-page-url:land",

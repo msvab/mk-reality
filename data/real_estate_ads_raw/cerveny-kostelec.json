@@ -30,7 +30,7 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 43,
+    "candidates_gathered": 44,
     "rows_retained": 8,
     "zero_result_portals": [
       "realitymix.cz",
@@ -72,6 +72,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/cerveny-kostelec/6ac3ae6012483898dc05cf86/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -300,6 +308,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/cerveny-kostelec/6b1bd6cdc88e18385406c4f8/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -716,6 +732,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/cerveny-kostelec/6ac3ae6012483898dc05cf86/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/cerveny-kostelec/6a33d92589e79952920c22d4/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/cerveny-kostelec-devet-krizu/6a4bb6b61c87b39b040dfc9a/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/cerveny-kostelec/6a9964227b481d8c880f4294/",
@@ -785,7 +802,7 @@
       "house_area_m2": "150",
       "land_area_m2": "29898",
       "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/cerveny-kostelec/6ac3ae6012483898dc05cf86/"
+        "https://reality.idnes.cz/detail/prodej/dum/cerveny-kostelec/6b1bd6cdc88e18385406c4f8/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
