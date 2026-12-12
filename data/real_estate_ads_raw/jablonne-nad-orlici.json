@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 5,
-    "rows_retained": 3,
+    "rows_retained": 2,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -174,8 +174,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/1752994636",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1752994636",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -192,7 +202,8 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/jablonne-nad-orlici/6a7b335ec545ad3feb046259/",
     "missing-page-url:house",
     "missing-page-url:land",
-    "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Jablonn%C3%A9+nad+Orlic%C3%AD&form%5Bcena_mena%5D=1"
+    "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Jablonn%C3%A9+nad+Orlic%C3%AD&form%5Bcena_mena%5D=1",
+    "stale-detail-fetch:1752994636:Failed to fetch https://www.sreality.cz/api/v1/estates/1752994636: HTTP 404"
   ],
   "listings": [
     {
@@ -210,24 +221,6 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 181 m², pozemek 1073 m²",
-      "location": "Jablonné nad Orlicí, Českých bratří, Ústí nad Orlicí",
-      "property_type": "house",
-      "price": "11 600 000 Kč",
-      "house_area_m2": "181",
-      "land_area_m2": "1073",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/jablonne-nad-orlici-ceskych-bratri/1752994636"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1752994636"
       ]
     },
     {

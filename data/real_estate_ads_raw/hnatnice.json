@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 1,
-    "candidates_gathered": 6,
-    "rows_retained": 2,
+    "candidates_gathered": 5,
+    "rows_retained": 1,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz",
@@ -65,6 +65,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/hnatnice/695eb1b8ad9f35ded502ee48/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -172,14 +180,6 @@
     },
     {
       "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/1385694028",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/1772565324",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -207,33 +207,15 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/hnatnice/695eb1b8ad9f35ded502ee48/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/hnatnice/697a2ea953babf1e5b092c38/",
     "missing-page-url:house",
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Hn%C3%A1tnice&form%5Bcena_mena%5D=1",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/1385694028",
     "stale-detail-fetch:1772565324:Failed to fetch https://www.sreality.cz/api/v1/estates/1772565324: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/416023372"
   ],
   "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej pozemku v Hnátnici",
-      "location": "Hnátnice, okres Ústí nad Orlicí",
-      "property_type": "land",
-      "price": "2 200 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "5229",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/hnatnice/695eb1b8ad9f35ded502ee48/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
     {
       "portal": [
         "reality.idnes.cz"
