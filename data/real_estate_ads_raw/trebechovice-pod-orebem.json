@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 42,
-    "rows_retained": 2,
+    "candidates_gathered": 44,
+    "rows_retained": 4,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -301,6 +301,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/trebechovice-pod-orebem/6ad20f8500a7bd74970ea0be/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-orlicka/6b1ed69ee03b28d9e8095117/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -618,6 +626,14 @@
     },
     {
       "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/4146356300",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/4289540172",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -728,6 +744,23 @@
     },
     {
       "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Prvorepubliková vila s pozemkem 2 556 m2 a potenciálem další výstavby",
+      "location": "Třebechovice pod Orebem, okres Hradec Králové",
+      "property_type": "house",
+      "price": "8 979 000 Kč",
+      "house_area_m2": "158",
+      "land_area_m2": "2556",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/dum/trebechovice-pod-orebem-orlicka/6b1ed69ee03b28d9e8095117/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz"
+      ]
+    },
+    {
+      "portal": [
         "sreality.cz"
       ],
       "title": "Prodej rodinného domu 180 m², pozemek 1788 m²",
@@ -742,6 +775,24 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/3156983884"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej vily 158 m², pozemek 2556 m²",
+      "location": "Třebechovice pod Orebem, Orlická, Hradec Králové",
+      "property_type": "house",
+      "price": "8 979 000 Kč",
+      "house_area_m2": "158",
+      "land_area_m2": "2556",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/vila/trebechovice-pod-orebem-orlicka/4146356300"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/4146356300"
       ]
     }
   ]
