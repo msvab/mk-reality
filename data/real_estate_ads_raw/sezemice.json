@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 48,
-    "rows_retained": 15,
+    "rows_retained": 13,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -96,6 +96,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/sezemice/6a4aa9613577d16798042ec4/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -570,8 +578,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/3232358476",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/3232358476",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -686,6 +704,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/sezemice/6a4aa9613577d16798042ec4/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/sezemice/67e420d21d8b0cd10e04c627/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/sezemice/6ad20623d484d1722d094895/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/sezemice/6a7fede158a2c9c02e001765/",
@@ -717,6 +736,7 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Sezemice&form%5Bcena_mena%5D=1",
     "stale-detail-fetch:1438568524:Failed to fetch https://www.sreality.cz/api/v1/estates/1438568524: HTTP 404",
     "stale-detail-fetch:1440534604:Failed to fetch https://www.sreality.cz/api/v1/estates/1440534604: HTTP 404",
+    "stale-detail-fetch:3232358476:Failed to fetch https://www.sreality.cz/api/v1/estates/3232358476: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3357184076",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3899879500",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/4129251404",
@@ -790,23 +810,6 @@
       "land_area_m2": "1561",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/dum/sezemice/6afd5d68f1fc02bb0f0539d5/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Rodinný dům se zahradou - Veská u Sezemic",
-      "location": "Sezemice, okres Pardubice",
-      "property_type": "house",
-      "price": "9 490 000 Kč",
-      "house_area_m2": "107",
-      "land_area_m2": "1233",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/sezemice/6a4aa9613577d16798042ec4/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
@@ -899,24 +902,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/2149486668"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 107 m², pozemek 1233 m²",
-      "location": "Sezemice, Pardubice",
-      "property_type": "house",
-      "price": "9 490 000 Kč",
-      "house_area_m2": "107",
-      "land_area_m2": "1233",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/sezemice-veska/3232358476"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/3232358476"
       ]
     },
     {

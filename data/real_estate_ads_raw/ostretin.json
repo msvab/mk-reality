@@ -29,10 +29,11 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 2,
+    "workers_with_results": 1,
     "candidates_gathered": 25,
-    "rows_retained": 3,
+    "rows_retained": 2,
     "zero_result_portals": [
+      "reality.idnes.cz",
       "realitymix.cz",
       "reality.aktualne.cz"
     ],
@@ -40,13 +41,8 @@
   },
   "portal_status": {
     "reality.idnes.cz": {
-      "status": "fetch_error",
-      "http_status": 0,
-      "stage": "detail_fetch",
-      "message": "curl exited with 56",
-      "evidence": [
-        "detail_fetch:fetch_error:https://reality.idnes.cz/detail/prodej/dum/ostretin/69dcabced291c79059086c6c/"
-      ]
+      "status": "no_results",
+      "message": "No retained in-scope iDNES rows."
     },
     "realitymix.cz": {
       "status": "no_results",
@@ -72,6 +68,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/ostretin/6a9691bc30d7765eab0853c3/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/ostretin/6a996453401a6e2f95021392/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -107,15 +111,6 @@
       "url": "https://reality.idnes.cz/detail/prodej/dum/ostretin/69dcabced291c79059086c6c/",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "fetch_error",
-      "http_status": 0,
-      "error": "curl exited with 56"
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/ostretin/69dcabced291c79059086c6c/",
-      "stage": "detail_fetch",
-      "attempt": 2,
       "status": "ok",
       "http_status": 200
     },
@@ -249,14 +244,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/lipoltice/6aad4fa21d6825bf8b0dfda4/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice-k-dolicku/6ab24f51746b0802b409b1e4/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -282,6 +269,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/holice/6ace16429f1ad21a6400becb/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/jenikovice/6aedb6fbee739541e3059411/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -476,6 +471,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/ostretin/6a9691bc30d7765eab0853c3/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/ostretin/6a996453401a6e2f95021392/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/ostretin/6a44ab500d6c5c1daa096538/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/ostretin/69dcabced291c79059086c6c/",
@@ -488,11 +484,11 @@
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/holotin/69d5029ae423759dbf0e7103/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/choltice/6a352cc8837a1cfc57078567/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/rybitvi/6a7a349ec2d0ee5e220fa919/",
-    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/lipoltice/6aad4fa21d6825bf8b0dfda4/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/pardubice-k-dolicku/6ab24f51746b0802b409b1e4/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/morasice/6abfe421a855368c820abe10/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/pardubice/6ac7460a2a4ea50d7906ae82/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/holice/6ace16429f1ad21a6400becb/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/jenikovice/6aedb6fbee739541e3059411/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/ostretin/6a614ba2e8b1614b020d5407/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/ostretin/67f515dacdee4d3eff04c206/",
     "missing-page-url:house",
@@ -506,24 +502,6 @@
     "stale-detail-fetch:4024954956:Failed to fetch https://www.sreality.cz/api/v1/estates/4024954956: HTTP 404"
   ],
   "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej pozemku pro budoucí výstavbu, Ostřetín",
-      "location": "Ostřetín, okres Pardubice",
-      "property_type": "land",
-      "price": "7 990 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "13253",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/ostretin/6a9691bc30d7765eab0853c3/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
     {
       "portal": [
         "sreality.cz"

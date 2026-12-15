@@ -52,8 +52,13 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "ok",
-      "message": "Retained at least one detail-verified Sreality row."
+      "status": "fetch_error",
+      "http_status": 502,
+      "stage": "detail_fetch",
+      "message": "HTTP 502",
+      "evidence": [
+        "detail_fetch:fetch_error:https://www.sreality.cz/api/v1/estates/1864638540"
+      ]
     }
   },
   "fetch_attempts": [
@@ -248,6 +253,15 @@
       "url": "https://www.sreality.cz/api/v1/estates/1864638540",
       "stage": "detail_fetch",
       "attempt": 1,
+      "status": "fetch_error",
+      "http_status": 502,
+      "error": "HTTP 502"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1864638540",
+      "stage": "detail_fetch",
+      "attempt": 2,
       "status": "ok",
       "http_status": 200
     },
