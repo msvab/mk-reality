@@ -59,19 +59,11 @@
   "fetch_attempts": [
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b0d38e4dad403912805eb1c/",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b20ffde7a43c6f58e0722f9/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b0d38e4dad403912805eb1c/",
-      "stage": "detail_parse",
-      "attempt": 1,
-      "status": "fallback_page",
-      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -235,14 +227,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b20ffde7a43c6f58e0722f9/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b1faa12fa0994137b0fde44/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -378,6 +362,14 @@
       "status": "not_found",
       "http_status": 404,
       "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/156831820",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
     },
     {
       "portal": "sreality.cz",
@@ -580,7 +572,6 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
-    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/6b0d38e4dad403912805eb1c/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach-5-kvetna/69dde076a0c8615d4501fb08/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/rokytnice-v-orlickych-horach/686ea7ab6f31736481066153/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/rokytnice-v-orlickych-horach/69eb516660d4ff9b2602fecf/",
@@ -595,6 +586,7 @@
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Rokytnice+v+Orlick%C3%BDch+hor%C3%A1ch&form%5Bcena_mena%5D=1",
     "stale-detail-fetch:1546448972:Failed to fetch https://www.sreality.cz/api/v1/estates/1546448972: HTTP 404",
+    "non-buildable-land:https://www.sreality.cz/api/v1/estates/156831820",
     "stale-detail-fetch:1682481228:Failed to fetch https://www.sreality.cz/api/v1/estates/1682481228: HTTP 404",
     "stale-detail-fetch:1912181580:Failed to fetch https://www.sreality.cz/api/v1/estates/1912181580: HTTP 404",
     "stale-detail-fetch:2254475340:Failed to fetch https://www.sreality.cz/api/v1/estates/2254475340: HTTP 404",

@@ -30,7 +30,7 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 17,
+    "candidates_gathered": 18,
     "rows_retained": 9,
     "zero_result_portals": [
       "realitymix.cz",
@@ -72,6 +72,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/vsestary/6b114572c5e95e00d70a0fd4/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -172,6 +180,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/vsestary/69e5dea1e963da39a5013ff6/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/vsestary/6b228fa2c899cec0eb0f4485/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -370,6 +386,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/vsestary/6b114572c5e95e00d70a0fd4/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/vsestary/6a303ea0413a915f1c06fbd8/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/vsestary/6b18542235507538340fa689/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/vsestary/69e5dea1e963da39a5013ff6/",
@@ -413,7 +430,7 @@
       "house_area_m2": "155",
       "land_area_m2": "1232",
       "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/vsestary/6b114572c5e95e00d70a0fd4/"
+        "https://reality.idnes.cz/detail/prodej/dum/vsestary/6b228fa2c899cec0eb0f4485/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
