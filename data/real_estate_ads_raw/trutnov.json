@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 222,
-    "rows_retained": 81,
+    "candidates_gathered": 221,
+    "rows_retained": 80,
     "zero_result_portals": [
       "reality.aktualne.cz"
     ],
@@ -1594,14 +1594,6 @@
     },
     {
       "portal": "realitymix.cz",
-      "url": "https://realitymix.cz/detail/trutnov/prodej-rodinneho-domu-327-m-trutnov-babi-8771195.html",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "realitymix.cz",
       "url": "https://www.realitymix.cz/reality/pozemky/pro-bydleni/kralovehradecky/trutnov",
       "stage": "land_result_fetch",
       "attempt": 1,
@@ -1801,14 +1793,6 @@
     {
       "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/1628570188",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/1637490764",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -2087,8 +2071,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/2577903692",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2577903692",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -2305,6 +2299,14 @@
     {
       "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/3336659020",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/3354645580",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -2671,7 +2673,6 @@
     "removed-fallback-page:https://realitymix.cz/detail/trutnov/stavebni-pozemek-2384-m-8351091.html",
     "removed-fallback-page:https://realitymix.cz/detail/trutnov/prodej-domu-732-m-pozemek-1-494-m-8551751.html",
     "removed-fallback-page:https://realitymix.cz/detail/trutnov/prodej-domy-rodinny-216-m2-stary-rokytnik-228-54101-trutnov-trutnov-id-83473-8534935.html",
-    "land-below-threshold:https://realitymix.cz/detail/trutnov/prodej-rodinneho-domu-327-m-trutnov-babi-8771195.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/r-3610-trutnov/kralovehradecky/prodej-domy_vily.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/r-3610-trutnov/kralovehradecky/prodej-pozemky.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Trutnov&form%5Bcena_mena%5D=1",
@@ -2684,7 +2685,6 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/154558540",
     "stale-detail-fetch:1585827916:Failed to fetch https://www.sreality.cz/api/v1/estates/1585827916: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1628570188",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/1637490764",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1669967948",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1720299596",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1741623372",
@@ -2704,6 +2704,7 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2319556684",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2424942668",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/251351116",
+    "stale-detail-fetch:2577903692:Failed to fetch https://www.sreality.cz/api/v1/estates/2577903692: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2609492044",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2708545612",
     "stale-detail-fetch:2710757452:Failed to fetch https://www.sreality.cz/api/v1/estates/2710757452: HTTP 404",
@@ -2720,6 +2721,7 @@
     "missing-price:https://www.sreality.cz/api/v1/estates/3227783244",
     "stale-detail-fetch:3230548812:Failed to fetch https://www.sreality.cz/api/v1/estates/3230548812: HTTP 404",
     "stale-detail-fetch:3302031436:Failed to fetch https://www.sreality.cz/api/v1/estates/3302031436: HTTP 404",
+    "non-buildable-land:https://www.sreality.cz/api/v1/estates/3354645580",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3402576972",
     "stale-detail-fetch:3491291212:Failed to fetch https://www.sreality.cz/api/v1/estates/3491291212: HTTP 404",
     "missing-price:https://www.sreality.cz/api/v1/estates/3593236556",
@@ -3751,24 +3753,6 @@
       ],
       "notes": [
         "detail-url-verified:realitymix.cz"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 715 m², pozemek 1494 m²",
-      "location": "Trutnov, Polská, Trutnov",
-      "property_type": "house",
-      "price": "45 900 000 Kč",
-      "house_area_m2": "715",
-      "land_area_m2": "1494",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/trutnov-porici-polska/2577903692"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/2577903692"
       ]
     },
     {

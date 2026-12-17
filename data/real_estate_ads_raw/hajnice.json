@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 12,
-    "rows_retained": 3,
+    "candidates_gathered": 14,
+    "rows_retained": 5,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -93,6 +93,14 @@
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-36731",
       "stage": "search_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/hajnice/6b22e3bade5578aab30c0094/",
+      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -248,6 +256,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/732581964",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
     }
   ],
   "gaps": [
@@ -267,6 +283,23 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3782144076"
   ],
   "listings": [
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Prodej rodinného domu 139 m2 s pozemkem 2.226 m2, Horní ďár - Hajnice",
+      "location": "Hajnice, okres Trutnov",
+      "property_type": "house",
+      "price": "6 450 000 Kč",
+      "house_area_m2": "139",
+      "land_area_m2": "2226",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/dum/hajnice/6b22e3bade5578aab30c0094/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz"
+      ]
+    },
     {
       "portal": [
         "reality.idnes.cz"
@@ -301,6 +334,24 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/4283424844"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej rodinného domu 139 m², pozemek 2226 m²",
+      "location": "Hajnice, Trutnov",
+      "property_type": "house",
+      "price": "6 450 000 Kč",
+      "house_area_m2": "139",
+      "land_area_m2": "2226",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/hajnice-horni-zdar/732581964"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/732581964"
       ]
     },
     {
