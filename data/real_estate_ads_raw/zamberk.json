@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 31,
-    "rows_retained": 3,
+    "rows_retained": 2,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -72,6 +72,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/zamberk-betlem/6ad49fbf26d5a823bb094f51/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -524,6 +532,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/zamberk-betlem/6ad49fbf26d5a823bb094f51/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/zamberk-brorsenova/6b167f81783394880d076abc/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/zamberk-cs-armady/6aa597f0667f27a2eb0cff77/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/zamberk-28-rijna/69820f0eb21c6c48050ad1a5/",
@@ -574,24 +583,6 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej pozemku 7.344 m2",
-      "location": "Žamberk, okres Ústí nad Orlicí",
-      "property_type": "land",
-      "price": "3 360 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "7344",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/zamberk-betlem/6ad49fbf26d5a823bb094f51/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
       ]
     },
     {

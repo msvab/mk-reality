@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 13,
-    "rows_retained": 5,
+    "rows_retained": 4,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -80,6 +80,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/stezery-polni/6a588808a3bcb6d6b00fa959/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -280,8 +288,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/2471551052",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2471551052",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -320,6 +338,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/stezery-polni/6a588808a3bcb6d6b00fa959/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/stezery/6a8d38ce46370d7a6408f095/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/stezery/6ac912d18b4bbbbaf80350a2/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/stezery/6a91a01d4ee0b976820aa742/",
@@ -330,7 +349,7 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/r-3602-hradec-kralove/kralovehradecky/prodej-pozemky.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=St%C4%9B%C5%BEery&form%5Bcena_mena%5D=1",
     "detail-fallback-page:https://reality.aktualne.cz/detail/stezery/pozemek-bydleni-prodej-hribsko-stezery-hradec-kralove-8627107.html",
-    "missing-price:https://www.sreality.cz/api/v1/estates/2471551052",
+    "stale-detail-fetch:2471551052:Failed to fetch https://www.sreality.cz/api/v1/estates/2471551052: HTTP 404",
     "stale-detail-fetch:763662412:Failed to fetch https://www.sreality.cz/api/v1/estates/763662412: HTTP 404"
   ],
   "listings": [
@@ -363,24 +382,6 @@
       "land_area_m2": "1291",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/pozemek/stezery/6acc9c14030ced68e00f2494/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Developerský pozemek, 14 692 m2, Projekt pro cca 24 rodinných domů, Stěžery",
-      "location": "Stěžery, okres Hradec Králové",
-      "property_type": "land",
-      "price": "Cena na vyžádání",
-      "house_area_m2": "unknown",
-      "land_area_m2": "14692",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/stezery-polni/6a588808a3bcb6d6b00fa959/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz",

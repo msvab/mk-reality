@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 10,
-    "rows_retained": 4,
+    "candidates_gathered": 11,
+    "rows_retained": 3,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -147,6 +147,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/provodov-sonov/6acce436c677d41423004b5a/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -254,8 +262,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/3155103820",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/3155103820",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -302,6 +320,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/dum/provodov-sonov/6acce436c677d41423004b5a/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/provodov-sonov/6b2049b020e27f89730a6f8a/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/provodov-sonov/6b204919c09f03eaae0745db/",
@@ -310,6 +329,7 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/prodej-domy_vily.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/prodej-pozemky.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Provodov-%C5%A0onov&form%5Bcena_mena%5D=1",
+    "stale-detail-fetch:3155103820:Failed to fetch https://www.sreality.cz/api/v1/estates/3155103820: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3377156172",
     "stale-detail-fetch:3861057612:Failed to fetch https://www.sreality.cz/api/v1/estates/3861057612: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/508252236"
@@ -330,24 +350,6 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 129 m², pozemek 1054 m²",
-      "location": "Provodov-Šonov, Náchod",
-      "property_type": "house",
-      "price": "14 500 000 Kč",
-      "house_area_m2": "129",
-      "land_area_m2": "1054",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/provodov-sonov-vaclavice/3155103820"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/3155103820"
       ]
     },
     {

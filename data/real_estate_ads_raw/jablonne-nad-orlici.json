@@ -29,14 +29,13 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 0,
+    "workers_with_results": 1,
     "candidates_gathered": 5,
-    "rows_retained": 0,
+    "rows_retained": 1,
     "zero_result_portals": [
       "reality.idnes.cz",
       "realitymix.cz",
-      "reality.aktualne.cz",
-      "sreality.cz"
+      "reality.aktualne.cz"
     ],
     "blocked_portals": []
   },
@@ -54,8 +53,8 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "no_results",
-      "message": "No retained in-scope Sreality rows."
+      "status": "ok",
+      "message": "Retained at least one detail-verified Sreality row."
     }
   },
   "fetch_attempts": [
@@ -184,18 +183,8 @@
       "url": "https://www.sreality.cz/api/v1/estates/1752994636",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/1752994636",
-      "stage": "detail_fetch",
-      "attempt": 2,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
+      "status": "ok",
+      "http_status": 200
     },
     {
       "portal": "sreality.cz",
@@ -224,8 +213,26 @@
     "missing-page-url:house",
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Jablonn%C3%A9+nad+Orlic%C3%AD&form%5Bcena_mena%5D=1",
-    "stale-detail-fetch:1752994636:Failed to fetch https://www.sreality.cz/api/v1/estates/1752994636: HTTP 404",
     "stale-detail-fetch:3855818828:Failed to fetch https://www.sreality.cz/api/v1/estates/3855818828: HTTP 404"
   ],
-  "listings": []
+  "listings": [
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej rodinného domu 181 m², pozemek 1073 m²",
+      "location": "Jablonné nad Orlicí, Českých bratří, Ústí nad Orlicí",
+      "property_type": "house",
+      "price": "11 600 000 Kč",
+      "house_area_m2": "181",
+      "land_area_m2": "1073",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/jablonne-nad-orlici-ceskych-bratri/1752994636"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/1752994636"
+      ]
+    }
+  ]
 }
