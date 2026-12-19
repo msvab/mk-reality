@@ -30,7 +30,7 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 41,
+    "candidates_gathered": 38,
     "rows_retained": 13,
     "zero_result_portals": [
       "realitymix.cz",
@@ -91,22 +91,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/nechanice/6ad734ef95f1e837760e7964/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/nechanice/6ad734ef95f1e837760e7964/",
-      "stage": "detail_parse",
-      "attempt": 1,
-      "status": "fallback_page",
-      "message": "Detail URL returned fallback or non-detail content."
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/nechanice/6a995940377902c34f0f3765/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -136,6 +120,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nechanice/6ad86d587ae7182acf0e56fb/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -332,14 +324,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/nechanice-za-kulturnim-domem/6a0d3da3b545293483002303/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/nechanice/6ad86fcb00025acddd064974/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -583,24 +567,6 @@
     },
     {
       "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/3641376844",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/3641376844",
-      "stage": "detail_fetch",
-      "attempt": 2,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
-    },
-    {
-      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/4235903052",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -644,9 +610,8 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
-    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nechanice/6ad734ef95f1e837760e7964/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nechanice-havlickova/6aeaf5dacfaf336ebc0d10a6/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nechanice/6ad86d587ae7182acf0e56fb/",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nechanice/6ad86d587ae7182acf0e56fb/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nechanice/6a7cb4e66e84345ec50280e0/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nechanice/69de2ad250bd2426db05c729/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nechanice/69b80dbd5f487591620b119f/",
@@ -660,7 +625,6 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nechanice-palackeho/6b0d630bf7831d039108c167/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nechanice-palackeho/6ae98b3550d448a3c90a6b32/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nechanice-za-kulturnim-domem/6a0d3da3b545293483002303/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nechanice/6ad86fcb00025acddd064974/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/dum/nechanice/6adce687ffa61a93e60c5429/",
     "missing-page-url:house",
     "missing-page-url:land",
@@ -673,7 +637,6 @@
     "stale-detail-fetch:3038621772:Failed to fetch https://www.sreality.cz/api/v1/estates/3038621772: HTTP 404",
     "stale-detail-fetch:3556569164:Failed to fetch https://www.sreality.cz/api/v1/estates/3556569164: HTTP 404",
     "stale-detail-fetch:3640770636:Failed to fetch https://www.sreality.cz/api/v1/estates/3640770636: HTTP 404",
-    "stale-detail-fetch:3641376844:Failed to fetch https://www.sreality.cz/api/v1/estates/3641376844: HTTP 404",
     "stale-detail-fetch:4235903052:Failed to fetch https://www.sreality.cz/api/v1/estates/4235903052: HTTP 404",
     "missing-price:https://www.sreality.cz/api/v1/estates/936915020"
   ],

@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 40,
-    "rows_retained": 9,
+    "rows_retained": 7,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -88,6 +88,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/jaromer-bulharska/6b0f5c13906c2ef9f50fb481/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -562,8 +570,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/3315490892",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/3315490892",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -592,6 +610,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/jaromer-bulharska/6b0f5c13906c2ef9f50fb481/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/jaromer-sterbova/6a0d6d9545052bd34807c1ab/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/jaromer-havlickova/6b0d30cdfb2075ff310987e9/",
@@ -624,6 +643,7 @@
     "stale-detail-fetch:2155974732:Failed to fetch https://www.sreality.cz/api/v1/estates/2155974732: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/26439756",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2982764620",
+    "stale-detail-fetch:3315490892:Failed to fetch https://www.sreality.cz/api/v1/estates/3315490892: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3671986252",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/4027224140",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/849596492"
@@ -686,23 +706,6 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Prodej rodinného domu v Jaroměři, ul. Bulharská",
-      "location": "Jaroměř, okres Náchod",
-      "property_type": "house",
-      "price": "4 999 000 Kč",
-      "house_area_m2": "103",
-      "land_area_m2": "1033",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/jaromer-bulharska/6b0f5c13906c2ef9f50fb481/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
       "title": "Stavební pozemek 1 273 m2, Jaroměř Jezbiny",
       "location": "Jaroměř, okres Náchod",
       "property_type": "land",
@@ -751,24 +754,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/2399036236"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 103 m², pozemek 1033 m²",
-      "location": "Jaroměř, Bulharská, Náchod",
-      "property_type": "house",
-      "price": "4 999 000 Kč",
-      "house_area_m2": "103",
-      "land_area_m2": "1033",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/jaromer-josefov-bulharska/3315490892"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/3315490892"
       ]
     },
     {
