@@ -30,7 +30,7 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 177,
+    "candidates_gathered": 176,
     "rows_retained": 27,
     "zero_result_portals": [
       "reality.aktualne.cz"
@@ -714,6 +714,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice-k-dolicku/6ab24f51746b0802b409b1e4/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice-cernoborska/6b1bd0b3065b66624f07effe/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -818,14 +826,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice-k-dolicku/6ab24f51746b0802b409b1e4/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice-preloucska/6b1a6e859f2f2ad84309c59a/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -875,6 +875,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice/6ac652c7b4cff6ede90bf8a9/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6a55f97c21ef2cbb9509056c/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -1066,14 +1074,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6ac758cfff6b64760f0b6a5f/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice/6a71a09520a353e8b3084ce7/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -1083,14 +1083,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice/69b7d2fd1405bb72db0e5dea/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6a55f97c21ef2cbb9509056c/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -1371,6 +1363,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice-machova/6afb0ae7ef77ecbfb3089b7f/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6ac758cfff6b64760f0b6a5f/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -1819,8 +1819,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/1933251148",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1933251148",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -2078,14 +2088,6 @@
     },
     {
       "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/3613196876",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/3629711436",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -2271,6 +2273,7 @@
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6a3bcba1060fde0c160c4e05/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6a3f1178b8cf60b2810fcf74/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-terezy-novakove/6a2c25565ad242ee2c0af395/",
+    "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/pardubice-k-dolicku/6ab24f51746b0802b409b1e4/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-cernoborska/6b1bd0b3065b66624f07effe/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice/6afdcb93df54da479f04a1f6/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-kratka/6a4e81f68dd5010fff0194f7/",
@@ -2284,7 +2287,6 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-28-rijna/68ddee078e1167093d060b0f/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-duskova/6ae5d3ec9ca0a2c1e70909e6/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-vychodni/6b2023ec13d49ebb130b4aa5/",
-    "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/pardubice-k-dolicku/6ab24f51746b0802b409b1e4/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-preloucska/6b1a6e859f2f2ad84309c59a/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-mandysova/6a8368577515211bcf09554c/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-tolarova/6ae493f215a17001db095fa4/",
@@ -2292,6 +2294,7 @@
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/pardubice-holcova/6b1057fb97e4445486048f5a/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-vychodni/6b06f570b8a803ab680b5cc4/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice/6ac652c7b4cff6ede90bf8a9/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6a55f97c21ef2cbb9509056c/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6afb604ce8fef3179c07a46b/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6a5e3400c1a4aedf18043415/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/pardubice-podhumenska/692c877aece7273a5a0a7d55/",
@@ -2315,10 +2318,8 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6b0841e10d4b0144370cca32/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6b083a01bda04f775906f1ea/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6b0829d29034f6a230008a6a/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6ac758cfff6b64760f0b6a5f/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice/6a71a09520a353e8b3084ce7/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice/69b7d2fd1405bb72db0e5dea/",
-    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6a55f97c21ef2cbb9509056c/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-chrudimska/6aec54fb3632fa42420ebb9d/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-pichlova/6abf9910a89e8fde640c8907/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-anenska/68b562f8f456ae52bf0c3ed2/",
@@ -2354,6 +2355,7 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-vychodni/681ddc0fb6d3db275009a55f/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-k-dolicku/6ae79a5d28b81acda60238af/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-machova/6afb0ae7ef77ecbfb3089b7f/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/pardubice/6ac758cfff6b64760f0b6a5f/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice/6a478913ff413f25d10b9517/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/pardubice-preloucska/6af97590d8b0a2d46d070b7b/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/pardubice-v-ulicce/6a7c685bfe5aca81a50ebb06/",
@@ -2380,7 +2382,7 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1642750028",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1714286668",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1844941388",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/1933251148",
+    "stale-detail-fetch:1933251148:Failed to fetch https://www.sreality.cz/api/v1/estates/1933251148: HTTP 404",
     "stale-detail-fetch:1946943564:Failed to fetch https://www.sreality.cz/api/v1/estates/1946943564: HTTP 404",
     "stale-detail-fetch:2181325644:Failed to fetch https://www.sreality.cz/api/v1/estates/2181325644: HTTP 404",
     "stale-detail-fetch:2185859148:Failed to fetch https://www.sreality.cz/api/v1/estates/2185859148: HTTP 404",
@@ -2397,7 +2399,6 @@
     "stale-detail-fetch:3268415564:Failed to fetch https://www.sreality.cz/api/v1/estates/3268415564: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3413766220",
     "missing-price:https://www.sreality.cz/api/v1/estates/3486036044",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/3613196876",
     "excluded-chata:https://www.sreality.cz/api/v1/estates/3629711436",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3639485772",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3784118348",
