@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 48,
-    "rows_retained": 13,
+    "candidates_gathered": 47,
+    "rows_retained": 12,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -442,14 +442,6 @@
       "http_status": 200
     },
     {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/sezemice/66b0ef089100bb086802573b/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
       "portal": "realitymix.cz",
       "url": "https://www.realitymix.cz/reality/domy/prodej/",
       "stage": "house_root_fetch",
@@ -554,8 +546,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/1632645196",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1632645196",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -729,13 +731,13 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/sezemice/6a27eb3f343a11c5da0cc3f8/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/sezemice/6af19155611a7f1f4a09f34c/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/sezemice/6ad9da0cd63b2ad3e100f028/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/sezemice/66b0ef089100bb086802573b/",
     "missing-page-url:house",
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/r-3606-pardubice/pardubicky/prodej-pozemky.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Sezemice&form%5Bcena_mena%5D=1",
     "stale-detail-fetch:1438568524:Failed to fetch https://www.sreality.cz/api/v1/estates/1438568524: HTTP 404",
     "stale-detail-fetch:1440534604:Failed to fetch https://www.sreality.cz/api/v1/estates/1440534604: HTTP 404",
+    "stale-detail-fetch:1632645196:Failed to fetch https://www.sreality.cz/api/v1/estates/1632645196: HTTP 404",
     "stale-detail-fetch:3232358476:Failed to fetch https://www.sreality.cz/api/v1/estates/3232358476: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3357184076",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3899879500",
@@ -848,24 +850,6 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej vily 400 m², pozemek 2846 m²",
-      "location": "Sezemice, Pardubice",
-      "property_type": "house",
-      "price": "26 666 000 Kč",
-      "house_area_m2": "400",
-      "land_area_m2": "2846",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/vila/sezemice-veska/1632645196"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1632645196"
       ]
     },
     {
