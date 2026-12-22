@@ -30,7 +30,7 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 84,
+    "candidates_gathered": 85,
     "rows_retained": 23,
     "zero_result_portals": [
       "reality.aktualne.cz"
@@ -63,6 +63,22 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6b2810e0de8b86e89009cba3/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6b2810e0de8b86e89009cba3/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -426,7 +442,7 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/chrudim/6b0c7b6baaba667fb60b7dfd/",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/chrudim-malecka/687504d9eff91a176c0b1266/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -434,7 +450,7 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/chrudim-malecka/687504d9eff91a176c0b1266/",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/chrudim/6b0c7b6baaba667fb60b7dfd/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -546,7 +562,7 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6b2810e0de8b86e89009cba3/",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6b295911877466c23b0a58e5/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -682,6 +698,14 @@
     },
     {
       "portal": "realitymix.cz",
+      "url": "https://realitymix.cz/detail/chrudim/prodej-pozemku-pro-vystavbu-13-557-m-chrudim-pistovy-8791281.html",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/chrudim/prodej-pozemku-pro-bydleni-1-700-m-8619425.html",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -738,14 +762,6 @@
     },
     {
       "portal": "realitymix.cz",
-      "url": "https://realitymix.cz/detail/chrudim/novostavba-rd-4-kk-91-m2-pozemek-158-m2-chrudim-medlesice-8773283.html",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/chrudim/prodej-rodinne-domy-162-m-chrudim-iv-8337707.html",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -756,14 +772,6 @@
       "portal": "realitymix.cz",
       "url": "https://www.realitymix.cz/reality/pozemky/pro-bydleni/pardubicky/chrudim",
       "stage": "land_result_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "realitymix.cz",
-      "url": "https://realitymix.cz/detail/chrudim/prodej-pozemku-pro-vystavbu-13-557-m-chrudim-pistovy-8791281.html",
-      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -1085,6 +1093,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6b2810e0de8b86e89009cba3/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chrudim-pod-kopcem/6a44e8f3f5370ee2670bf3b4/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chrudim-skroupova/6a70515c464101ef7100363c/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chrudim/69df412ec3e25425e5051535/",
@@ -1097,8 +1106,8 @@
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chrudim-caslavska/6a5e0cb92a214657e10862fe/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chrudim-caslavska/6a5e16218669824bb2073e88/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chrudim-na-kopci/673471a52d12f622840e8e9f/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chrudim/6b0c7b6baaba667fb60b7dfd/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chrudim-malecka/687504d9eff91a176c0b1266/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chrudim/6b0c7b6baaba667fb60b7dfd/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chrudim-s-k-neumanna/6a7df2ef951da4977c048856/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chrudim/69ea2cb5f07a2b655908832c/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chrudim-na-kopanici/693c1fdacde6c2a060013278/",
@@ -1128,7 +1137,6 @@
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/chrudim-obce-lezaku/68382ae6c96ced460f03ac44/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6952297570bea67ff301dc2a/",
     "removed-fallback-page:https://realitymix.cz/detail/chrudim/prodej-pozemku-k-bydleni-v-chrudimi-8444709.html",
-    "land-below-threshold:https://realitymix.cz/detail/chrudim/novostavba-rd-4-kk-91-m2-pozemek-158-m2-chrudim-medlesice-8773283.html",
     "land-below-threshold:https://realitymix.cz/detail/chrudim/prodej-rodinne-domy-162-m-chrudim-iv-8337707.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/r-3603-chrudim/pardubicky/prodej-pozemky.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Chrudim&form%5Bcena_mena%5D=1",
@@ -1177,7 +1185,7 @@
       "house_area_m2": "unknown",
       "land_area_m2": "13557",
       "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6b2810e0de8b86e89009cba3/"
+        "https://reality.idnes.cz/detail/prodej/pozemek/chrudim/6b295911877466c23b0a58e5/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz",

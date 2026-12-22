@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 31,
-    "rows_retained": 6,
+    "candidates_gathered": 30,
+    "rows_retained": 3,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -75,11 +75,27 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/lazne-bohdanec-sipkova/6a37af4980248d59910d6bd8/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/lazne-bohdanec-sipkova/6a8b27ad4beb49579e06e078/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/lazne-bohdanec-sipkova/6a8b27ad4beb49579e06e078/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -366,8 +382,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/4012699724",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/4012699724",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -394,18 +420,12 @@
       "status": "not_found",
       "http_status": 404,
       "error": "HTTP 404"
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/841138252",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
     }
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/lazne-bohdanec-sipkova/6a37af4980248d59910d6bd8/",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/lazne-bohdanec-sipkova/6a8b27ad4beb49579e06e078/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/lazne-bohdanec-sipkova/6a886b62e4199b25470a2366/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/lazne-bohdanec-stefanikova/6b2510edec82c5ad74019775/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/lazne-bohdanec/6b0a99470a61923c010dc502/",
@@ -431,9 +451,9 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1157718092",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1224155980",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3578273868",
+    "stale-detail-fetch:4012699724:Failed to fetch https://www.sreality.cz/api/v1/estates/4012699724: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/4244722252",
-    "stale-detail-fetch:438808652:Failed to fetch https://www.sreality.cz/api/v1/estates/438808652: HTTP 404",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/841138252"
+    "stale-detail-fetch:438808652:Failed to fetch https://www.sreality.cz/api/v1/estates/438808652: HTTP 404"
   ],
   "listings": [
     {
@@ -448,41 +468,6 @@
       "land_area_m2": "1396",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/pozemek/lazne-bohdanec-sipkova/6aad3ed2516cda04d40ecfe7/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "RD na rekonstrukci za cenu pozemku, Lázně Bohdaneč, 1205 m2",
-      "location": "Lázně Bohdaneč, okres Pardubice",
-      "property_type": "house",
-      "price": "4 850 000 Kč",
-      "house_area_m2": "92",
-      "land_area_m2": "1205",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/lazne-bohdanec-sipkova/6a37af4980248d59910d6bd8/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Pozemek pro bydlení v centru města Lázně Bohdaneč, 1205 m2",
-      "location": "Lázně Bohdaneč, okres Pardubice",
-      "property_type": "land",
-      "price": "4 850 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1205",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/lazne-bohdanec-sipkova/6a8b27ad4beb49579e06e078/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz",
@@ -523,24 +508,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/2887521100"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 92 m², pozemek 1205 m²",
-      "location": "Lázně Bohdaneč, Šípkova, Pardubice",
-      "property_type": "house",
-      "price": "4 850 000 Kč",
-      "house_area_m2": "92",
-      "land_area_m2": "1205",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/lazne-bohdanec-sipkova/4012699724"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/4012699724"
       ]
     }
   ]
