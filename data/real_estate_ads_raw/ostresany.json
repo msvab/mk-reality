@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 11,
-    "rows_retained": 5,
+    "rows_retained": 3,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -64,6 +64,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/ostresany/6ac8d75736d93ddfef0005c7/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -230,8 +238,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/212303948",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/212303948",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -244,6 +262,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/ostresany/6ac8d75736d93ddfef0005c7/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/ostresany/69ff24b68cd988c4ed01c292/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/ostresany/6b0943fcf915a5df250ad456/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/ostresany-druzstevni-ii/6abe99e403042b74db0696da/",
@@ -252,26 +271,10 @@
     "missing-page-url:house",
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Ost%C5%99e%C5%A1any&form%5Bcena_mena%5D=1",
+    "stale-detail-fetch:212303948:Failed to fetch https://www.sreality.cz/api/v1/estates/212303948: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/517022540"
   ],
   "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Ostřešany prodej rodinný dům",
-      "location": "Ostřešany, okres Pardubice",
-      "property_type": "house",
-      "price": "7 299 000 Kč",
-      "house_area_m2": "240",
-      "land_area_m2": "1207",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/ostresany/6ac8d75736d93ddfef0005c7/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
     {
       "portal": [
         "reality.idnes.cz"
@@ -306,24 +309,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/1867915340"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 240 m², pozemek 1207 m²",
-      "location": "Ostřešany, Pardubice",
-      "property_type": "house",
-      "price": "7 299 000 Kč",
-      "house_area_m2": "240",
-      "land_area_m2": "1207",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/ostresany/212303948"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/212303948"
       ]
     },
     {

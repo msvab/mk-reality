@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 47,
-    "rows_retained": 12,
+    "candidates_gathered": 46,
+    "rows_retained": 8,
     "zero_result_portals": [
       "reality.aktualne.cz"
     ],
@@ -98,11 +98,27 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6ab94b26c45449ad0a06d7e3/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6ab94b378b23b2111f030dbf/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6ab94b378b23b2111f030dbf/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -458,11 +474,27 @@
     },
     {
       "portal": "realitymix.cz",
+      "url": "https://realitymix.cz/detail/usti-nad-orlici/dum-se-stodolou-a-pozemkem-u-lesa-knapovec-usti-nad-orlici-8656335.html",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Požadovaný inzerát již není v naší databázi"
+    },
+    {
+      "portal": "realitymix.cz",
       "url": "https://realitymix.cz/detail/usti-nad-orlici/pozemek-u-lesa-s-domem-a-stodolou-knapovec-usti-nad-orlici-8656499.html",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "realitymix.cz",
+      "url": "https://realitymix.cz/detail/usti-nad-orlici/pozemek-u-lesa-s-domem-a-stodolou-knapovec-usti-nad-orlici-8656499.html",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Požadovaný inzerát již není v naší databázi"
     },
     {
       "portal": "realitymix.cz",
@@ -492,14 +524,6 @@
       "portal": "realitymix.cz",
       "url": "https://www.realitymix.cz/reality/pozemky/pro-bydleni/pardubicky/usti-nad-orlici",
       "stage": "land_result_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "realitymix.cz",
-      "url": "https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-807-m-8762981.html",
-      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -631,6 +655,8 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6ab94b26c45449ad0a06d7e3/",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6ab94b378b23b2111f030dbf/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6a300757a93ad0e36e0f815e/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici-pod-lesem/6a914266cbe66a3fb00510fc/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici-lazenska/6a31d7d5352488260b0051ac/",
@@ -657,8 +683,9 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6a7dc23c0dcf22519007ed4b/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6a7f12337aa372cd7c029afa/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/69b9e1a6078376a4f30cb4f2/",
+    "removed-fallback-page:https://realitymix.cz/detail/usti-nad-orlici/dum-se-stodolou-a-pozemkem-u-lesa-knapovec-usti-nad-orlici-8656335.html",
+    "removed-fallback-page:https://realitymix.cz/detail/usti-nad-orlici/pozemek-u-lesa-s-domem-a-stodolou-knapovec-usti-nad-orlici-8656499.html",
     "removed-fallback-page:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-k-bydleni-1714-m-usti-nad-orlici-7741717.html",
-    "land-below-threshold:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-807-m-8762981.html",
     "land-below-threshold:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-pro-bydleni-822-m-8762983.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=%C3%9Ast%C3%AD+nad+Orlic%C3%AD&form%5Bcena_mena%5D=1",
     "missing-price:https://www.sreality.cz/api/v1/estates/1062379596",
@@ -743,41 +770,6 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Dům se stodolou a pozemkem u lesa, Knapovec Ústí nad Orlicí",
-      "location": "Ústí nad Orlicí, okres Ústí nad Orlicí",
-      "property_type": "house",
-      "price": "1 790 000 Kč",
-      "house_area_m2": "170",
-      "land_area_m2": "1131",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/usti-nad-orlici/6ab94b26c45449ad0a06d7e3/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Pozemek u lesa s domem a stodolou, Knapovec Ústí nad Orlicí",
-      "location": "Ústí nad Orlicí, okres Ústí nad Orlicí",
-      "property_type": "land",
-      "price": "1 790 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1131",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/usti-nad-orlici/6ab94b378b23b2111f030dbf/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
       "title": "Prodej rodinného domu, 290 m2, Ústí n Orlicí, Královéhradecká",
       "location": "Ústí nad Orlicí, okres Ústí nad Orlicí",
       "property_type": "house",
@@ -807,42 +799,6 @@
       "notes": [
         "detail-url-verified:realitymix.cz",
         "municipal-part:Dolní Houžovec"
-      ]
-    },
-    {
-      "portal": [
-        "realitymix.cz"
-      ],
-      "title": "Dům se stodolou a pozemkem u lesa, Knapovec – Ústí nad Orlicí",
-      "location": "Knapovec, Ústí nad Orlicí",
-      "property_type": "house",
-      "price": "1 790 000 Kč",
-      "house_area_m2": "170",
-      "land_area_m2": "1131",
-      "urls": [
-        "https://realitymix.cz/detail/usti-nad-orlici/dum-se-stodolou-a-pozemkem-u-lesa-knapovec-usti-nad-orlici-8656335.html"
-      ],
-      "notes": [
-        "detail-url-verified:realitymix.cz",
-        "municipal-part:Knapovec"
-      ]
-    },
-    {
-      "portal": [
-        "realitymix.cz"
-      ],
-      "title": "Pozemek u lesa s domem a stodolou, Knapovec – Ústí nad Orlicí",
-      "location": "Knapovec, Ústí nad Orlicí",
-      "property_type": "land",
-      "price": "1 790 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1131",
-      "urls": [
-        "https://realitymix.cz/detail/usti-nad-orlici/pozemek-u-lesa-s-domem-a-stodolou-knapovec-usti-nad-orlici-8656499.html"
-      ],
-      "notes": [
-        "detail-url-verified:realitymix.cz",
-        "municipal-part:Knapovec"
       ]
     },
     {

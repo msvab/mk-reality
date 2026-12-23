@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 40,
-    "rows_retained": 13,
+    "rows_retained": 11,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -64,6 +64,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/nechanice-havlickova/6b18fe404a048a776705373d/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -474,8 +482,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/2240831564",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2240831564",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -626,6 +644,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nechanice-havlickova/6b18fe404a048a776705373d/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nechanice-havlickova/6aeaf5dacfaf336ebc0d10a6/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nechanice/6ad86d587ae7182acf0e56fb/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nechanice/6a7cb4e66e84345ec50280e0/",
@@ -651,6 +670,7 @@
     "detail-fallback-page:https://reality.aktualne.cz/detail/nechanice/prodej-rodinneho-domu-135-m2-s-pozemkem-1127-m2-v-nechanicich-8356451.html",
     "stale-detail-fetch:1530490956:Failed to fetch https://www.sreality.cz/api/v1/estates/1530490956: HTTP 404",
     "missing-price:https://www.sreality.cz/api/v1/estates/2057216588",
+    "stale-detail-fetch:2240831564:Failed to fetch https://www.sreality.cz/api/v1/estates/2240831564: HTTP 404",
     "stale-detail-fetch:2617672524:Failed to fetch https://www.sreality.cz/api/v1/estates/2617672524: HTTP 404",
     "stale-detail-fetch:3038621772:Failed to fetch https://www.sreality.cz/api/v1/estates/3038621772: HTTP 404",
     "stale-detail-fetch:3556569164:Failed to fetch https://www.sreality.cz/api/v1/estates/3556569164: HTTP 404",
@@ -659,23 +679,6 @@
     "missing-price:https://www.sreality.cz/api/v1/estates/936915020"
   ],
   "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej rodinného domu 5+kk se zahradou a garáží, pozemky 1 031 m2, Nechanice Havlíčkova",
-      "location": "Nechanice, okres Hradec Králové",
-      "property_type": "house",
-      "price": "10 500 000 Kč",
-      "house_area_m2": "132",
-      "land_area_m2": "1031",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/nechanice-havlickova/6b18fe404a048a776705373d/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
     {
       "portal": [
         "reality.idnes.cz"
@@ -760,24 +763,6 @@
       "notes": [
         "detail-url-verified:reality.idnes.cz",
         "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 132 m², pozemek 1031 m²",
-      "location": "Nechanice, Havlíčkova, Hradec Králové",
-      "property_type": "house",
-      "price": "10 500 000 Kč",
-      "house_area_m2": "132",
-      "land_area_m2": "1031",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/nechanice-havlickova/2240831564"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/2240831564"
       ]
     },
     {

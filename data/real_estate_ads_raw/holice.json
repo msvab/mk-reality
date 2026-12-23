@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 66,
-    "rows_retained": 22,
+    "rows_retained": 21,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -772,8 +772,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/3133009996",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/3133009996",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -929,6 +939,7 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2488885324",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/302084172",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3070509900",
+    "stale-detail-fetch:3133009996:Failed to fetch https://www.sreality.cz/api/v1/estates/3133009996: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3967053900",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/4091371596",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/660505164",
@@ -1273,24 +1284,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/1472487500"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 124 m², pozemek 1560 m²",
-      "location": "Holice, Pardubice",
-      "property_type": "house",
-      "price": "3 490 000 Kč",
-      "house_area_m2": "124",
-      "land_area_m2": "1560",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/holice-podhraz/3133009996"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/3133009996"
       ]
     },
     {
