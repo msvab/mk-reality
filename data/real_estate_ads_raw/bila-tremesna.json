@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 14,
-    "rows_retained": 5,
+    "rows_retained": 3,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -64,6 +64,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/bila-tremesna/6a5600f1e788d1a8fa0b82d9/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -256,8 +264,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/2940395596",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2940395596",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -294,6 +312,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/bila-tremesna/6a5600f1e788d1a8fa0b82d9/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/bila-tremesna/6b1c22bfad9b97c5140c36df/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/bila-tremesna/6a9583ad325ce38fc8062972/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/bila-tremesna/6a01dae50f7772b58900e8bd/",
@@ -304,6 +323,7 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/r-3610-trutnov/kralovehradecky/prodej-domy_vily.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=B%C3%ADl%C3%A1+T%C5%99eme%C5%A1n%C3%A1&form%5Bcena_mena%5D=1",
     "stale-detail-fetch:1250848844:Failed to fetch https://www.sreality.cz/api/v1/estates/1250848844: HTTP 404",
+    "stale-detail-fetch:2940395596:Failed to fetch https://www.sreality.cz/api/v1/estates/2940395596: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3314835532",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3896140876",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/4162876492"
@@ -313,27 +333,10 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Prodej rodinného domu 195 m2, Bílá Třemešná",
-      "location": "Bílá Třemešná, okres Trutnov",
-      "property_type": "house",
-      "price": "11 990 000 Kč",
-      "house_area_m2": "195",
-      "land_area_m2": "1151",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/bila-tremesna/6a5600f1e788d1a8fa0b82d9/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
       "title": "Prodej rodinného domu, 129 m2, Bílá Třemešná",
       "location": "Bílá Třemešná, okres Trutnov",
       "property_type": "house",
-      "price": "3 500 000 Kč",
+      "price": "3 700 000 Kč",
       "house_area_m2": "129",
       "land_area_m2": "2740",
       "urls": [
@@ -366,28 +369,10 @@
       "portal": [
         "sreality.cz"
       ],
-      "title": "Prodej rodinného domu 195 m², pozemek 1151 m²",
-      "location": "Bílá Třemešná, Trutnov",
-      "property_type": "house",
-      "price": "11 990 000 Kč",
-      "house_area_m2": "195",
-      "land_area_m2": "1151",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/bila-tremesna/2940395596"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/2940395596"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
       "title": "Prodej rodinného domu 129 m², pozemek 2740 m²",
       "location": "Bílá Třemešná, Trutnov",
       "property_type": "house",
-      "price": "3 500 000 Kč",
+      "price": "3 700 000 Kč",
       "house_area_m2": "129",
       "land_area_m2": "2740",
       "urls": [
