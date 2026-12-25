@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 48,
-    "rows_retained": 10,
+    "rows_retained": 8,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -88,6 +88,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/broumov/6aa8fb99bcb73410ea056f52/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -668,8 +676,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/2470649932",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2470649932",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -792,6 +810,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/broumov/6aa8fb99bcb73410ea056f52/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/broumov-jiraskova/68c4832c16cd7f1df008cb33/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/broumov/67e3d7348f502290270ada17/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/broumov/6a51017695052e04c80a316b/",
@@ -827,6 +846,7 @@
     "detail-fallback-page:https://reality.aktualne.cz/detail/broumov/prodej-pozemek-bydleni-1915-8608861.html",
     "stale-detail-fetch:1300140876:Failed to fetch https://www.sreality.cz/api/v1/estates/1300140876: HTTP 404",
     "stale-detail-fetch:1957032780:Failed to fetch https://www.sreality.cz/api/v1/estates/1957032780: HTTP 404",
+    "stale-detail-fetch:2470649932:Failed to fetch https://www.sreality.cz/api/v1/estates/2470649932: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3365487436",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3721114444",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3844399948",
@@ -893,23 +913,6 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Udržovaný rodinný dům na klidném místě v CHKO Broumovsko (Rožmitál u Broumova)",
-      "location": "Broumov, okres Náchod",
-      "property_type": "house",
-      "price": "2 190 000 Kč",
-      "house_area_m2": "97",
-      "land_area_m2": "1001",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/broumov/6aa8fb99bcb73410ea056f52/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
       "title": "Prodej pozemek Bydlení, 1915m2, Broumov",
       "location": "Broumov, okres Náchod",
       "property_type": "land",
@@ -959,24 +962,6 @@
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/2499027020",
         "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 97 m², pozemek 1001 m²",
-      "location": "Broumov, Náchod",
-      "property_type": "house",
-      "price": "2 190 000 Kč",
-      "house_area_m2": "97",
-      "land_area_m2": "1001",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/broumov-rozmital/2470649932"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/2470649932"
       ]
     },
     {

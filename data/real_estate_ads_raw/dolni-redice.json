@@ -29,13 +29,14 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 1,
+    "workers_with_results": 0,
     "candidates_gathered": 9,
-    "rows_retained": 1,
+    "rows_retained": 0,
     "zero_result_portals": [
       "reality.idnes.cz",
       "realitymix.cz",
-      "reality.aktualne.cz"
+      "reality.aktualne.cz",
+      "sreality.cz"
     ],
     "blocked_portals": []
   },
@@ -53,8 +54,8 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "ok",
-      "message": "Retained at least one detail-verified Sreality row."
+      "status": "no_results",
+      "message": "No retained in-scope Sreality rows."
     }
   },
   "fetch_attempts": [
@@ -251,8 +252,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/734711884",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/734711884",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -286,26 +297,8 @@
     "stale-detail-fetch:1005117516:Failed to fetch https://www.sreality.cz/api/v1/estates/1005117516: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2217959500",
     "stale-detail-fetch:3803845452:Failed to fetch https://www.sreality.cz/api/v1/estates/3803845452: HTTP 404",
+    "stale-detail-fetch:734711884:Failed to fetch https://www.sreality.cz/api/v1/estates/734711884: HTTP 404",
     "stale-detail-fetch:837341260:Failed to fetch https://www.sreality.cz/api/v1/estates/837341260: HTTP 404"
   ],
-  "listings": [
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 95 m², pozemek 3330 m²",
-      "location": "Dolní Ředice, Za Potokem, Pardubice",
-      "property_type": "house",
-      "price": "9 000 000 Kč",
-      "house_area_m2": "95",
-      "land_area_m2": "3330",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/dolni-redice-za-potokem/734711884"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/734711884"
-      ]
-    }
-  ]
+  "listings": []
 }

@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 54,
-    "rows_retained": 12,
+    "candidates_gathered": 53,
+    "rows_retained": 11,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -72,6 +72,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-u-stareho-hradu/6b0049a36faf337a4d012135/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -267,6 +275,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-kozelkova/6ad912d46f3fe2a4120147c3/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou/6b29792f0da7a57fb70739a1/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -292,14 +308,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou/6b148cc748ea8155380776c9/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-kozelkova/6ad912d46f3fe2a4120147c3/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -379,14 +387,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/chlumec-nad-cidlinou-u-stareho-hradu/6b1ab05154b352c21b0353c9/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/chlumec-nad-cidlinou/5f03a26737ba4d4cdb674ea3/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -403,7 +403,7 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/olesnice/6aa9077b71c681f98601cc33/",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/olesnice/6ace0b7cc3ff235db002ec9b/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -411,7 +411,7 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/olesnice/6ace0b7cc3ff235db002ec9b/",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/olesnice/6aa9077b71c681f98601cc33/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -764,13 +764,14 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-u-stareho-hradu/6b0049a36faf337a4d012135/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-machova/6ac4ac413b47f78fe109d2ea/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-spravedlnost/698ae1aa66b6c591f20ee5a5/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/chlumec-nad-cidlinou/6aacebb3d66202a1af0b37c7/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-kozelkova/6ad912d46f3fe2a4120147c3/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou/6b29792f0da7a57fb70739a1/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-tylova/6b1ff81e139fab48460b6d52/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou/6b148cc748ea8155380776c9/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-kozelkova/6ad912d46f3fe2a4120147c3/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-na-lukach/6ae776c2e83c88d8810b8c51/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-palackeho/6ae450faa84b25df25052d51/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-klicperovo-namesti/6ad71040c479983fde04fa99/",
@@ -780,11 +781,10 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-palackeho/6a24578c7d28a4240f0ffae7/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-spravedlnost/69abca9262bef6590c000496/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/chlumec-nad-cidlinou/6b23cc987dbdac128d0d1838/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/chlumec-nad-cidlinou-u-stareho-hradu/6b1ab05154b352c21b0353c9/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/chlumec-nad-cidlinou/5f03a26737ba4d4cdb674ea3/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/chlumec-nad-cidlinou/6b03f827f351b7d62f023375/",
-    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/olesnice/6aa9077b71c681f98601cc33/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/olesnice/6ace0b7cc3ff235db002ec9b/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/olesnice/6aa9077b71c681f98601cc33/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/olesnice/6ae503ca5a09ae1f87014306/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/olesnice/6ab659ef17f7d2c9f3022d9a/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/pozemek/olesnice/6b0837490d094ff1ba0cf005/",
@@ -827,24 +827,6 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Dům a pozemek 1 777 m2 s možností rozdělení na dvě stavební parcely Chlumec nad Cidlinou",
-      "location": "Chlumec nad Cidlinou, okres Hradec Králové",
-      "property_type": "land",
-      "price": "6 990 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1777",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/chlumec-nad-cidlinou-u-stareho-hradu/6b0049a36faf337a4d012135/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
       ]
     },
     {
