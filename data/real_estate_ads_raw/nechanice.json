@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 40,
-    "rows_retained": 12,
+    "rows_retained": 10,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -88,6 +88,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/nechanice/6ad8a1917f003a86550c5f18/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -500,8 +508,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/2247303244",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2247303244",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -644,6 +662,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nechanice/6ad8a1917f003a86550c5f18/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nechanice-havlickova/6b18fe404a048a776705373d/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nechanice-havlickova/6aeaf5dacfaf336ebc0d10a6/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nechanice/6ad86d587ae7182acf0e56fb/",
@@ -670,6 +689,7 @@
     "stale-detail-fetch:1530490956:Failed to fetch https://www.sreality.cz/api/v1/estates/1530490956: HTTP 404",
     "missing-price:https://www.sreality.cz/api/v1/estates/2057216588",
     "stale-detail-fetch:2240831564:Failed to fetch https://www.sreality.cz/api/v1/estates/2240831564: HTTP 404",
+    "stale-detail-fetch:2247303244:Failed to fetch https://www.sreality.cz/api/v1/estates/2247303244: HTTP 404",
     "stale-detail-fetch:2617672524:Failed to fetch https://www.sreality.cz/api/v1/estates/2617672524: HTTP 404",
     "stale-detail-fetch:3038621772:Failed to fetch https://www.sreality.cz/api/v1/estates/3038621772: HTTP 404",
     "stale-detail-fetch:3556569164:Failed to fetch https://www.sreality.cz/api/v1/estates/3556569164: HTTP 404",
@@ -724,23 +744,6 @@
       "land_area_m2": "1034",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/dum/nechanice/6af2fd37157d564e290808d4/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej Rodinný dům, 160m2, Nechanice, Staré Nechanice",
-      "location": "Nechanice, okres Hradec Králové",
-      "property_type": "house",
-      "price": "4 799 999 Kč",
-      "house_area_m2": "160",
-      "land_area_m2": "1012",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/nechanice/6ad8a1917f003a86550c5f18/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
@@ -851,24 +854,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/483221580"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 160 m², pozemek 1012 m²",
-      "location": "Nechanice, Hradec Králové",
-      "property_type": "house",
-      "price": "4 799 999 Kč",
-      "house_area_m2": "160",
-      "land_area_m2": "1012",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/nechanice-stare-nechanice/2247303244"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/2247303244"
       ]
     },
     {
