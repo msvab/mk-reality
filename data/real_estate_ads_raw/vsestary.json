@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 17,
-    "rows_retained": 9,
+    "rows_retained": 8,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -64,6 +64,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/vsestary/6af4496c81379b88310c9876/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -370,6 +378,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/vsestary/6af4496c81379b88310c9876/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/vsestary/6a303ea0413a915f1c06fbd8/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/vsestary/6b18542235507538340fa689/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/vsestary/69e5dea1e963da39a5013ff6/",
@@ -385,23 +394,6 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/664396364"
   ],
   "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Rodinný dům s designovým interiérem ,Wellness a nadstandardním pozemkem 1500 m",
-      "location": "Všestary, okres Hradec Králové",
-      "property_type": "house",
-      "price": "17 970 000 Kč",
-      "house_area_m2": "194",
-      "land_area_m2": "1500",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/vsestary/6af4496c81379b88310c9876/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
     {
       "portal": [
         "reality.idnes.cz"

@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 53,
-    "rows_retained": 11,
+    "rows_retained": 10,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -566,8 +566,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/1007120460",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1007120460",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -795,6 +805,7 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Chlumec+nad+Cidlinou&form%5Bcena_mena%5D=1",
     "detail-fallback-page:https://reality.aktualne.cz/detail/chlumec-nad-cidlinou/prostorny-stavebni-pozemek-1411m2-projekt-skalka-8601623.html",
     "detail-fallback-page:https://reality.aktualne.cz/detail/chlumec-nad-cidlinou/stavebni-pozemek-1-139-m-projekt-skalka-8601627.html",
+    "stale-detail-fetch:1007120460:Failed to fetch https://www.sreality.cz/api/v1/estates/1007120460: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1135316572",
     "stale-detail-fetch:144012108:Failed to fetch https://www.sreality.cz/api/v1/estates/144012108: HTTP 404",
     "stale-detail-fetch:1513689164:Failed to fetch https://www.sreality.cz/api/v1/estates/1513689164: HTTP 404",
@@ -934,24 +945,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/2610049100"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 62 m², pozemek 1777 m²",
-      "location": "Chlumec nad Cidlinou, U Starého hradu, Hradec Králové",
-      "property_type": "house",
-      "price": "6 990 000 Kč",
-      "house_area_m2": "62",
-      "land_area_m2": "1777",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/chlumec-nad-cidlinou-chlumec-nad-cidlinou-i-u-stareho-hradu/1007120460"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1007120460"
       ]
     },
     {

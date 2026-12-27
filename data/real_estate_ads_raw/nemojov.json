@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 1,
     "candidates_gathered": 30,
-    "rows_retained": 2,
+    "rows_retained": 1,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz",
@@ -65,6 +65,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nemojov/6abb616dfa12eb35a904db3f/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -587,6 +595,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nemojov/6abb616dfa12eb35a904db3f/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nemojov/6a7b484c63a0efdce5095a7e/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/nemojov/6ac9021c4490a3a39406bbe7/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nemojov/6a59e0cfbad295b57300e329/",
@@ -626,24 +635,6 @@
     "stale-detail-fetch:81231948:Failed to fetch https://www.sreality.cz/api/v1/estates/81231948: HTTP 404"
   ],
   "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej dvou stavebních pozemků v obci Nemojov u Dvora Králové okres Trutnov",
-      "location": "Nemojov, okres Trutnov",
-      "property_type": "land",
-      "price": "6 490 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "3619",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/nemojov/6abb616dfa12eb35a904db3f/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
     {
       "portal": [
         "reality.idnes.cz"

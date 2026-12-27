@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 40,
-    "rows_retained": 13,
+    "rows_retained": 11,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -104,6 +104,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/hronov/6a7c312f23d4c29d3003e518/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -658,8 +666,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/524283980",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/524283980",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -688,6 +706,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/hronov/6a7c312f23d4c29d3003e518/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6b084db7a15054852c0fd395/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6ab657bb1bddd1f7bf072072/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/hronov/6ab657bcafee50ca7f07ce75/",
@@ -718,6 +737,7 @@
     "missing-price:https://www.sreality.cz/api/v1/estates/2561232972",
     "stale-detail-fetch:352247884:Failed to fetch https://www.sreality.cz/api/v1/estates/352247884: HTTP 404",
     "stale-detail-fetch:387506252:Failed to fetch https://www.sreality.cz/api/v1/estates/387506252: HTTP 404",
+    "stale-detail-fetch:524283980:Failed to fetch https://www.sreality.cz/api/v1/estates/524283980: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/918696012"
   ],
   "listings": [
@@ -811,23 +831,6 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Prodej dům Rodinný, 150m2, Hronov, Velký Dřevíč",
-      "location": "Hronov, okres Náchod",
-      "property_type": "house",
-      "price": "2 290 000 Kč",
-      "house_area_m2": "150",
-      "land_area_m2": "1136",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/hronov/6a7c312f23d4c29d3003e518/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
       "title": "Prodej pozemku k bydlení, 1025 m2, Hronov",
       "location": "Hronov, okres Náchod",
       "property_type": "land",
@@ -912,24 +915,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/1687035980"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 150 m², pozemek 1136 m²",
-      "location": "Hronov, Náchod",
-      "property_type": "house",
-      "price": "2 290 000 Kč",
-      "house_area_m2": "150",
-      "land_area_m2": "1136",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/hronov-velky-drevic/524283980"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/524283980"
       ]
     },
     {
