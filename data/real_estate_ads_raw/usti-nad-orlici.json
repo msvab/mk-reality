@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 48,
-    "rows_retained": 13,
+    "candidates_gathered": 47,
+    "rows_retained": 12,
     "zero_result_portals": [
       "reality.aktualne.cz"
     ],
@@ -538,14 +538,6 @@
     },
     {
       "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/1029689420",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/1062379596",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -581,8 +573,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/1936707660",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1936707660",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -668,9 +670,9 @@
     "removed-fallback-page:https://realitymix.cz/detail/usti-nad-orlici/prodej-pozemku-k-bydleni-1714-m-usti-nad-orlici-7741717.html",
     "land-below-threshold:https://realitymix.cz/detail/usti-nad-orlici/prodej-rodinneho-domu-290-m-usti-n-orlici-kralovehradecka-8742719.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=%C3%9Ast%C3%AD+nad+Orlic%C3%AD&form%5Bcena_mena%5D=1",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/1029689420",
     "missing-price:https://www.sreality.cz/api/v1/estates/1062379596",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1393238092",
+    "stale-detail-fetch:1936707660:Failed to fetch https://www.sreality.cz/api/v1/estates/1936707660: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2206842956",
     "stale-detail-fetch:2346127436:Failed to fetch https://www.sreality.cz/api/v1/estates/2346127436: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2915524684",
@@ -887,24 +889,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/1196700492"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 170 m², pozemek 1131 m²",
-      "location": "Ústí nad Orlicí, Ústí nad Orlicí",
-      "property_type": "house",
-      "price": "1 790 000 Kč",
-      "house_area_m2": "170",
-      "land_area_m2": "1131",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/usti-nad-orlici-knapovec/1936707660"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1936707660"
       ]
     }
   ]

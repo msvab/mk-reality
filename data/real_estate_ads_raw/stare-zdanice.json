@@ -29,12 +29,13 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 2,
-    "candidates_gathered": 8,
-    "rows_retained": 3,
+    "workers_with_results": 1,
+    "candidates_gathered": 18,
+    "rows_retained": 1,
     "zero_result_portals": [
       "realitymix.cz",
-      "reality.aktualne.cz"
+      "reality.aktualne.cz",
+      "sreality.cz"
     ],
     "blocked_portals": []
   },
@@ -52,8 +53,8 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "ok",
-      "message": "Retained at least one detail-verified Sreality row."
+      "status": "no_results",
+      "message": "No retained in-scope Sreality rows."
     }
   },
   "fetch_attempts": [
@@ -64,6 +65,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/stare-zdanice/687fbc97f63e1c20c20aef1d/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -101,6 +110,86 @@
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-154784",
       "stage": "search_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/raby/68b73570d0a87c8dac0e1d7f/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/kunetice/69397a8d716274238400dbb5/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/holotin/69d5029ae423759dbf0e7103/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/choltice/6a352cc8837a1cfc57078567/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/rybitvi/6a7a349ec2d0ee5e220fa919/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/pardubice-k-dolicku/6ab24f51746b0802b409b1e4/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/morasice/6abfe421a855368c820abe10/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/holice/6ace16429f1ad21a6400becb/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/jenikovice/6aedb6fbee739541e3059411/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/kunetice/6b08a1a5d70c79f6d30f3c95/",
+      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -198,8 +287,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/2362082124",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2362082124",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -220,6 +319,18 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/stare-zdanice/687fbc97f63e1c20c20aef1d/",
+    "result-no-detail-links:https://reality.idnes.cz/s/prodej/domy/?s-l=CAST_OBCE-154784",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/raby/68b73570d0a87c8dac0e1d7f/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/kunetice/69397a8d716274238400dbb5/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/holotin/69d5029ae423759dbf0e7103/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/choltice/6a352cc8837a1cfc57078567/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/rybitvi/6a7a349ec2d0ee5e220fa919/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/pardubice-k-dolicku/6ab24f51746b0802b409b1e4/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/morasice/6abfe421a855368c820abe10/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/holice/6ace16429f1ad21a6400becb/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/jenikovice/6aedb6fbee739541e3059411/",
+    "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/kunetice/6b08a1a5d70c79f6d30f3c95/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/stare-zdanice/6b16be29a4becbff980e3c12/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/stare-zdanice/6b28e85d1cb79096a80442f8/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/stare-zdanice/6a87584d510ba1a0e9000a84/",
@@ -227,27 +338,11 @@
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/r-3606-pardubice/pardubicky/prodej-domy_vily.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Star%C3%A9+%C5%BDd%C3%A1nice&form%5Bcena_mena%5D=1",
+    "stale-detail-fetch:2362082124:Failed to fetch https://www.sreality.cz/api/v1/estates/2362082124: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3247272012",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/3456196684"
   ],
   "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej rodinného domu se stodolou a samostatně stojícím objektem Staré Ždánice",
-      "location": "Staré Ždánice, okres Pardubice",
-      "property_type": "house",
-      "price": "6 838 800 Kč",
-      "house_area_m2": "123",
-      "land_area_m2": "1248",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/stare-zdanice/687fbc97f63e1c20c20aef1d/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
     {
       "portal": [
         "reality.idnes.cz"
@@ -264,24 +359,6 @@
       "notes": [
         "detail-url-verified:reality.idnes.cz",
         "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 123 m², pozemek 1248 m²",
-      "location": "Staré Ždánice, Pardubice",
-      "property_type": "house",
-      "price": "6 838 800 Kč",
-      "house_area_m2": "123",
-      "land_area_m2": "1248",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/stare-zdanice/2362082124"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/2362082124"
       ]
     }
   ]
