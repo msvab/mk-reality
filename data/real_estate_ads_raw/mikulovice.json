@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 21,
-    "rows_retained": 8,
+    "rows_retained": 7,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -64,6 +64,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/mikulovice-farni/6ab6267bcbae6b8a0701e82e/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -406,6 +414,7 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/mikulovice-farni/6ab6267bcbae6b8a0701e82e/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/mikulovice-jizni/6abffcaf75ce4349f108c824/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/mikulovice-dlouha/6a81c8a9053fea3b58007107/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/mikulovice-jizni/6ac0b311ff90c874b30c346e/",
@@ -427,23 +436,6 @@
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/4190330956"
   ],
   "listings": [
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prostorný rodinný dům se zahradou a bazénem Mikulovice u Pardubic",
-      "location": "Mikulovice, okres Pardubice",
-      "property_type": "house",
-      "price": "13 890 000 Kč",
-      "house_area_m2": "320",
-      "land_area_m2": "1755",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/mikulovice-farni/6ab6267bcbae6b8a0701e82e/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
     {
       "portal": [
         "reality.idnes.cz"

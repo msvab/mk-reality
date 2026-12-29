@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 17,
-    "rows_retained": 9,
+    "rows_retained": 8,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -136,6 +136,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/lichkov/6a7a2f3a5e4ebf61250af966/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -342,8 +350,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/706007116",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/706007116",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     }
   ],
   "gaps": [
@@ -351,6 +369,7 @@
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/lichkov/69767ce3a9b4c678440e75e1/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/lichkov/69767d1ad21113e13607a9ab/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/lichkov/69767d4fe8dd7acbe90463d7/",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/lichkov/6a7a2f3a5e4ebf61250af966/",
     "missing-page-url:house",
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/r-3611-usti-nad-orlici/pardubicky/prodej-pozemky.html",
@@ -359,7 +378,7 @@
     "stale-detail-fetch:114979660:Failed to fetch https://www.sreality.cz/api/v1/estates/114979660: HTTP 404",
     "stale-detail-fetch:1457156940:Failed to fetch https://www.sreality.cz/api/v1/estates/1457156940: HTTP 404",
     "stale-detail-fetch:2799334220:Failed to fetch https://www.sreality.cz/api/v1/estates/2799334220: HTTP 404",
-    "missing-price:https://www.sreality.cz/api/v1/estates/706007116"
+    "stale-detail-fetch:706007116:Failed to fetch https://www.sreality.cz/api/v1/estates/706007116: HTTP 404"
   ],
   "listings": [
     {
@@ -409,24 +428,6 @@
       "land_area_m2": "1900",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/pozemek/lichkov/6aacd54cd3b2cfe28707aaf1/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej pozemek Bydlení, 1010m2, Lichkov",
-      "location": "Lichkov, okres Ústí nad Orlicí",
-      "property_type": "land",
-      "price": "Cena na vyžádání",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1010",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/lichkov/6a7a2f3a5e4ebf61250af966/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz",

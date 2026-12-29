@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 8,
-    "rows_retained": 2,
+    "candidates_gathered": 10,
+    "rows_retained": 3,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -116,6 +116,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/vernerovice/6b338340da9f9366830edba8/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -229,6 +237,14 @@
     },
     {
       "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/1649168460",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/2444853324",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -258,6 +274,7 @@
     "idnes-discovery-used-locality-id-cache",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/vernerovice/6a186714919fe1e60a07a5fe/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/dum/vernerovice/6b338340da9f9366830edba8/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/vernerovice/69132814e0f929280a04676c/",
     "missing-page-url:house",
     "missing-page-url:land",
@@ -283,6 +300,24 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej rodinného domu 60 m², pozemek 1328 m²",
+      "location": "Vernéřovice, Náchod",
+      "property_type": "house",
+      "price": "2 890 000 Kč",
+      "house_area_m2": "60",
+      "land_area_m2": "1328",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/vernerovice/1649168460"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/1649168460"
       ]
     },
     {
