@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 21,
-    "rows_retained": 6,
+    "candidates_gathered": 23,
+    "rows_retained": 8,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -173,6 +173,14 @@
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/s/prodej/pozemky/?s-l=CAST_OBCE-57819",
       "stage": "search_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/javornice/6b33b381a85485d2f00f470f/",
+      "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
@@ -369,6 +377,14 @@
     },
     {
       "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/4079767628",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/4213449548",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -490,6 +506,24 @@
     },
     {
       "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Prodej stavební parcely pro bydlení, 1084 m2 Javornice",
+      "location": "Javornice, okres Rychnov nad Kněžnou",
+      "property_type": "land",
+      "price": "2 121 000 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "1066",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/pozemek/javornice/6b33b381a85485d2f00f470f/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz",
+        "buildable-land"
+      ]
+    },
+    {
+      "portal": [
         "sreality.cz"
       ],
       "title": "Prodej rodinného domu 195 m², pozemek 4682 m²",
@@ -540,6 +574,25 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/4213449548",
+        "buildable-land"
+      ]
+    },
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej stavebního pozemku 1066 m²",
+      "location": "Javornice, Rychnov nad Kněžnou",
+      "property_type": "land",
+      "price": "2 121 000 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "1066",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/pozemek/bydleni/javornice/4079767628"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/4079767628",
         "buildable-land"
       ]
     }

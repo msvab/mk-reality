@@ -29,11 +29,10 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 1,
-    "candidates_gathered": 15,
-    "rows_retained": 1,
+    "workers_with_results": 2,
+    "candidates_gathered": 17,
+    "rows_retained": 2,
     "zero_result_portals": [
-      "reality.idnes.cz",
       "realitymix.cz",
       "reality.aktualne.cz"
     ],
@@ -41,8 +40,8 @@
   },
   "portal_status": {
     "reality.idnes.cz": {
-      "status": "no_results",
-      "message": "No retained in-scope iDNES rows."
+      "status": "ok",
+      "message": "Retained at least one detail-verified iDNES row."
     },
     "realitymix.cz": {
       "status": "no_results",
@@ -212,6 +211,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/velka-jesenice/6b33d8a1e89787db0009f8e4/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/velka-jesenice/6aa0067acbde2b88d0018385/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -333,6 +340,14 @@
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/2598187084",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
     }
   ],
   "gaps": [
@@ -355,9 +370,28 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/r-3605-nachod/kralovehradecky/prodej-domy_vily.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Velk%C3%A1+Jesenice&form%5Bcena_mena%5D=1",
     "stale-detail-fetch:1460446028:Failed to fetch https://www.sreality.cz/api/v1/estates/1460446028: HTTP 404",
-    "stale-detail-fetch:1782435916:Failed to fetch https://www.sreality.cz/api/v1/estates/1782435916: HTTP 404"
+    "stale-detail-fetch:1782435916:Failed to fetch https://www.sreality.cz/api/v1/estates/1782435916: HTTP 404",
+    "non-buildable-land:https://www.sreality.cz/api/v1/estates/2598187084"
   ],
   "listings": [
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Pozemek 1 867 m2 u Rozkoše místo pro dům a velkou zahradu",
+      "location": "Velká Jesenice, okres Náchod",
+      "property_type": "land",
+      "price": "2 290 000 Kč",
+      "house_area_m2": "unknown",
+      "land_area_m2": "1867",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/pozemek/velka-jesenice/6b33d8a1e89787db0009f8e4/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz",
+        "buildable-land"
+      ]
+    },
     {
       "portal": [
         "sreality.cz"
