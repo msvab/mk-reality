@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 3,
-    "candidates_gathered": 66,
-    "rows_retained": 10,
+    "candidates_gathered": 65,
+    "rows_retained": 9,
     "zero_result_portals": [
       "reality.aktualne.cz"
     ],
@@ -378,6 +378,14 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/nachod-koterova/6afb35b846d48d3048050c2f/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/nachod-lipova/6af2b5847c95d132a5053f8d/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -442,14 +450,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/nachod-koterova/6afb35b846d48d3048050c2f/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/nachod-trojicka/6afef560db5a371cc70a2e50/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -483,6 +483,14 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/nachod-alsova/69c14975d66a4ad0d20de8d2/",
+      "stage": "detail_fetch",
+      "attempt": 1,
+      "status": "ok",
+      "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nachod/67ffb7eec002623136043134/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -531,14 +539,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/nachod/67ffe5a35eb4aa1a770767e7/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/nachod/67ffb7eec002623136043134/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -793,16 +793,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/1391390796",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/1924048204",
+      "url": "https://www.sreality.cz/api/v1/estates/1391390796",
       "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -1002,6 +1004,7 @@
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nachod-jugoslavska/6a743c236f3f9a22bd0a2359/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/nachod/6a3118cf23d2acd8d30ae1c8/",
     "outside-municipality:https://reality.idnes.cz/detail/prodej/dum/vestec/672899c4312f3a6d090e82a5/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-koterova/6afb35b846d48d3048050c2f/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-lipova/6af2b5847c95d132a5053f8d/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/nachod/6b097a308563f1ae670e407f/",
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/nachod/6b1c5e7bc43052b1b0097f89/",
@@ -1010,19 +1013,18 @@
     "excluded-chata:https://reality.idnes.cz/detail/prodej/dum/nachod/6a329cc3c407b994cc086e4d/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-pod-homolkou/6ae45da8682b3482930c607f/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod/6adb0c96145580589004416f/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-koterova/6afb35b846d48d3048050c2f/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-trojicka/6afef560db5a371cc70a2e50/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-jugoslavska/6a69e8bee6ce1d62b00dc880/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-k-brodu/6a17ec5ddc2cf0689709a065/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod/6a21f8bd88d624607f007704/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/nachod-alsova/69c14975d66a4ad0d20de8d2/",
+    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nachod/67ffb7eec002623136043134/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nachod/6b159df8ec103560f1041ad6/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nachod/6b158ebf323f85c6e3059b98/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nachod/6b091ec11ecc9a7a5201c649/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nachod/6b0837af4f577944470804dd/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/nachod/6b082c59b79a358f9005e828/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nachod/67ffe5a35eb4aa1a770767e7/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nachod/67ffb7eec002623136043134/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nachod-weyrova/6ad5d64a03f0dcb630044857/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nachod/6a8c49df54fee8e19e0312ee/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/nachod-alsova/69a966e98237cc8d72048c7c/",
@@ -1038,7 +1040,7 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=N%C3%A1chod&form%5Bcena_mena%5D=1",
     "detail-fallback-page:https://reality.aktualne.cz/detail/nachod/prodej-rodinneho-domu-1130-m-nachod-8446033.html",
     "stale-detail-fetch:1361146700:Failed to fetch https://www.sreality.cz/api/v1/estates/1361146700: HTTP 404",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/1924048204",
+    "stale-detail-fetch:1391390796:Failed to fetch https://www.sreality.cz/api/v1/estates/1391390796: HTTP 404",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/1977950284",
     "non-buildable-land:https://www.sreality.cz/api/v1/estates/2204311628",
     "stale-detail-fetch:288817228:Failed to fetch https://www.sreality.cz/api/v1/estates/288817228: HTTP 404",
@@ -1098,7 +1100,7 @@
       "title": "Prodej pozemku k bydlení, Náchod, Malé Poříčí",
       "location": "Náchod, okres Náchod",
       "property_type": "land",
-      "price": "2 530 000 Kč",
+      "price": "2 520 000 Kč",
       "house_area_m2": "unknown",
       "land_area_m2": "1381",
       "urls": [
@@ -1169,7 +1171,7 @@
       "title": "Prodej pozemku k bydlení, Náchod, Malé Poříčí",
       "location": "Malé Poříčí, Náchod",
       "property_type": "land",
-      "price": "2 530 000 Kč",
+      "price": "2 520 000 Kč",
       "house_area_m2": "unknown",
       "land_area_m2": "1381",
       "urls": [
@@ -1196,25 +1198,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/3675037772"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej stavebního pozemku 1381 m²",
-      "location": "Náchod, Náchod",
-      "property_type": "land",
-      "price": "2 530 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1381",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/pozemek/bydleni/nachod-male-porici/1391390796"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/1391390796",
-        "buildable-land"
       ]
     },
     {
