@@ -149,6 +149,7 @@ def main() -> None:
     completed_cities = []
     refreshed_cities = []
     pending_cities = []
+    retried_cities: set[str] = set()
     circuit_breaker = ProviderCircuitBreaker()
 
     for city in all_cities:
@@ -279,6 +280,11 @@ def main() -> None:
                     "error": str(exc),
                 }
                 print(f"FAILED {city}: {exc}", file=sys.stderr, flush=True)
+                if args.daily_refresh and city not in retried_cities and not STOP_REQUESTED:
+                    retried_cities.add(city)
+                    pending_cities.append(city)
+                    remaining_cities.append(city)
+                    print(f"  scheduled {city} for one retry after the remaining cities", flush=True)
             finally:
                 save_state(
                     state_path,

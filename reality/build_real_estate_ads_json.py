@@ -318,7 +318,11 @@ def infer_portal_status(
     for portal in seen_portals:
         merge_portal_status(statuses, portal, "ok", message="Retained at least one in-scope row.")
 
-    for attempt in fetch_attempts:
+    latest_attempts = {
+        (attempt.get("portal"), attempt.get("stage"), attempt.get("url")): attempt
+        for attempt in fetch_attempts
+    }
+    for attempt in latest_attempts.values():
         portal = attempt.get("portal")
         status = attempt.get("status")
         if status in {None, "ok", "no_results"}:

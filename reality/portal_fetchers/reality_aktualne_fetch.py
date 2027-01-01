@@ -2,9 +2,11 @@
 
 import argparse
 import json
+import random
 import re
 import subprocess
 import sys
+import time
 from html import unescape
 from pathlib import Path
 from urllib.parse import urlencode, urljoin, urlsplit, urlunsplit
@@ -13,6 +15,8 @@ from reality.paths import OVERPASS_MUNICIPALITIES_PATH
 
 BASE_URL = "https://reality.aktualne.cz"
 USER_AGENT = "Mozilla/5.0"
+DEFAULT_RETRIES = 2
+DEFAULT_BACKOFF_SECONDS = 2
 CATEGORY_URLS = {
     "house": "https://reality.aktualne.cz/vyhledavani/prodej-domy_vily.html",
     "land": "https://reality.aktualne.cz/vyhledavani/prodej-pozemky.html",
@@ -90,8 +94,27 @@ def append_fetch_attempt(
 
 
 def run_fetch(url: str, *, attempts: list[dict] | None = None, stage: str = "fetch") -> str:
+    for attempt in range(1, DEFAULT_RETRIES + 2):
+        body, status, error, http_status, retry_after = fetch_once(url, stage)
+        if attempts is not None:
+            append_fetch_attempt(
+                attempts, url=url, stage=stage, attempt=attempt, status=status,
+                http_status=http_status, error=error,
+            )
+        if status in {"ok", "fallback_page"}:
+            return body
+        transient = status == "rate_limited" or (status == "fetch_error" and (http_status in {None, 0} or http_status >= 500))
+        if not transient or attempt > DEFAULT_RETRIES:
+            raise RuntimeError(error or status)
+        delay = max(DEFAULT_BACKOFF_SECONDS * 2 ** (attempt - 1) + random.uniform(0, 1), retry_after)
+        time.sleep(min(delay, 60))
+    raise AssertionError("unreachable")
+
+
+def fetch_once(url: str, stage: str) -> tuple[str, str, str | None, int | None, int]:
     completed = subprocess.run(
-        ["curl", "-sL", "-A", USER_AGENT, "-w", "\n__HTTP_STATUS__:%{http_code}", url],
+        ["curl", "-sL", "--connect-timeout", "15", "--max-time", "45", "-A", USER_AGENT,
+         "-w", "\n__RETRY_AFTER__:%{retry_after}\n__HTTP_STATUS__:%{http_code}", url],
         check=False,
         capture_output=True,
         text=True,
@@ -105,23 +128,13 @@ def run_fetch(url: str, *, attempts: list[dict] | None = None, stage: str = "fet
             http_status = int(raw_http_status.strip())
         except ValueError:
             http_status = None
+    body, retry_marker, raw_retry_after = body.rpartition("\n__RETRY_AFTER__:") if "\n__RETRY_AFTER__:" in body else (body, "", "")
+    retry_after = int(raw_retry_after.strip()) if retry_marker and raw_retry_after.strip().isdigit() else 0
     status, error = classify_fetch(http_status, completed.returncode, body, completed.stderr)
     if status == "blocked" and is_removed_detail_fetch(url, stage, http_status):
         status = "fallback_page"
         error = "HTTP 404"
-    if attempts is not None:
-        append_fetch_attempt(
-            attempts,
-            url=url,
-            stage=stage,
-            attempt=1,
-            status=status,
-            http_status=http_status,
-            error=error,
-        )
-    if status not in {"ok", "fallback_page"}:
-        raise RuntimeError(error or status)
-    return body
+    return body, status, error, http_status, retry_after
 
 
 def canonicalize_detail_url(url: str) -> str:
@@ -409,7 +422,8 @@ def build_portal_status(fetch_attempts: list[dict], listings: list[dict]) -> dic
     }
     status = "ok" if listings else "no_results"
     chosen_attempt = None
-    for attempt in fetch_attempts:
+    latest_attempts = {(item.get("stage"), item.get("url")): item for item in fetch_attempts}
+    for attempt in latest_attempts.values():
         attempt_status = str(attempt.get("status", "unknown"))
         if attempt_status in {"ok", "no_results"}:
             continue

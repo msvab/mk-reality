@@ -1,6 +1,8 @@
 import json
 import subprocess
 
+import pytest
+
 from reality.ads_codex_runner import build_prompt, cached_ads_for_prompt
 from reality.ads_local_fetch import (
     REALITY_IDNES_PORTAL,
@@ -19,6 +21,40 @@ from reality.ads_state import (
     daily_refresh_city_completed_today,
     select_cities,
 )
+
+
+@pytest.mark.parametrize("recovers", [True, False])
+def test_daily_refresh_retries_failed_city_after_other_cities(monkeypatch, tmp_path, recovers):
+    import sys
+
+    from reality import run_real_estate_ads_by_city as runner
+
+    calls = []
+    final_states = []
+    monkeypatch.setattr(sys, "argv", ["runner", "--daily-refresh", "--local-only", "--raw-dir", str(tmp_path)])
+    monkeypatch.setattr(runner, "STOP_REQUESTED", False)
+    monkeypatch.setattr(runner, "load_state", lambda path: {})
+    monkeypatch.setattr(runner, "load_school_cities", lambda path: ["A", "B"])
+    monkeypatch.setattr(runner, "select_cities", lambda cities, city: cities)
+    monkeypatch.setattr(runner, "daily_refresh_city_completed_today", lambda state, city: False)
+    monkeypatch.setattr(runner, "should_skip_city", lambda *args: False)
+    monkeypatch.setattr(runner, "record_daily_refresh_city_completion", lambda *args, **kwargs: None)
+    monkeypatch.setattr(runner, "aggregate_outputs", lambda *args, **kwargs: None)
+    monkeypatch.setattr(runner, "print_city_refresh_summary", lambda *args, **kwargs: None)
+    monkeypatch.setattr(runner, "save_state", lambda *args: final_states.append((dict(args[6]), args[-1])))
+
+    def fetch(city, *args, **kwargs):
+        calls.append(city)
+        if city == "A" and (calls.count("A") == 1 or not recovers):
+            raise RuntimeError("HTTP 502")
+        return True
+
+    monkeypatch.setattr(runner, "run_local_fetchers", fetch)
+    runner.main()
+    assert calls == ["A", "B", "A"]
+    failures, status = final_states[-1]
+    assert status == ("completed" if recovers else "completed-with-failures")
+    assert set(failures) == (set() if recovers else {"A"})
 
 
 def test_daily_refresh_guard_is_per_municipality():

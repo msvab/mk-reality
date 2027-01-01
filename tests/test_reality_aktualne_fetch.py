@@ -1,8 +1,45 @@
+from types import SimpleNamespace
+
+import pytest
+
+from reality.build_real_estate_ads_json import infer_portal_status
 from reality.portal_fetchers import reality_aktualne_fetch
 
 
 def load_reality_aktualne_fetch():
     return reality_aktualne_fetch
+
+
+def test_transient_error_retries_and_records_recovery(monkeypatch):
+    module = load_reality_aktualne_fetch()
+    responses = iter([
+        SimpleNamespace(stdout="error\n__RETRY_AFTER__:8\n__HTTP_STATUS__:502", stderr="", returncode=0),
+        SimpleNamespace(stdout="ok\n__RETRY_AFTER__:0\n__HTTP_STATUS__:200", stderr="", returncode=0),
+    ])
+    sleeps = []
+    monkeypatch.setattr(module.subprocess, "run", lambda *args, **kwargs: next(responses))
+    monkeypatch.setattr(module.time, "sleep", sleeps.append)
+    attempts = []
+    assert module.run_fetch("https://reality.aktualne.cz/search", attempts=attempts, stage="search_fetch") == "ok"
+    assert sleeps == [8]
+    assert [row["http_status"] for row in attempts] == [502, 200]
+    assert module.build_portal_status(attempts, [])["status"] == "no_results"
+    status = infer_portal_status(
+        {"portal_status": {"reality.aktualne.cz": {"status": "no_results"}}}, [], {}, attempts
+    )
+    assert status["reality.aktualne.cz"]["status"] == "no_results"
+
+
+def test_non_transient_error_is_not_retried(monkeypatch):
+    module = load_reality_aktualne_fetch()
+    calls = []
+    def fake_run(*args, **kwargs):
+        calls.append(1)
+        return SimpleNamespace(stdout="denied\n__RETRY_AFTER__:0\n__HTTP_STATUS__:403", stderr="", returncode=0)
+    monkeypatch.setattr(module.subprocess, "run", fake_run)
+    with pytest.raises(RuntimeError, match="HTTP 403"):
+        module.run_fetch("https://reality.aktualne.cz/search")
+    assert len(calls) == 1
 
 
 def test_removed_detail_404_is_non_blocking():

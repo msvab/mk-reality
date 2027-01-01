@@ -169,3 +169,5 @@ def test_refresh_summary_reports_totals_warnings_and_city_deltas():
     assert "# Real Estate Refresh Summary" in rendered
     assert "| Opočno | 1 (0) | 1 (+1) | 1 | 0 |" in rendered
     assert "- By status: inactive=1" in rendered
+    summary["failed_cities"] = {"Opočno": {"error": "HTTP 502"}}
+    assert "- Opočno: HTTP 502" in render_refresh_summary(summary)

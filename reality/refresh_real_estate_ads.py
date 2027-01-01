@@ -310,6 +310,14 @@ def render_refresh_summary(summary: dict) -> str:
         "",
     ]
 
+    failed_cities = summary.get("failed_cities", {})
+    if failed_cities:
+        lines.extend(["## Failed Cities", ""])
+        for city, detail in failed_cities.items():
+            error = detail.get("error", "unknown error") if isinstance(detail, dict) else str(detail)
+            lines.append(f"- {city}: {error}")
+        lines.append("")
+
     refreshed = summary.get("refreshed_cities", [])
     lines.append("## Refreshed Cities")
     if refreshed:
@@ -429,10 +437,6 @@ def main() -> None:
     current_aggregate = cast(RealEstateAggregate, load_json(AGGREGATE_PATH))
     if did_refresh:
         print_city_summaries(previous_aggregate, current_aggregate, refreshed_city_names(previous_state, current_state))
-    validate_no_unmatched_raw_files(current_aggregate)
-    validate_state()
-    validate_embedded_counts()
-    summarize_warnings(args.max_warnings)
     summary = build_refresh_summary(
         previous_aggregate,
         current_aggregate,
@@ -441,6 +445,10 @@ def main() -> None:
         did_refresh=did_refresh,
     )
     write_refresh_summary(Path(args.summary_output), summary)
+    validate_no_unmatched_raw_files(current_aggregate)
+    validate_state()
+    validate_embedded_counts()
+    summarize_warnings(args.max_warnings)
 
     if not args.skip_tests:
         run_command([python, "-m", "pytest", "-q"])
