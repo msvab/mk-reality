@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 14,
-    "rows_retained": 5,
+    "rows_retained": 6,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -40,13 +40,8 @@
   },
   "portal_status": {
     "reality.idnes.cz": {
-      "status": "fetch_error",
-      "http_status": 0,
-      "stage": "detail_fetch",
-      "message": "curl exited with 28",
-      "evidence": [
-        "detail_fetch:fetch_error:https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem-obrancu-miru/68934c3728c32853890b08a4/"
-      ]
+      "status": "ok",
+      "message": "Retained at least one detail-verified iDNES row."
     },
     "realitymix.cz": {
       "status": "no_results",
@@ -163,54 +158,16 @@
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem-obrancu-miru/68934c3728c32853890b08a4/",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "fetch_error",
-      "http_status": 0,
-      "error": "curl exited with 28"
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem-obrancu-miru/68934c3728c32853890b08a4/",
-      "stage": "detail_fetch",
-      "attempt": 2,
-      "status": "fetch_error",
-      "http_status": 0,
-      "error": "curl exited with 56"
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem-obrancu-miru/68934c3728c32853890b08a4/",
-      "stage": "detail_fetch",
-      "attempt": 3,
-      "status": "fetch_error",
-      "http_status": 0,
-      "error": "curl exited with 56"
+      "status": "ok",
+      "http_status": 200
     },
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem/6b32540502a0f81c350a302d/",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "fetch_error",
-      "http_status": 0,
-      "error": "curl exited with 56"
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem/6b32540502a0f81c350a302d/",
-      "stage": "detail_fetch",
-      "attempt": 2,
-      "status": "fetch_error",
-      "http_status": 0,
-      "error": "curl exited with 56"
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem/6b32540502a0f81c350a302d/",
-      "stage": "detail_fetch",
-      "attempt": 3,
-      "status": "fetch_error",
-      "http_status": 0,
-      "error": "curl exited with 56"
+      "status": "ok",
+      "http_status": 200
     },
     {
       "portal": "realitymix.cz",
@@ -343,8 +300,7 @@
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem-pod-nadrazim/6992d2826d6847b7c207e25c/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/predmerice-nad-labem-na-obci/6b0ec4085d33deaaff08d73b/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/predmerice-nad-labem-na-obci/6ad72dabcff96fa9e904654b/",
-    "failed-detail-fetch:https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem-obrancu-miru/68934c3728c32853890b08a4/:curl exited with 56",
-    "failed-detail-fetch:https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem/6b32540502a0f81c350a302d/:curl exited with 56",
+    "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem/6b32540502a0f81c350a302d/",
     "missing-page-url:house",
     "missing-page-url:land",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=P%C5%99edm%C4%9B%C5%99ice+nad+Labem&form%5Bcena_mena%5D=1",
@@ -386,6 +342,24 @@
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz"
+      ]
+    },
+    {
+      "portal": [
+        "reality.idnes.cz"
+      ],
+      "title": "Exkluzivní prodej stavebního pozemku 11 770 m2 Předměřice nad Labem, Hradec Kr",
+      "location": "Předměřice nad Labem, okres Hradec Králové",
+      "property_type": "land",
+      "price": "Cena na vyžádání",
+      "house_area_m2": "unknown",
+      "land_area_m2": "11770",
+      "urls": [
+        "https://reality.idnes.cz/detail/prodej/pozemek/predmerice-nad-labem-obrancu-miru/68934c3728c32853890b08a4/"
+      ],
+      "notes": [
+        "detail-url-verified:reality.idnes.cz",
+        "buildable-land"
       ]
     },
     {
