@@ -30,8 +30,8 @@
   "coverage": {
     "workers_launched": 4,
     "workers_with_results": 2,
-    "candidates_gathered": 65,
-    "rows_retained": 17,
+    "candidates_gathered": 61,
+    "rows_retained": 14,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -107,11 +107,27 @@
     },
     {
       "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/dum/holice-staroholicka/6b1fc769041dc50e4e0190c5/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
+    },
+    {
+      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/holice-staroholicka/6b1fca31cbc0e9839a01cc7a/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
       "http_status": 200
+    },
+    {
+      "portal": "reality.idnes.cz",
+      "url": "https://reality.idnes.cz/detail/prodej/pozemek/holice-staroholicka/6b1fca31cbc0e9839a01cc7a/",
+      "stage": "detail_parse",
+      "attempt": 1,
+      "status": "fallback_page",
+      "message": "Detail URL returned fallback or non-detail content."
     },
     {
       "portal": "reality.idnes.cz",
@@ -443,14 +459,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/dum/holice-hradecka/6aaab4d785c08f61060d8007/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/dum/holice-vrchlickeho/6a691e6272b8d6e52f02637a/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -515,14 +523,6 @@
     },
     {
       "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/holice-pod-parkem/69d75af4bbb073fc51037ab7/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/holice-staroholicka/6b1039f5b787792961025a66/",
       "stage": "detail_fetch",
       "attempt": 1,
@@ -548,14 +548,6 @@
     {
       "portal": "reality.idnes.cz",
       "url": "https://reality.idnes.cz/detail/prodej/pozemek/holice-pod-parkem/69e0cf1207e6df799a02166e/",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "reality.idnes.cz",
-      "url": "https://reality.idnes.cz/detail/prodej/pozemek/holice/63bad68251c5bc7b4e0c1a79/",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -670,14 +662,6 @@
     {
       "portal": "sreality.cz",
       "url": "https://www.sreality.cz/api/v1/estates/1533715276",
-      "stage": "detail_fetch",
-      "attempt": 1,
-      "status": "ok",
-      "http_status": 200
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/184381516",
       "stage": "detail_fetch",
       "attempt": 1,
       "status": "ok",
@@ -916,6 +900,8 @@
   ],
   "gaps": [
     "idnes-discovery-used-locality-id-cache",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/holice-staroholicka/6b1fc769041dc50e4e0190c5/",
+    "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/holice-staroholicka/6b1fca31cbc0e9839a01cc7a/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/holice/6a82ccad22aa9a99ca0e4df0/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/pozemek/holice-staroholicka/6a9a60c01cece8db3906f230/",
     "detail-fallback-page:https://reality.idnes.cz/detail/prodej/dum/holice-ve-drahach/6a5e85de9057fa7589067645/",
@@ -934,7 +920,6 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/holice-ruzickova/6aab95b2bdffb4c05c043605/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/holice-vrchlickeho/6af5868355ea55f0df098456/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/holice-vrchlickeho/6af5807b8de129ce4600eddc/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/holice-hradecka/6aaab4d785c08f61060d8007/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/dum/holice-vrchlickeho/6a691e6272b8d6e52f02637a/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/holice/6b055ed8884fc07da2001302/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/holice/6afdc289455ccb5089009be9/",
@@ -943,7 +928,6 @@
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/holice/6b238193ca4ce6c70b0b6abf/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/holice/67ff6a99383c32453102ef8b/",
     "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/holice/6b092cb94b2d7afefd042b6d/",
-    "land-below-threshold:https://reality.idnes.cz/detail/prodej/pozemek/holice-pod-parkem/69d75af4bbb073fc51037ab7/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/holice-staroholicka/6b1039f5b787792961025a66/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/holice/6a3e9cac4b1fb0ac84069079/",
     "non-buildable-land:https://reality.idnes.cz/detail/prodej/pozemek/holice/6a6adcbb3805e0cbc90bb877/",
@@ -954,7 +938,6 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Holice&form%5Bcena_mena%5D=1",
     "detail-fallback-page:https://reality.aktualne.cz/detail/holice/prodej-domy-rodinny-194-m2-dudychova-524-53401-holice-pardubice-id-83784-8595827.html",
     "missing-price:https://www.sreality.cz/api/v1/estates/1095807052",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/184381516",
     "stale-detail-fetch:1855688780:Failed to fetch https://www.sreality.cz/api/v1/estates/1855688780: HTTP 404",
     "stale-detail-fetch:2035978316:Failed to fetch https://www.sreality.cz/api/v1/estates/2035978316: HTTP 404",
     "stale-detail-fetch:2255470668:Failed to fetch https://www.sreality.cz/api/v1/estates/2255470668: HTTP 404",
@@ -1061,41 +1044,6 @@
       "portal": [
         "reality.idnes.cz"
       ],
-      "title": "Prodej rodinného domu v Holicích",
-      "location": "Holice, okres Pardubice",
-      "property_type": "house",
-      "price": "4 890 000 Kč",
-      "house_area_m2": "156",
-      "land_area_m2": "2219",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/dum/holice-staroholicka/6b1fc769041dc50e4e0190c5/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej stavebního pozemku v Holicích",
-      "location": "Holice, okres Pardubice",
-      "property_type": "land",
-      "price": "4 890 000 Kč",
-      "house_area_m2": "unknown",
-      "land_area_m2": "2219",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/holice-staroholicka/6b1fca31cbc0e9839a01cc7a/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
       "title": "Prodej rodinného domu, 80 m2, Holice",
       "location": "Holice, okres Pardubice",
       "property_type": "house",
@@ -1121,24 +1069,6 @@
       "land_area_m2": "1775",
       "urls": [
         "https://reality.idnes.cz/detail/prodej/pozemek/holice-pod-parkem/69e0cf1207e6df799a02166e/"
-      ],
-      "notes": [
-        "detail-url-verified:reality.idnes.cz",
-        "buildable-land"
-      ]
-    },
-    {
-      "portal": [
-        "reality.idnes.cz"
-      ],
-      "title": "Prodej pozemku pro bydlení - Holice",
-      "location": "Holice, okres Pardubice",
-      "property_type": "land",
-      "price": "Cena na vyžádání",
-      "house_area_m2": "unknown",
-      "land_area_m2": "1309",
-      "urls": [
-        "https://reality.idnes.cz/detail/prodej/pozemek/holice/63bad68251c5bc7b4e0c1a79/"
       ],
       "notes": [
         "detail-url-verified:reality.idnes.cz",

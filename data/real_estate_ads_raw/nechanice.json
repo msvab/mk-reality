@@ -31,7 +31,7 @@
     "workers_launched": 4,
     "workers_with_results": 2,
     "candidates_gathered": 38,
-    "rows_retained": 9,
+    "rows_retained": 8,
     "zero_result_portals": [
       "realitymix.cz",
       "reality.aktualne.cz"
@@ -632,8 +632,18 @@
       "url": "https://www.sreality.cz/api/v1/estates/483221580",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "ok",
-      "http_status": 200
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
+    },
+    {
+      "portal": "sreality.cz",
+      "url": "https://www.sreality.cz/api/v1/estates/483221580",
+      "stage": "detail_fetch",
+      "attempt": 2,
+      "status": "not_found",
+      "http_status": 404,
+      "error": "HTTP 404"
     },
     {
       "portal": "sreality.cz",
@@ -695,6 +705,7 @@
     "stale-detail-fetch:3556569164:Failed to fetch https://www.sreality.cz/api/v1/estates/3556569164: HTTP 404",
     "stale-detail-fetch:3640770636:Failed to fetch https://www.sreality.cz/api/v1/estates/3640770636: HTTP 404",
     "stale-detail-fetch:4235903052:Failed to fetch https://www.sreality.cz/api/v1/estates/4235903052: HTTP 404",
+    "stale-detail-fetch:483221580:Failed to fetch https://www.sreality.cz/api/v1/estates/483221580: HTTP 404",
     "stale-detail-fetch:789327948:Failed to fetch https://www.sreality.cz/api/v1/estates/789327948: HTTP 404",
     "missing-price:https://www.sreality.cz/api/v1/estates/936915020"
   ],
@@ -837,24 +848,6 @@
       "notes": [
         "detail-url-verified:sreality.cz",
         "api-detail:https://www.sreality.cz/api/v1/estates/3007869004"
-      ]
-    },
-    {
-      "portal": [
-        "sreality.cz"
-      ],
-      "title": "Prodej rodinného domu 210 m², pozemek 1060 m²",
-      "location": "Nechanice, Hradec Králové",
-      "property_type": "house",
-      "price": "5 190 000 Kč",
-      "house_area_m2": "210",
-      "land_area_m2": "1060",
-      "urls": [
-        "https://www.sreality.cz/detail/prodej/dum/rodinny/nechanice-stare-nechanice/483221580"
-      ],
-      "notes": [
-        "detail-url-verified:sreality.cz",
-        "api-detail:https://www.sreality.cz/api/v1/estates/483221580"
       ]
     }
   ]

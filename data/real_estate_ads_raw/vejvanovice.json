@@ -29,14 +29,13 @@
   ],
   "coverage": {
     "workers_launched": 4,
-    "workers_with_results": 0,
+    "workers_with_results": 1,
     "candidates_gathered": 15,
-    "rows_retained": 0,
+    "rows_retained": 1,
     "zero_result_portals": [
       "reality.idnes.cz",
       "realitymix.cz",
-      "reality.aktualne.cz",
-      "sreality.cz"
+      "reality.aktualne.cz"
     ],
     "blocked_portals": []
   },
@@ -54,8 +53,8 @@
       "message": "No retained in-scope Reality Aktuálně rows."
     },
     "sreality.cz": {
-      "status": "no_results",
-      "message": "No retained in-scope Sreality rows."
+      "status": "ok",
+      "message": "Retained at least one detail-verified Sreality row."
     }
   },
   "fetch_attempts": [
@@ -290,18 +289,8 @@
       "url": "https://www.sreality.cz/api/v1/estates/2409939020",
       "stage": "detail_fetch",
       "attempt": 1,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
-    },
-    {
-      "portal": "sreality.cz",
-      "url": "https://www.sreality.cz/api/v1/estates/2409939020",
-      "stage": "detail_fetch",
-      "attempt": 2,
-      "status": "not_found",
-      "http_status": 404,
-      "error": "HTTP 404"
+      "status": "ok",
+      "http_status": 200
     }
   ],
   "gaps": [
@@ -324,8 +313,26 @@
     "no-detail-urls-found:https://reality.aktualne.cz/vyhledavani/r-3603-chrudim/pardubicky/prodej-domy_vily.html",
     "no-detail-urls-found:https://reality.aktualne.cz/vypis-nabidek/?form%5Bsearch_in_city%5D=Vejvanovice&form%5Bcena_mena%5D=1",
     "stale-detail-fetch:2230227020:Failed to fetch https://www.sreality.cz/api/v1/estates/2230227020: HTTP 404",
-    "non-buildable-land:https://www.sreality.cz/api/v1/estates/2234626892",
-    "stale-detail-fetch:2409939020:Failed to fetch https://www.sreality.cz/api/v1/estates/2409939020: HTTP 404"
+    "non-buildable-land:https://www.sreality.cz/api/v1/estates/2234626892"
   ],
-  "listings": []
+  "listings": [
+    {
+      "portal": [
+        "sreality.cz"
+      ],
+      "title": "Prodej rodinného domu 160 m², pozemek 1100 m²",
+      "location": "Vejvanovice, Chrudim",
+      "property_type": "house",
+      "price": "7 999 000 Kč",
+      "house_area_m2": "160",
+      "land_area_m2": "1100",
+      "urls": [
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/vejvanovice/2409939020"
+      ],
+      "notes": [
+        "detail-url-verified:sreality.cz",
+        "api-detail:https://www.sreality.cz/api/v1/estates/2409939020"
+      ]
+    }
+  ]
 }
